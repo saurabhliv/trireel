@@ -37,7 +37,6 @@ def read_catalog():
             entries.append(entry)
     assert len(entries) == len({entry["id"] for entry in entries}) == 304
     assert len(references) == sum(bool(entry["reference"]) for entry in entries) == 28
-    assert sum(entry["edition"] == "Free starter" for entry in entries) == 15
     return entries
 
 def read_showcases():
@@ -71,7 +70,10 @@ def build():
             raise ValueError(f"Paid editable demo source belongs outside the public starter: {path}")
     for entry in entries:
         path = ROOT / "styles" / entry["id"]
-        if (metadata := path / "demo.json").is_file():
+        if entry["edition"] == "Free starter":
+            metadata = path / "demo.json"
+            if not metadata.is_file():
+                raise ValueError(f"Missing runnable free demo: {metadata}")
             entry["demo"] = json.loads(metadata.read_text())
             assert (path / "SKILL.md").is_file() and (path / "scene" / "index.html").is_file()
     target = ROOT / "gallery" / "catalog.mjs"

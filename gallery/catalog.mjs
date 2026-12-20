@@ -723,8 +723,22 @@ export default [
     "family": "Glass, stone and sculptural surfaces",
     "dimension": "Hybrid",
     "motion": "Construct enclosed panes with dark leading, colored transmission, and traveling light across the assembled image.",
-    "edition": "Full collection",
-    "reference": "Stained Glass"
+    "edition": "Free starter",
+    "reference": "Stained Glass",
+    "demo": {
+      "title": "The Kingfisher Window",
+      "duration": 10,
+      "posterTime": 7.4,
+      "renderer": "Canvas 2D",
+      "source": "engine/glass.mjs",
+      "comparison": false,
+      "showcase": "Watch daylight cross a kingfisher, a cut-glass sun and riverside reeds, then spill into the room.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "marble-statue",

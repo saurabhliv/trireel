@@ -1,0 +1,14 @@
+{
+  "title": "The Kingfisher Window",
+  "duration": 10,
+  "posterTime": 7.4,
+  "renderer": "Canvas 2D",
+  "source": "engine/glass.mjs",
+  "comparison": false,
+  "showcase": "Watch daylight cross a kingfisher, a cut-glass sun and riverside reeds, then spill into the room.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

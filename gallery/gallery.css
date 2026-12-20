@@ -71,3 +71,7 @@ h2{font-size:clamp(27px,4vw,57px);letter-spacing:-.065em;line-height:1}
 .showcase-player video[data-frame="9:16"]{width:auto;height:64dvh;max-width:100%;margin-inline:auto}
 .showcase-controls select{background:var(--panel);border:1px solid var(--line);padding:5px}
 .showcase-controls a{text-decoration:underline;text-underline-offset:3px}
+
+.updates{max-width:1180px;margin:38px auto 64px;padding:28px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.updates h2{margin:0;font-size:clamp(1.65rem,4vw,2.6rem);line-height:1.12}
+.updates p{max-width:440px;color:var(--muted)}

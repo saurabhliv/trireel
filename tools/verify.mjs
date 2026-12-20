@@ -8,8 +8,8 @@ const runnable=entries.filter(entry=>entry.demo);
 assert.equal(entries.length,307);
 assert.equal(new Set(entries.map(entry=>entry.family)).size,38);
 assert.equal(entries.filter(entry=>entry.reference).length,28);
-assert.equal(new Set(entries.map(entry=>entry.id)).size,307);
-assert.equal(runnable.length,15);
+assert.equal(new Set(entries.map(entry=>entry.id)).size,entries.length);
+assert.equal(runnable.length,entries.filter(entry=>entry.edition==="Free starter").length);
 const showcases=entries.filter(entry=>entry.preview);
 assert.equal(showcases.length,3);
 for(const {id,preview,edition,research} of showcases){
@@ -73,4 +73,4 @@ assert.deepEqual(parseSrt("1\r\n00:00:00,000 --> 00:00:01,240\r\nएक छो�
   {start:0,end:1.24,text:"एक छोटी शुरुआत"},{start:1.24,end:2,text:"keep growing"}
 ]);
 assert.throws(()=>validateCues([{start:0,end:2,text:"a"},{start:1,end:3,text:"b"}]),/overlapping/);
-console.log("Verified 307 catalog entries, 3 video previews, 15 scene packages and deterministic draw commands at 7 times in both formats.");
+console.log(`Verified ${entries.length} catalog entries, ${showcases.length} video previews, ${runnable.length} scene packages and deterministic draw commands at 7 times in both formats.`);

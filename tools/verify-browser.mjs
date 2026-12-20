@@ -6,10 +6,15 @@ import {threeIDs} from "../engine/scenes.mjs";
 await browserSession(async (browser,base)=>{
   const gallery=await browser.newPage();
   await gallery.goto(base+"/?qa=1");
-  await gallery.getByText("Passed: 15 styles, 2 formats, 150 Canvas snapshots.").waitFor();
-  assert.equal(await gallery.locator("#results article").count(),18);
+  const runnable=entries.filter(entry=>entry.demo).length;
+  const previews=entries.filter(entry=>entry.preview).length;
+  await gallery.getByText(`Passed: ${runnable} styles, 2 formats, ${runnable*10} Canvas snapshots.`).waitFor();
+  assert.equal(await gallery.locator("#results article").count(),runnable+previews);
+  const signupLink=gallery.getByRole("link",{name:"Get collection updates"});
+  const signupUrl=await signupLink.getAttribute("href");
+  assert.match(signupUrl,/^https:\/\/docs\.google\.com\/forms\/d\/e\/[^/]+\/viewform$/);
   await gallery.locator("#status").selectOption("preview");
-  assert.equal(await gallery.locator("#results article").count(),3);
+  assert.equal(await gallery.locator("#results article").count(),previews);
   await gallery.getByRole("link",{name:"Watch Last Light",exact:true}).first().click();
   const player=gallery.getByRole("dialog",{name:"Last Light"});
   await player.waitFor();

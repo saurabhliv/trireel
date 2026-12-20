@@ -9,7 +9,7 @@
 </head>
 <body>
 <header class="mast"><a class="brand" href="./"><span class="mark" aria-hidden="true">◩</span> TriReel</a>
-<nav aria-label="Main navigation"><a href="#library">Library</a><a href="#comparison">Compare styles</a><a href="README.md">Setup</a></nav></header>
+<nav aria-label="Main navigation"><a href="#library">Library</a><a href="#comparison">Compare styles</a><a href="#updates">Collection updates</a><a href="README.md">Setup</a></nav></header>
 <main>
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
@@ -35,7 +35,7 @@
   <div class="section-line"><div><p class="kicker">STYLE INDEX</p><h2 id="library-title">Animation catalog</h2></div><p id="inventory" class="inventory"></p></div>
   <form id="filters" aria-label="Filter the catalog">
     <label class="search"><span>Search</span><input id="query" type="search" placeholder="Try watercolor or 3D…" autocomplete="off"></label>
-    <label>Status<select id="status"><option value="watch">Demos and previews</option><option value="demo">Runnable demos</option><option value="preview">Paid style previews</option><option value="">All entries</option><option value="planned">Planned</option></select></label>
+    <label>Status<select id="status"><option value="watch">Demos and previews</option><option value="demo">Runnable demos</option><option value="preview">Collection previews</option><option value="">All entries</option><option value="planned">Planned</option></select></label>
     <label>Medium<select id="medium"><option value="">All media</option></select></label>
     <label>Family<select id="family"><option value="">All families</option></select></label>
     <label>Edition<select id="edition"><option value="">All editions</option><option>Free starter</option><option>Full collection</option></select></label>
@@ -43,6 +43,14 @@
   <p class="result-count" id="matches" aria-live="polite"></p>
   <div id="results" class="results"></div>
   <button type="button" id="more" class="button" hidden>Show more styles</button>
+</section>
+<section id="updates" class="updates" aria-labelledby="updates-title">
+  <div>
+    <h2 id="updates-title">Follow the full collection</h2>
+    <p>We’re building toward 50 editable free styles in total across 2D, 3D and hybrid animation, plus 500+ additional films you can explore in the gallery.</p>
+    <p>Sign in with Google to register your verified email. Each account can sign up once.</p>
+    <a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfthn-bTmWSOdX1zTO3-1T9Cj_BfNM_FDXq_Y2KmqX8ntg8lQ/viewform" target="_blank" rel="noopener noreferrer">Get collection updates ↗</a>
+  </div>
 </section>
 </main>
 <dialog id="showcase-player" aria-labelledby="showcase-title" class="showcase-player">

@@ -2,7 +2,7 @@
 
 20 December 2026 · Planning inventory · Supersedes the 112-entry catalog
 
-**304 proposed catalog entries across 38 families.** The total covers visual styles, animation techniques, and reusable scene patterns. This inventory proposes 15 entries for the free Apache-2.0 starter and 289 additional entries for the one-time paid full collection. The paid package includes the starter entries. Every entry is planned.
+**304 proposed catalog entries across 38 families.** The total covers visual styles, animation techniques, and reusable scene patterns. This inventory identifies candidate techniques and their release track. The gallery shows which entries have a runnable free demo or a rendered collection preview. The launch targets are 50 editable free styles in total and 500+ additional collection previews.
 
 The 192 additions contain 56 dedicated 2D entries, 64 dedicated 3D entries, and 72 hybrid entries. The original 112 motion graphics and animation entries follow the expanded families below.
 
@@ -184,7 +184,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 
 | Entry | Distinct technique | Proposed edition |
 |---|---|---|
-| Stained glass | Construct enclosed panes with dark leading, colored transmission, and traveling light across the assembled image. | Full collection |
+| Stained glass | Construct enclosed panes with dark leading, colored transmission, and traveling light across the assembled image. | Free starter |
 | Marble statue | Sculpt an original form from geometry and use procedural stone veining, grazing light, and a slow orbit. | Full collection |
 | Porcelain glaze | Fire a smooth ceramic shape visually through a changing specular glaze with fine crackle. | Full collection |
 | Kintsugi-inspired ceramic repair | Join procedural ceramic fragments and grow gold-colored seams along the aligned break lines. | Full collection |

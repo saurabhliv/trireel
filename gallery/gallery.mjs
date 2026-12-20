@@ -25,7 +25,7 @@ function setShowcaseFormat(){
 function displayShowcase(entry){
   activeShowcase=entry;
   q("showcase-title").textContent=entry.preview.title;
-  q("showcase-style").textContent=entry.title+" · Paid style preview";
+  q("showcase-style").textContent=entry.title+" · Collection preview";
   q("showcase-sound").textContent=entry.preview.audio?"Original soundtrack":"Silent film";
   const ref=q("showcase-reference");
   ref.href=entry.research.url;
@@ -140,7 +140,7 @@ function card(entry){
     });
   }
   const details=make("div","",el,"card-copy");
-  make("p",entry.family+" · "+(entry.demo?"Starter demo":entry.preview?"Paid style preview":"Planned"),details,"meta");
+  make("p",entry.family+" · "+(entry.demo?"Starter demo":entry.preview?"Collection preview":"Planned"),details,"meta");
   make("h3",entry.title,details);
   make("p",entry.demo?.showcase||entry.preview?.description||entry.motion,details);
   if(entry.reference) make("p","Screenshot reference: "+entry.reference,details);

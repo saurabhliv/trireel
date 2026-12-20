@@ -1,18 +1,10 @@
-# Roadmap to 500+ verified styles
+# TriReel launch roadmap
 
-**Target: 520 released styles.** This is a quality target, with no committed date. The starting point on 20 December 2026 is 15 runnable starter demos and a 304-entry planning inventory. The inventory is a research input. Some entries may merge as their prototypes mature.
+The first release target is **50 free styles total** across 2D, 3D, hybrid animation and motion graphics. Each free style includes a playable demo, an editable recipe and source under Apache-2.0. Starter film exports include a credit and we request attribution for published work.
 
-| Milestone | What earns completion |
-| --- | --- |
-| Starter release | 15 tested scenes, a public gallery and verified aspect ratios. Check hosted Three.js and the export workflow before declaring those paths verified. |
-| 50 styles | Finish the strongest existing references first. Run a second pass for duplicates within drawing, painted media, particles and reveal techniques. |
-| 150 styles | Cover multiple ways of making motion across 2D illustration, stop-motion, 3D staging, simulation and motion graphics. Track which genres and user tasks are still missing. |
-| 300 styles | Reassess the original 304 candidates against actual demos. Replace weak entries with techniques from sources beyond the existing inventory. |
-| 520 styles | Reach 520 admitted styles with one watchable preview per style. Maintain coverage by medium and technique, and review near-neighbours in every intake. |
+The second target is **500+ additional styles with public, rendered previews**. Each preview will show a distinct technique and a scene built around a suitable subject. The original 304-entry research inventory provides starting points. The gallery tracks runnable styles, video previews and planned entries separately.
 
-## Goal completion
-
-Deliver the public, searchable catalog with per-style previews and a repeatable verification workflow. Include 15 editable starter styles under Apache-2.0, with an included end credit and an attribution request for finished films. Provide a one-time paid option for the full collection, with private delivery of editable sources, unlimited personal and commercial project use, and no required TriReel credit on finished films. Validate purchase and access before calling the paid tier released.
+Use the email form on the GitHub Pages gallery to register interest in the expanded collection. Google Forms holds responses privately, requires a verified Google account email and accepts one signup per account. Evaluate unique signups and feedback from creators using the starter before deciding whether to invest in a hosted renderer, checkout, paid delivery or an MCP integration.
 
 ## Admission
 
@@ -22,7 +14,7 @@ For each proposed style, keep a short research note with these fields.
 2. **Closest existing entry.** Compare the mechanism, visible behaviour and the creator's use case. If users would get the same result by changing subject, colour, camera angle, timing or aspect ratio, keep the proposal as a variant under the same style.
 3. **Showcase-quality original demo.** Choose a specific subject and a setting that make the technique readable. Add supporting objects, layered staging, light or secondary motion where they strengthen the composition. Give the film a clear opening, action and payoff. Record those timestamps, the editable inputs and the asset provenance. A mechanism test stays a prototype until a visual review confirms the demo works as a standalone showcase.
 4. **Verification.** Reproduce the demo from source. Verify seeking and the advertised ratios. Review direction, framing, pacing, readability, and whether the chosen subject demonstrates the defining technique at multiple points in both formats. Make one standalone demo or rendered preview publicly watchable. Use the edition terms appropriate to the release.
-5. **Count.** Report researched ideas, working prototypes and released styles separately. Only the last contributes to 520. An eventual largest-library claim requires a dated comparison with equivalent release criteria.
+5. **Count.** Report researched ideas, working prototypes and released styles separately. Count each unique released style once in its release track. An eventual largest-library claim requires a dated comparison with equivalent release criteria.
 
 ## First research pass
 
@@ -44,4 +36,6 @@ Read 20 December 2026. The comparisons below are based on the current 304-entry 
 - **Pinscreen relief, Last Light:** 12-second prototype. The relief emerges from a near-flat pin field, a sailboat enters the harbour, and a lighthouse beam sweeps the sea. Six timestamps replayed identically in landscape and portrait.
 - **Direct film scratching, Beneath the Surface:** 12-second prototype. Frame-local scratches form a diver, kelp, and a passing school of fish. Film advance and gate weave make individual frame marks visible. Six timestamps replayed identically in landscape and portrait.
 - **Optical soundtrack graphics, Signal Garden:** 12-second prototype. The same note events control graphical density and generate an original three-voice soundtrack. Six timestamps replayed identically in landscape and portrait, and the generated audio passed a non-silence and finite-sample check.
-- **Release count: 15. Prototype count for this batch: 3.** The three showcases have public video previews in both formats. Editable paid delivery and approved purchase terms remain open, so the previews are tracked separately from released styles.
+- **Baseline as of the original release.** The three showcases have public video previews in both formats.
+
+- **Stained glass, The Kingfisher Window:** Added to the editable starter. Separate panes form a kingfisher, reeds and a sun. A moving backlight changes the transmitted colours while the leaded pattern holds still.

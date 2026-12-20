@@ -2,7 +2,7 @@
 
 [Explore the live gallery](https://saurabhliv.github.io/trireel/) · [Compare five versions of The Seed](https://saurabhliv.github.io/trireel/#comparison) · [Download the offline gallery](preview.html) · [Read the catalog brief](TriReel-animation-catalog-v2.md)
 
-TriReel is a code-rendered animation library for Codex and other coding agents. The starter includes **15 original, 10-second demos**. The searchable catalog contains **307 entries in 38 families**, including the 28 deduplicated screenshot references. Three styles also have public video previews. The remaining **289 entries are planned**. The starter source uses Apache-2.0. See the [edition plan](docs/editions.md) for the starter’s attribution request and the planned one-time paid license for unlimited personal and commercial projects.
+TriReel is a code-rendered animation library for Codex and other coding agents. The starter includes **16 original, 10-second demos**. The searchable catalog contains **307 entries in 38 families**, including the 28 deduplicated screenshot references. Three styles also have public video previews. The remaining **288 entries are planned**. The starter source uses Apache-2.0. See the [edition plan](docs/editions.md) for the starter’s attribution request. Register for collection updates via the [gallery](https://saurabhliv.github.io/trireel/#updates).
 
 ## Demo gallery
 
@@ -68,6 +68,6 @@ The [v2 catalog](TriReel-animation-catalog-v2.md) is the source of truth for pla
 
 ### GitHub publishing
 
-The [catalog roadmap](docs/catalog-roadmap.md) targets 520 verified styles and records the research and admission criteria. The count grows as demos pass review.
+The [catalog roadmap](docs/catalog-roadmap.md) targets 50 editable free styles in total and 500+ additional rendered previews, with research and admission criteria for each style. The count grows as demos pass review.
 
-The GitHub workflow tests changes and builds a Pages artifact from the starter gallery. It bundles the pinned Three.js build and its license. The deploy job runs only on a manual dispatch from the public repository's `main` branch, after Pages is enabled with GitHub Actions in its settings. Preview-only material and paid editable sources belong outside the public repository. The open-source gallery is the GitHub Pages site. Checkout and paid delivery use a separate service.
+The GitHub workflow tests changes and builds a Pages artifact from the starter gallery. It bundles the pinned Three.js build and its license. The deploy job runs only on a manual dispatch from the public repository's `main` branch, after Pages is enabled with GitHub Actions in its settings. Preview films are published as rendered video. Explore them and follow collection updates on GitHub Pages.

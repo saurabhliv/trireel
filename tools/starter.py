@@ -6,6 +6,7 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "stained-glass": ("The Kingfisher Window", 7.4, "glass.mjs", "Build the bird, sun, reeds and background as separate glass panes. Keep their lead boundaries fixed and move the backlight behind them."),
     "paper-cut-out-puppets": ("The Seed", 8.4, "story-2d.mjs", "Layer warm paper hills and align articulated cutout limbs. Preserve hard edges and offset shadows."),
     "chalkboard-drawing": ("The Seed", 8.5, "story-2d.mjs", "Use four sparse offset chalk strokes per contour. Leave room for falling dust at the planting beat."),
     "warli-inspired-storytelling": ("The Seed", 8.9, "story-2d.mjs", "Use ivory figures with opposing triangular torsos on an earthen field. Let the neighbours join on the final beat."),
@@ -23,6 +24,7 @@ DEMOS = {
     "iris-aperture": ("Night to day", 3.2, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "stained-glass": "Watch daylight cross a kingfisher, a cut-glass sun and riverside reeds, then spill into the room.",
     'paper-cut-out-puppets': 'Walk a layered paper valley as a stream winds past snowcaps and butterflies cross the sun.',
     'chalkboard-drawing': 'Follow a gardener through a sketched mountain range, with chalk birds and drifting dust.',
     'warli-inspired-storytelling': 'Watch a village gather around a growing tree under a radiant sun, with line-drawn huts and dancing figures.',
@@ -78,6 +80,13 @@ def bootstrap():
                        "The figures use opposing triangles and the demo has an original scene and composition.")
         timeline = ("0–4.6 s approach; 4.6–5.7 s planting; 5.7–8.25 s growth; 8.25–10 s hold."
                     if id in PROOF else "Use the demo as the timing reference. Keep the final informational frame readable.")
+        if id == "stained-glass":
+            origin = ("Original procedural pane geometry and lighting. Material reference: "
+                      "[Stained Glass in Medieval Europe, The Metropolitan Museum of Art]"
+                      "(https://www.metmuseum.org/pt/essays/stained-glass-in-medieval-europe). "
+                      "Reviewed 20 December 2026.")
+            timeline = ("Reveal the leaded arch at 0 to 2.5 s, sweep daylight across the bird and reeds "
+                        "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
         folder = ROOT / "styles" / id
         (folder / "scene").mkdir(parents=True, exist_ok=True)
         (folder / "scene" / "index.html").write_text(SCENE.format(title=escape(title), demo=escape(demo), id=id))
