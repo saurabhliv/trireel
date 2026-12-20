@@ -10,14 +10,18 @@
 | 300 styles | Reassess the original 304 candidates against actual demos. Replace weak entries with techniques from sources beyond the existing inventory. |
 | 520 styles | Reach 520 admitted styles with one watchable preview per style. Maintain coverage by medium and technique, and review near-neighbours in every intake. |
 
+## Goal completion
+
+Deliver the public, searchable catalog with per-style previews and a repeatable verification workflow. Include 15 editable starter styles under Apache-2.0, with an included end credit and an attribution request for finished films. Provide a one-time paid option for the full collection, with private delivery of editable sources, unlimited personal and commercial project use, and no required TriReel credit on finished films. Validate purchase and access before calling the paid tier released.
+
 ## Admission
 
 For each proposed style, keep a short research note with these fields.
 
 1. **Technique and evidence.** Name the underlying method and cite a primary or expert source, such as an archive, museum, artist's documented workflow, technical paper or official documentation. Preserve the title, URL and access date.
 2. **Closest existing entry.** Compare the mechanism, visible behaviour and the creator's use case. If users would get the same result by changing subject, colour, camera angle, timing or aspect ratio, keep the proposal as a variant under the same style.
-3. **Original demonstration.** Choose a subject that exposes the method. Record timestamps for opening, action and payoff so reviewers can see what changes. Record source and asset provenance and the editable scene inputs.
-4. **Verification.** Reproduce the demo from source. Verify seeking and the advertised ratios, inspect multiple points visually and make one runnable demo or rendered preview available. Use the edition terms appropriate to the release.
+3. **Showcase-quality original demo.** Choose a specific subject and a setting that make the technique readable. Add supporting objects, layered staging, light or secondary motion where they strengthen the composition. Give the film a clear opening, action and payoff. Record those timestamps, the editable inputs and the asset provenance. A mechanism test stays a prototype until a visual review confirms the demo works as a standalone showcase.
+4. **Verification.** Reproduce the demo from source. Verify seeking and the advertised ratios. Review direction, framing, pacing, readability, and whether the chosen subject demonstrates the defining technique at multiple points in both formats. Make one standalone demo or rendered preview publicly watchable. Use the edition terms appropriate to the release.
 5. **Count.** Report researched ideas, working prototypes and released styles separately. Only the last contributes to 520. An eventual largest-library claim requires a dated comparison with equivalent release criteria.
 
 ## First research pass
