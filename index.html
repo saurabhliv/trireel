@@ -35,7 +35,7 @@
   <div class="section-line"><div><p class="kicker">STYLE INDEX</p><h2 id="library-title">Animation catalog</h2></div><p id="inventory" class="inventory"></p></div>
   <form id="filters" aria-label="Filter the catalog">
     <label class="search"><span>Search</span><input id="query" type="search" placeholder="Try watercolor or 3D…" autocomplete="off"></label>
-    <label>Status<select id="status"><option value="demo">Runnable demos</option><option value="">All entries</option><option value="planned">Planned</option></select></label>
+    <label>Status<select id="status"><option value="watch">Demos and previews</option><option value="demo">Runnable demos</option><option value="preview">Paid style previews</option><option value="">All entries</option><option value="planned">Planned</option></select></label>
     <label>Medium<select id="medium"><option value="">All media</option></select></label>
     <label>Family<select id="family"><option value="">All families</option></select></label>
     <label>Edition<select id="edition"><option value="">All editions</option><option>Free starter</option><option>Full collection</option></select></label>
@@ -45,6 +45,18 @@
   <button type="button" id="more" class="button" hidden>Show more styles</button>
 </section>
 </main>
+<dialog id="showcase-player" aria-labelledby="showcase-title" class="showcase-player">
+  <div class="showcase-heading">
+    <div><h2 id="showcase-title"></h2><p id="showcase-style"></p></div>
+    <form method="dialog"><button class="button" type="submit">Close</button></form>
+  </div>
+  <video id="showcase-video" controls playsinline preload="metadata" aria-label="Style preview"></video>
+  <div class="showcase-controls">
+    <label>Format <select id="showcase-format"><option>16:9</option><option>9:16</option></select></label>
+    <a id="showcase-reference" rel="noopener noreferrer" target="_blank"></a>
+    <span id="showcase-sound"></span>
+  </div>
+</dialog>
 <footer class="site-footer"><a class="brand" href="./"><span class="mark" aria-hidden="true">◩</span> TriReel</a><a href="TriReel-animation-catalog-v2.md">Catalog brief</a><a href="LICENSE">Apache-2.0</a></footer>
 <script type="module" src="gallery/gallery.mjs"></script>
 </body>

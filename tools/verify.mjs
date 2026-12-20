@@ -5,11 +5,24 @@ import {duration,paint,scenes,threeIDs} from "../engine/scenes.mjs";
 import {parseSrt,validateCues} from "./transcript.mjs";
 
 const runnable=entries.filter(entry=>entry.demo);
-assert.equal(entries.length,304);
+assert.equal(entries.length,307);
 assert.equal(new Set(entries.map(entry=>entry.family)).size,38);
 assert.equal(entries.filter(entry=>entry.reference).length,28);
-assert.equal(new Set(entries.map(entry=>entry.id)).size,304);
+assert.equal(new Set(entries.map(entry=>entry.id)).size,307);
 assert.equal(runnable.length,15);
+const showcases=entries.filter(entry=>entry.preview);
+assert.equal(showcases.length,3);
+for(const {id,preview,edition,research} of showcases){
+  assert.equal(edition,"Full collection");
+  assert.ok(research.url.startsWith("https://"));
+  assert.deepEqual(Object.keys(preview.formats),["16:9","9:16"]);
+  for(const {src,poster} of Object.values(preview.formats)){
+    assert.match(src,/^media\/showcases\/[a-z0-9-]+\.(mp4|webm)$/);
+    assert.match(poster,/^media\/showcases\/[a-z0-9-]+\.jpg$/);
+    const files=await Promise.all([src,poster].map(name=>readFile(new URL("../"+name,import.meta.url))));
+    assert.ok(files.every(file=>file.length>1000),id+" has missing media");
+  }
+}
 assert.deepEqual(runnable.map(entry=>entry.id).sort(),Object.keys(scenes).sort());
 assert.equal(runnable.filter(entry=>entry.demo.comparison).length,5);
 for(const {id,demo,edition} of runnable){
@@ -60,4 +73,4 @@ assert.deepEqual(parseSrt("1\r\n00:00:00,000 --> 00:00:01,240\r\nएक छो�
   {start:0,end:1.24,text:"एक छोटी शुरुआत"},{start:1.24,end:2,text:"keep growing"}
 ]);
 assert.throws(()=>validateCues([{start:0,end:2,text:"a"},{start:1,end:3,text:"b"}]),/overlapping/);
-console.log("Verified 304 catalog entries, 15 scene packages and deterministic draw commands at 7 times in both formats.");
+console.log("Verified 307 catalog entries, 3 video previews, 15 scene packages and deterministic draw commands at 7 times in both formats.");

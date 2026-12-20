@@ -7,7 +7,21 @@ await browserSession(async (browser,base)=>{
   const gallery=await browser.newPage();
   await gallery.goto(base+"/?qa=1");
   await gallery.getByText("Passed: 15 styles, 2 formats, 150 Canvas snapshots.").waitFor();
-  assert.equal(await gallery.locator("#results article").count(),15);
+  assert.equal(await gallery.locator("#results article").count(),18);
+  await gallery.locator("#status").selectOption("preview");
+  assert.equal(await gallery.locator("#results article").count(),3);
+  await gallery.getByRole("link",{name:"Watch Last Light",exact:true}).first().click();
+  const player=gallery.getByRole("dialog",{name:"Last Light"});
+  await player.waitFor();
+  const video=player.locator("video");
+  await video.evaluate(media=>{
+    if(!media.getAttribute("src")) throw Error("Missing preview source");
+  });
+  await player.getByLabel("Format").selectOption("9:16");
+  assert.match(await video.getAttribute("src"),/last-light-9x16\.(mp4|webm)$/);
+  await player.getByRole("button",{name:"Close"}).click();
+  await gallery.locator("#status").selectOption("");
+
   await gallery.locator("#query").fill("watercolor");
   await gallery.getByRole("heading",{name:"Watercolor wash"}).waitFor();
   assert.match(await gallery.locator("#matches").textContent(),/Showing 1 of 1/);

@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = ROOT / "TriReel-animation-catalog-v2.md"
+SHOWCASES = ROOT / "gallery" / "showcases.json"
 
 def slug(title):
     return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
@@ -39,8 +40,28 @@ def read_catalog():
     assert sum(entry["edition"] == "Free starter" for entry in entries) == 15
     return entries
 
+def read_showcases():
+    """Resolve public media without publishing any editable showcase files."""
+    entries = json.loads(SHOWCASES.read_text())
+    for entry in entries:
+        assert entry["id"] == slug(entry["title"]), entry["id"]
+        entry["edition"] = "Full collection"
+        preview = entry["preview"]
+        stem = preview.pop("stem")
+        assert stem == slug(preview["title"])
+        preview["formats"] = {}
+        for key, suffix in (("16:9", "16x9"), ("9:16", "9x16")):
+            prefix = f"media/showcases/{stem}-{suffix}"
+            videos = [f"{prefix}.{ext}" for ext in ("mp4", "webm") if (ROOT / f"{prefix}.{ext}").is_file()]
+            poster = f"{prefix}.jpg"
+            if len(videos) != 1 or not (ROOT / poster).is_file():
+                raise ValueError(f"Expected exactly one encoded film and poster for {prefix}")
+            preview["formats"][key] = {"src": videos[0], "poster": poster}
+    return entries
+
 def build():
-    entries = read_catalog()
+    entries = read_catalog() + read_showcases()
+    assert len(entries) == len({entry["id"] for entry in entries})
     by_id = {entry["id"]: entry for entry in entries}
     for path in (ROOT / "styles").glob("*/demo.json"):
         id = path.parent.name

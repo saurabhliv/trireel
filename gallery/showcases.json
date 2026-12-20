@@ -1,0 +1,56 @@
+[
+  {
+    "id": "pinscreen-relief",
+    "title": "Pinscreen relief",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Animate pin heights and sweep a grazing light so a new relief appears through cast shadows.",
+    "research": {
+      "title": "Animation Techniques: Pinscreen",
+      "url": "https://blog.nfb.ca/blog/2018/07/25/animation-techniques-pinscreen/"
+    },
+    "preview": {
+      "title": "Last Light",
+      "description": "A lighthouse rises from a field of pins. Its beam sweeps the bay as a sailboat crosses textured water.",
+      "stem": "last-light",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "direct-film-scratching",
+    "title": "Direct film scratching",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Draw independent scratch marks onto successive film frames, with visible film advance and gate weave.",
+    "research": {
+      "title": "Free Radicals",
+      "url": "https://www.ngataonga.org.nz/search-use-collection/search/F7706/"
+    },
+    "preview": {
+      "title": "Beneath the Surface",
+      "description": "An etched diver descends through kelp, meets a school of fish, and rises into a column of light.",
+      "stem": "beneath-the-surface",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "optical-soundtrack-graphics",
+    "title": "Optical soundtrack graphics",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Use one original score to generate both the graphic marks and the soundtrack.",
+    "research": {
+      "title": "Synchromy",
+      "url": "https://www.nfb.ca/film/synchromy/"
+    },
+    "preview": {
+      "title": "Signal Garden",
+      "description": "Three rhythms animate a garden of graphic forms. The same score draws the strips and synthesizes the audio.",
+      "stem": "signal-garden",
+      "duration": 12,
+      "audio": true
+    }
+  }
+]

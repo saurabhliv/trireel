@@ -3056,5 +3056,89 @@ export default [
     "edition": "Full collection",
     "reference": null,
     "use": "Explaining quantities"
+  },
+  {
+    "id": "pinscreen-relief",
+    "title": "Pinscreen relief",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Animate pin heights and sweep a grazing light so a new relief appears through cast shadows.",
+    "research": {
+      "title": "Animation Techniques: Pinscreen",
+      "url": "https://blog.nfb.ca/blog/2018/07/25/animation-techniques-pinscreen/"
+    },
+    "preview": {
+      "title": "Last Light",
+      "description": "A lighthouse rises from a field of pins. Its beam sweeps the bay as a sailboat crosses textured water.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/last-light-16x9.mp4",
+          "poster": "media/showcases/last-light-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/last-light-9x16.mp4",
+          "poster": "media/showcases/last-light-9x16.jpg"
+        }
+      }
+    },
+    "edition": "Full collection"
+  },
+  {
+    "id": "direct-film-scratching",
+    "title": "Direct film scratching",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Draw independent scratch marks onto successive film frames, with visible film advance and gate weave.",
+    "research": {
+      "title": "Free Radicals",
+      "url": "https://www.ngataonga.org.nz/search-use-collection/search/F7706/"
+    },
+    "preview": {
+      "title": "Beneath the Surface",
+      "description": "An etched diver descends through kelp, meets a school of fish, and rises into a column of light.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/beneath-the-surface-16x9.mp4",
+          "poster": "media/showcases/beneath-the-surface-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/beneath-the-surface-9x16.mp4",
+          "poster": "media/showcases/beneath-the-surface-9x16.jpg"
+        }
+      }
+    },
+    "edition": "Full collection"
+  },
+  {
+    "id": "optical-soundtrack-graphics",
+    "title": "Optical soundtrack graphics",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Use one original score to generate both the graphic marks and the soundtrack.",
+    "research": {
+      "title": "Synchromy",
+      "url": "https://www.nfb.ca/film/synchromy/"
+    },
+    "preview": {
+      "title": "Signal Garden",
+      "description": "Three rhythms animate a garden of graphic forms. The same score draws the strips and synthesizes the audio.",
+      "duration": 12,
+      "audio": true,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/signal-garden-16x9.mp4",
+          "poster": "media/showcases/signal-garden-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/signal-garden-9x16.mp4",
+          "poster": "media/showcases/signal-garden-9x16.jpg"
+        }
+      }
+    },
+    "edition": "Full collection"
   }
 ];

@@ -4,7 +4,7 @@ import argparse
 import json
 import shutil
 from pathlib import Path
-from catalog import ROOT, read_catalog
+from catalog import ROOT, read_catalog, read_showcases
 
 def build(destination: Path, software_only: bool):
     # A fresh directory makes this build fail closed when the destination
@@ -32,6 +32,12 @@ def build(destination: Path, software_only: bool):
             path = destination / folder / name
             path.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / folder / name, path)
+    for entry in read_showcases():
+        for assets in entry["preview"]["formats"].values():
+            for name in assets.values():
+                path = destination / name
+                path.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(ROOT / name, path)
     modules = ROOT / "node_modules" / "three"
     if not software_only:
         expected = json.loads((ROOT / "package.json").read_text())["dependencies"]["three"]
