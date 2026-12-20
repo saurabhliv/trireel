@@ -1,0 +1,14 @@
+{
+  "title": "Night to day",
+  "duration": 10,
+  "posterTime": 3.2,
+  "renderer": "Canvas 2D",
+  "source": "engine/motion.mjs",
+  "comparison": false,
+  "showcase": "Open a moonlit mountain valley onto a sunrise with a winding path and crossing butterflies.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

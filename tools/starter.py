@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Bootstrap metadata and portable entry points for the starter styles."""
+import json
+from html import escape
+from catalog import ROOT, read_catalog
+
+# Demo title, poster second, editable source and staging notes.
+DEMOS = {
+    "paper-cut-out-puppets": ("The Seed", 8.4, "story-2d.mjs", "Layer warm paper hills and align articulated cutout limbs. Preserve hard edges and offset shadows."),
+    "chalkboard-drawing": ("The Seed", 8.5, "story-2d.mjs", "Use four sparse offset chalk strokes per contour. Leave room for falling dust at the planting beat."),
+    "warli-inspired-storytelling": ("The Seed", 8.9, "story-2d.mjs", "Use ivory figures with opposing triangular torsos on an earthen field. Let the neighbours join on the final beat."),
+    "clay-stop-motion": ("The Seed", 8.3, "scenes-3d.mjs", "Stage matte, squat forms on a textured miniature set and hold each pose on an 11 Hz timeline."),
+    "cinematic-3d-narrative": ("The Seed", 8.7, "scenes-3d.mjs", "Move from the approach to a closer planting shot, then pull back for the tree reveal."),
+    "exploded-product": ("Inside the Relay", 5.1, "scenes-3d.mjs", "Use a cool-lit studio, a warm battery layer and four aligned callouts. Orbit, separate, hold and reassemble."),
+    "isometric-city": ("The city wakes", 5.0, "scenes-3d.mjs", "Use an orthographic camera, fixed lot positions and a staggered vertical rise. Keep transport on the road."),
+    "staggered-headline": ("Make motion matter", 3.0, "motion.mjs", "Stack three large words behind masks. Offset the baseline reveals by 390 ms and settle each overshoot."),
+    "caption-highlight": ("Words in focus", 3.1, "motion.mjs", "Use UTF-8 cue text with start and end times in seconds. Highlight one cue and retain neighbouring phrases."),
+    "ranked-bars": ("Where time goes", 3.0, "motion.mjs", "Share one fixed scale and baseline. Grow each measure and round its live value during playback."),
+    "spirograph": ("Rose engine", 6.8, "motion.mjs", "Trace a rolling-circle equation with a single advancing head. Keep the full path faintly visible."),
+    "comet-trails": ("Night crossing", 4.0, "motion.mjs", "Derive path phase, altitude and velocity from a seed. Use a transparent-to-bright trail per particle."),
+    "hub-and-spokes": ("One to many", 3.2, "motion.mjs", "Expand six radial edges from the hub and send timed pulses after each endpoint appears."),
+    "blueprint-plan": ("Field station", 7.0, "motion.mjs", "Draw the exterior and partitions in measured strokes. Fade in dimension arrows and room labels after the plan."),
+    "iris-aperture": ("Night to day", 3.2, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
+}
+SHOWCASES = {
+    'paper-cut-out-puppets': 'Walk a layered paper valley as a stream winds past snowcaps and butterflies cross the sun.',
+    'chalkboard-drawing': 'Follow a gardener through a sketched mountain range, with chalk birds and drifting dust.',
+    'warli-inspired-storytelling': 'Watch a village gather around a growing tree under a radiant sun, with line-drawn huts and dancing figures.',
+    'clay-stop-motion': 'Discover a miniature garden with wildflowers, a crawling snail and stepped butterfly wings.',
+    'cinematic-3d-narrative': 'Follow a gardener through dusk mist, mountain silhouettes and fireflies across three camera setups.',
+    'exploded-product': 'Inspect the recorder’s battery cells, circuit board and display as it separates, reassembles and powers on.',
+    'isometric-city': 'Watch a tram pass lit towers, a pocket park and a rooftop solar array.',
+    'staggered-headline': 'Watch three words overshoot their baselines against a rotating graphic emblem.',
+    'caption-highlight': 'Follow the active Hindi and English cues against a timing strip.',
+    'ranked-bars': 'Compare five categories on a shared scale and watch their total resolve.',
+    'spirograph': 'Follow a tracing point and its rolling construction circle as they draw a rosette.',
+    'comet-trails': 'Watch seeded meteor trails pass over a crescent moon and a lit observatory.',
+    'hub-and-spokes': 'Follow individual signal pulses from a radar-style hub to six stations.',
+    'blueprint-plan': 'Watch a field station assemble line by line, down to furnishings, windows and dimensions.',
+    'iris-aperture': 'Open a moonlit mountain valley onto a sunrise with a winding path and crossing butterflies.',
+}
+PROOF = ["paper-cut-out-puppets", "chalkboard-drawing", "warli-inspired-storytelling", "clay-stop-motion", "cinematic-3d-narrative"]
+MESH = {"clay-stop-motion", "cinematic-3d-narrative", "exploded-product", "isometric-city"}
+SCENE = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} | TriReel</title>
+<link rel="stylesheet" href="../../../engine/player.css">
+</head>
+<body data-scene="{id}">
+<header><a href="../../../">TriReel gallery</a><strong>{demo}</strong><span id="renderer"></span></header>
+<main><canvas aria-label="{title} animated demo"></canvas></main>
+<footer>
+<button type="button" id="toggle">Play</button>
+<input aria-label="Timeline" type="range" min="0" max="10" step=".01" value="0">
+<output aria-label="Time"></output>
+<label>Frame <select id="aspect"><option>16:9</option><option>9:16</option></select></label>
+<a href="../SKILL.md">Style instructions</a>
+</footer>
+<script type="module" src="../../../engine/player.mjs"></script>
+</body></html>
+"""
+
+def bootstrap():
+    entries = {entry["id"]: entry for entry in read_catalog() if entry["edition"] == "Free starter"}
+    assert entries.keys() == DEMOS.keys() == SHOWCASES.keys()
+    for id, (demo, second, source, notes) in DEMOS.items():
+        entry = entries[id]
+        title = entry["title"]
+        is_mesh = id in MESH
+        renderer = "Three.js with Canvas software projection fallback" if is_mesh else "Canvas 2D"
+        origin = "Original procedural artwork and motion. Uses the browser's system fonts."
+        if id == "warli-inspired-storytelling":
+            origin += (" Visual reference: [Untitled II, attributed to Jivya Soma Mashe, "
+                       "Seattle Art Museum](https://art.seattleartmuseum.org/objects/49211/untitled-ii). "
+                       "The figures use opposing triangles and the demo has an original scene and composition.")
+        timeline = ("0–4.6 s approach; 4.6–5.7 s planting; 5.7–8.25 s growth; 8.25–10 s hold."
+                    if id in PROOF else "Use the demo as the timing reference. Keep the final informational frame readable.")
+        folder = ROOT / "styles" / id
+        (folder / "scene").mkdir(parents=True, exist_ok=True)
+        (folder / "scene" / "index.html").write_text(SCENE.format(title=escape(title), demo=escape(demo), id=id))
+        (folder / "demo.json").write_text(json.dumps({
+            "title": demo, "duration": 10, "posterTime": second, "renderer": renderer,
+            "source": "engine/" + source, "comparison": id in PROOF,
+            "showcase": SHOWCASES[id],
+            "formats": ["16:9", "9:16"], "assets": "Original procedural geometry and artwork"
+        }, indent=2) + "\n")
+        skill = f"""---
+name: {id}
+description: Create a {title.lower()} animated film using this TriReel style and deterministic browser rendering.
+---
+
+# {title}
+
+{SHOWCASES[id]}
+
+{notes}
+
+## Scene recipe
+
+1. Start from [the demo](scene/index.html) and edit [the renderer](../../engine/{source}).
+2. {timeline}
+3. Accept seconds as the timeline input. Keep all poses seekable and resolve randomness from a fixed seed.
+4. Reframe for 16:9 and 9:16. Use the title-safe and action-safe areas of each output.
+5. Run `./render.sh {id} --aspect 9:16` and inspect the opening, midpoint, and final hold. The demo is 10 seconds.
+
+## Renderer and provenance
+
+{renderer}. {origin}
+"""
+        (folder / "SKILL.md").write_text(skill)
+        (folder / "STYLE.md").write_text(f"# {title}\n\n[Style and scene recipe](SKILL.md) · [Demo](scene/index.html)\n\n{notes}\n")
+if __name__ == "__main__":
+    bootstrap()

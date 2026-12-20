@@ -1,0 +1,14 @@
+{
+  "title": "Inside the Relay",
+  "duration": 10,
+  "posterTime": 5.1,
+  "renderer": "Three.js with Canvas software projection fallback",
+  "source": "engine/scenes-3d.mjs",
+  "comparison": false,
+  "showcase": "Inspect the recorder\u2019s battery cells, circuit board and display as it separates, reassembles and powers on.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

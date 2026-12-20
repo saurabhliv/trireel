@@ -1,0 +1,19 @@
+{
+  "name": "trireel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "catalog": "python3 tools/catalog.py",
+    "serve": "python3 -m http.server 8765 --bind 127.0.0.1",
+    "verify": "node tools/verify.mjs",
+    "verify:browser": "node tools/verify-browser.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}

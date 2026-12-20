@@ -1,0 +1,34 @@
+import assert from "node:assert/strict";
+import {browserSession,loadDemo} from "./browser.mjs";
+import entries from "../gallery/catalog.mjs";
+import {threeIDs} from "../engine/scenes.mjs";
+
+await browserSession(async (browser,base)=>{
+  const gallery=await browser.newPage();
+  await gallery.goto(base+"/?qa=1");
+  await gallery.getByText("Passed: 15 styles, 2 formats, 150 Canvas snapshots.").waitFor();
+  assert.equal(await gallery.locator("#results article").count(),15);
+  await gallery.locator("#query").fill("watercolor");
+  await gallery.getByRole("heading",{name:"Watercolor wash"}).waitFor();
+  assert.match(await gallery.locator("#matches").textContent(),/Showing 1 of 1/);
+  await gallery.close();
+  for(const {id,demo} of entries.filter(entry=>entry.demo)){
+    const requiredRenderer=threeIDs.has(id)?"three":undefined;
+    for(const format of demo.formats){
+      const page=await loadDemo(browser,base,id,format,false,requiredRenderer);
+      const result=await page.evaluate(second=>{
+        const player=window.trireel;
+        const canvas=document.querySelector("canvas");
+        player.seek(second); const first=canvas.toDataURL();
+        player.seek(0); const opening=canvas.toDataURL();
+        player.seek(second); const replay=canvas.toDataURL();
+        return {format:player.format,renderer:player.renderer,equal:first===replay,changed:first!==opening};
+      },demo.posterTime);
+      assert.equal(result.format,format);
+      assert.ok(result.equal&&result.changed,id);
+      if(requiredRenderer) assert.equal(result.renderer,"Three.js");
+      await page.close();
+    }
+  }
+  console.log("Verified served scene playback, browser filtering, and stable framebuffer pixels.");
+});

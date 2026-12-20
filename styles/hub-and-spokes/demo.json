@@ -1,0 +1,14 @@
+{
+  "title": "One to many",
+  "duration": 10,
+  "posterTime": 3.2,
+  "renderer": "Canvas 2D",
+  "source": "engine/motion.mjs",
+  "comparison": false,
+  "showcase": "Follow individual signal pulses from a radar-style hub to six stations.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

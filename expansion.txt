@@ -1,0 +1,216 @@
+# 2D | Painted media
+Watercolor wash | Carry transparent pigment outward through a wetness map, with pooling at drying edges.
+Oil painting and impasto | Build opaque color in directional brush passes, then relight procedural ridges as the camera pans.
+Ink wash painting | Vary darkness and edge bleed along pressure-driven, mostly monochrome strokes on absorbent paper.
+Gouache illustration | Block in matte opaque shapes, then drag visibly dry highlights across their edges.
+Wet-on-wet marbling | Advect floating color around animated comb paths and pull the finished pattern onto paper.
+Fresco mural | Expose matte pigment in successive plaster patches, with cracks and worn edges tracked to the wall.
+Sgraffito reveal | Scratch through a moving top coat to expose a contrasting layer in rough-edged marks.
+Pointillist painting | Lay down separate color dots in timed clusters that resolve into a subject at viewing distance.
+# 2D | Drawing and mark-making
+Pencil sketch | Draw pressure-varying graphite contours, then hatch the shadow planes by stroke direction.
+Crayon drawing | Layer wax marks over coarse paper grain, leaving broken coverage and overlapping colors.
+Chalkboard drawing | Draw dusty strokes, let chalk particles fall, and leave faint marks after a scripted erasure.
+Charcoal sketch | Lay down soft black masses, drag a smudge across them, and lift highlights with an eraser mask.
+Ballpoint crosshatch | Build tonal depth with tightly spaced directional lines and occasional doubled strokes.
+Pen-and-ink technical illustration | Draw precise contours at controlled line weights and alternate straight and stippled shading.
+Marker rendering | Fill adjacent translucent marker passes with visible dark overlaps and directional streaks.
+Continuous-line drawing | Morph one uninterrupted pen path through successive readable forms without lifting it.
+# 2D | Printmaking and graphic illustration
+Ukiyo-e-inspired woodblock | Register separate color-block passes, with carved contours and grain visible as each block lands.
+Linocut print | Carve irregular white channels out of thick black silhouettes and reveal the inked plate in one press.
+Risograph registration | Separate the graphic into translucent spot-color plates and misregister them during an animated print pass.
+Screenprint squeegee | Wipe flat spot colors through separate stencil screens and add visible overprint at intersections.
+Comic book panels | Stage action inside bordered panels and use timed panels, speech balloons, and graphic impact marks.
+Newspaper comic strip | Time a gag across a horizontal row of fixed frames with repeated staging and a final reveal.
+Engraved banknote illustration | Route tightly spaced curved lines around form and deepen tone through crossing densities.
+Letterpress impression | Press stiff type into simulated paper fibers while ink gathers at the type edges.
+# 2D | Indian painting traditions
+Madhubani-inspired illustration | Fill original outlined figures with repeating interior patterns and reveal a decorative frame in passes.
+Warli-inspired storytelling | Stage triangular figures in a group activity and use a repeating collective movement.
+Indian miniature-inspired painting | Stage an original scene with ornamental borders and layered viewpoints, then animate a measured procession.
+Kalamkari-inspired textile | Trace an original motif along visibly hand-drawn contours and apply color in discrete dye passes.
+Gond-inspired patterned forms | Build organic subjects from repeated dot and dash marks that travel along their contours.
+Pattachitra-inspired scroll | Unfurl an original continuous narrative across cloth-like panels framed by repeating borders.
+Phad-inspired painted narrative | Guide attention across a long original painted tableau by lighting one scene at a time.
+Pichwai-inspired decorative tableau | Repeat original botanical and architectural motifs in a symmetrical scene with slow layered movement.
+# Hybrid | Paper, collage and puppetry
+Folded papercraft | Fold scored paper faces around creases and lock tabs into a freestanding shape.
+Paper cut-out puppets | Rotate articulated flat cutouts at pinned joints with visible cut edges and offset shadows.
+Shadow puppet theatre | Backlight articulated silhouettes and vary softness and scale as they move away from the screen.
+Torn-paper collage | Assemble rough-edged fragments with tactile seams, parallax, and interrupted hand-placed motion.
+Accordion pop-up book | Couple a page turn to linked paper folds that raise a scene from the spine.
+Paper quilling | Uncoil narrow colored strips into spirals and arrange them into raised decorative forms.
+Origami crease fold | Compose rigid folds in sequence around shared crease axes from one continuous sheet.
+Decoupage layers | Apply cut shapes over an object in staggered overlapping passes, with exposed paper edges.
+# Hybrid | Tactile animation and miniatures
+Clay stop-motion | Pose squat clay forms on stepped frames, with squash, fingerprints, and slight surface irregularity.
+Needle-felt stop-motion | Build fuzzy silhouettes with procedural fibers and hold handmade poses on stepped frames.
+Sand animation | Push weighted grain fields across a lit surface to erase one silhouette and form another.
+Wind-up tin toy | Wind a key and transfer its rotation into a short, mechanically linked motion cycle on painted metal.
+Wooden peg puppets | Rotate carved segments on visible dowels and hold poses against a small stage.
+Miniature diorama | Move focus through a small procedural set with deliberate scale cues and tabletop lighting.
+Embroidery stitches | Build visible loops one by one along a fabric-backed path with thread tension and shadow.
+Yarn stop-motion | Move a continuous strand across a tabletop into mutable silhouettes while maintaining its visible twist.
+# 2D | Character design and motion
+Rubber-hose cartoon | Animate limbs with bending curves, loose jointless arcs, and offset squash-and-stretch timing.
+Limited anime action | Alternate drawn holds with brief high-impact pose changes, smears, and moving backgrounds.
+Fairytale anime | Animate a gently drawn character against layered painted-looking scenery with restrained acting and drifting atmospheric details.
+Cel animation | Composite separately colored character cels and fixed backgrounds using held drawings and replacement poses.
+Rotoscope-inspired linework | Trace projected poses from an original procedural rig into subtly irregular per-frame contours.
+Pixel-art character acting | Use discrete original pixel poses, stepped shading, and economical keyframe timing.
+Silhouette acting | Convey intent using only poses and clean negative space, with the camera held until the gesture reads.
+Animated doodle character | Use loose, redrawn contours and exaggerated pose accents to make simple figures feel hand-drawn.
+# 3D | Character acting and performance
+Stylized 3D character film | Build an original rounded character with expressive proportions, lit materials, and staged facial and body acting.
+Cinematic 3D narrative | Stage an original sequence with shot changes, camera blocking, motivated lighting, and depth cues.
+Procedural biped locomotion | Blend gait phases, foot locking, pelvis motion, and stride changes.
+Procedural quadruped gaits | Drive phase-offset contact patterns that transition between four-legged gaits.
+Facial expression and lip sync | Combine editable expression shapes and timed mouth poses from a supplied phoneme or cue track.
+Motion retargeting | Map an original synthetic movement sequence across different rig proportions while preserving contacts.
+Inverse-kinematic manipulation | Reach and reposition an object while maintaining planted feet and plausible limb angles.
+Cloth secondary acting | Drive fabric lag and settling from character motion without changing the primary performance.
+# Hybrid | Retro, graphic and optical worlds
+Synthwave landscape | Move a perspective grid toward camera beneath a banded sun and chromatic horizon silhouettes.
+8-bit parallax platform world | Scroll separately tiled background planes at distinct pixel-snapped speeds.
+Vaporwave collage | Stage floating geometry, tiled portals, and slow camera drift inside a pastel digital set.
+Silhouette noir | Pass hard shadows across a restricted grayscale scene to reveal character position and environment.
+Optical toy zoetrope | Animate discrete poses around a rotating cylinder and synchronize viewing through slits.
+Kaleidoscope chamber | Rotate and mirror a procedural motif into repeated angular sectors.
+Op-art tunnel | Use displaced black-and-white contours to imply depth changes through optical motion.
+Chromolithograph poster | Reveal broad historical print-like color plates beneath fine ornamental borders.
+# Hybrid | Glass, stone and sculptural surfaces
+Stained glass | Construct enclosed panes with dark leading, colored transmission, and traveling light across the assembled image.
+Marble statue | Sculpt an original form from geometry and use procedural stone veining, grazing light, and a slow orbit.
+Porcelain glaze | Fire a smooth ceramic shape visually through a changing specular glaze with fine crackle.
+Kintsugi-inspired ceramic repair | Join procedural ceramic fragments and grow gold-colored seams along the aligned break lines.
+Obsidian facets | Sweep a hard light across sharp dark facets that appear as a larger form rotates.
+Brushed metal machining | Make tool passes leave directional striations that change the surface highlight direction.
+Iridescent foil | Morph a foil surface and shift reflected hue with viewing angle and controlled wrinkles.
+Frosted glass engraving | Trace frosted grooves across a translucent sheet and use refraction to distort a background pattern.
+# 2D | Scene composition and camera
+Multiplane scenic parallax | Separate foreground, midground, and background onto independently moving planes.
+Cross-section storybook | Open a layered illustrated building to follow activity occurring across rooms.
+Silhouette panorama | Pan across discrete skyline layers with scale cues and a continuously moving horizon.
+Continuous line-of-action shot | Follow a single continuous screen-space motion that leads the viewer between staged subjects.
+Split-screen parallel action | Synchronize two independent illustrated scenes at a shared visual beat.
+Match-cut montage | Link different subjects using aligned shapes, direction, or action at hard cuts.
+Time-lapse illustration | Show a scene changing over a compressed day with shifting shadows and recurring moving elements.
+Spotlit stage blocking | Follow performers with independently animated spotlights across a fixed theatrical scene.
+# 3D | Camera and presentation
+Dolly zoom | Coordinate camera distance and focal length to preserve subject scale while the background compresses.
+Rack focus reveal | Move the focus plane from a foreground subject to a distant subject during one shot.
+Macro product tracking | Track a shallow focus plane along small surface details with physically plausible depth cues.
+Turntable product film | Rotate a modeled object under fixed studio lights with controlled reveal angles.
+Crane establishing shot | Rise from a near detail into a wider spatial layout with purposeful framing.
+First-person simulated flight | Steer a camera along a smooth position-and-orientation path with coordinated banking.
+Room-to-room walkthrough | Pass through connected interior spaces while maintaining camera height and continuous orientation.
+Long-take orbit transition | Use an occluding object during a moving orbit as a concealed cut between layouts.
+# 3D | Geometry and structural transforms
+Boolean solid reveal | Animate constructive geometry operations to expose how intersecting forms build a solid.
+Marching-cubes metamorphosis | Merge implicit fields and rebuild a continuous surface as their centers move.
+Subdivision growth | Progressively refine a coarse control cage into a smooth surface while preserving silhouette intent.
+Twist extrusion | Extrude changing profiles and vary twist as the form grows along its axis.
+Fracture and reassembly | Split a volumetric object into seeded pieces and reassemble it into its source form.
+Mesh unfolding | Unfold connected mesh faces into a flat net while preserving their shared edges.
+Surface remeshing transition | Transform an original surface across wireframe densities while maintaining a recognizable shape.
+Parametric shell growth | Generate an expanding spiral shell with changing cross-section and clearly visible growth bands.
+# 3D | Physical simulation
+Rigid-body tower collapse | Drop a support and permit stacked parts to fall, collide, and settle in simulation.
+Cloth drape and fold | Release a subdivided sheet over a form and animate the resulting folds.
+Soft-body impact | Deform a flexible object on impact and let its volume and shape recover over time.
+Granular avalanche | Let interacting granular particles form a slope, slip, and find a stable pile.
+Shallow-water propagation | Cause a surface disturbance that travels, reflects from edges, and interferes.
+Viscous flow ribbon | Extrude a flowing ribbon whose outline responds to bent motion and slowing flow.
+Procedural smoke advection | Move a density field through a curl-driven velocity field with diffusion and dissipation.
+Hair or fiber dynamics | Deform procedural strands around form and forces while maintaining their roots and lag.
+# Hybrid | Atmospheric effects
+Volumetric light shafts | Cast animated beams through a procedural density field and occlude them behind objects.
+Stage fog crawl | Move layered low fog across a floor and thin it around heated or lit regions.
+Storm front | Advance layered cloud structures, rain curtains, and occasional branching flashes across a landscape.
+Cloudscape boil | Evolve nested cloud volumes slowly while drifting them past a shared sun direction.
+Heat haze refraction | Distort background samples upward along a localized, moving temperature field.
+Procedural flame | Advect and distort a bright tapering plume while sparks rise independently.
+Underwater caustics | Project moving, intersecting bands of light across an underwater floor and objects.
+Ice crystal growth | Extend branching crystals along repeatable local growth rules as frost spreads.
+# 3D | Architecture and built environments
+Architectural massing | Grow modular building masses on controlled footprints and reveal usable volumes in steps.
+Floorplan-to-building | Raise walls from an original plan, then assemble floors and roof at aligned positions.
+Sectional building reveal | Move a cutting plane through an occupied building and hold on individual interior levels.
+Facade pattern installation | Fit repetitive panels to changing facade orientations, maintaining a common datum line.
+Modular shelter assembly | Move prefab components into a locked order according to their construction dependencies.
+Construction time-lapse | Change visible building stages while cranes and scaffold activity move in distinct cycles.
+Solar shadow study | Animate sun angle across hours to show the changing shadow footprint of a modeled structure.
+Infrastructure flyover | Follow a transport or utility corridor and reveal grade changes with camera and topographic cues.
+# 3D | Science, nature and space
+Molecular docking illustration | Position original molecular shapes and show how two surfaces approach and align.
+Cell membrane cross-section | Model a layered membrane and animate transport through an appropriate opening.
+Planetary terminator | Sweep a day-night boundary across a rotating sphere with atmospheric edge lighting.
+Binary star barycenter | Animate two stellar bodies around a shared center of mass with editable relative masses.
+Accretion disk visualization | Drive visible material around a center with radius-dependent orbital speed.
+Iceberg cross-section | Tilt and cut a modeled iceberg to compare its visible top with submerged structure.
+Botanical phyllotaxis | Grow leaves or seeds over a surface using adjustable divergence angle and spacing.
+Coral polyp growth | Extend branching geometry incrementally while small independently animated polyps emerge.
+# 3D | Mechanisms and assembly
+Gear train | Synchronize meshed gears using tooth counts to transfer speed and reverse directions.
+Geneva drive | Turn continuous input into intermittent indexed output with visible dwell periods.
+Cam and follower | Convert a rotating custom profile into the linear motion of a tracked contact point.
+Four-bar linkage | Constrain connected bars to fixed lengths while the coupler traces its output path.
+Piston and crankshaft | Map a rotating shaft into the reciprocating motion of linked pistons.
+Robot arm pick and place | Interpolate joint configurations and keep grasped parts attached through each transfer.
+Mechanical iris | Rotate overlapping blade pivots to vary an aperture while maintaining blade order.
+Escapement mechanism | Advance a tooth wheel in timed increments using an oscillating locking lever.
+# Hybrid | Procedural patterns and textiles
+L-system border | Extend a branching grammar along an ornamental edge and vary it through controlled rules.
+Voronoi cell growth | Seed and expand neighboring cells until their boundaries meet in a moving mosaic.
+Truchet tiles | Rotate repeatable arc tiles to form long connected paths from a finite set of pieces.
+Islamic geometric pattern-inspired construction | Draw a geometric guide lattice and reveal original interlocking star-and-polygon shapes.
+Jacquard weaving | Interlace moving warp and weft strands according to an editable pattern matrix.
+Basket weave assembly | Bend wide strips over and under existing strands with visible physical spacing.
+Knitted loop construction | Connect loops row by row while showing the running yarn and changing fabric tension.
+Pleat and gather | Fold a patterned textile along marked crease guides as anchor spacing compresses.
+# Hybrid | Audio and rhythm
+Beat-synced kinetic cut | Change original visual scenes at editable cue points and sustain motion between beats.
+Spectral waterfall | Move successive measured frequency slices through a time-depth view.
+Oscilloscope XY drawing | Convert two independent audio channels or synthetic signals into a joint moving trace.
+Spectrum-driven geometry | Transform independent parts of a procedural form in response to frequency bands.
+Rhythmic choreography | Move original characters or shapes on contrasting beat subdivisions with common phrase endings.
+Animated musical score | Scroll notes past a playhead and highlight active notation when it sounds.
+Audio envelope ligature | Use attack and release timing to drive deforming links between typographic elements.
+Spatial audio field illustration | Animate sound sources and visualize directional intensity across a modeled listening area.
+# 2D | Narrative technique and performance
+Storyboard animatic | Sequence timed panels with framing cues, temporary captions, and camera guides.
+Motion comic | Move separately cut layers within illustrated panels while holding the original framing and read order.
+Visual metaphor transformation | Animate one subject into a related symbol through shared silhouette landmarks.
+Anticipation and payoff | Stage a preparatory movement, delayed action, and readable reaction using deliberately spaced poses.
+Ghosted pose overlay | Layer prior and future poses at controlled opacities to teach movement through space.
+Screen-direction chase | Maintain consistent travel direction across changing views and control pace with cut spacing.
+Environmental reveal through action | Let a character movement uncover or activate details in the surroundings.
+Interactive-looking loop | Design a looping scene where character, background, and sound cues settle back into the starting pose.
+# Hybrid | Typography, titles and publication
+Dimensional letter sculpture | Construct letterforms from modeled components and reveal readability through camera alignment.
+Modular glyph construction | Assemble characters from a fixed set of reusable pieces with visible shared structural rules.
+Liquid letter morph | Form and separate type through merging contours while protecting legibility at holds.
+Variable-font axis choreography | Animate width or weight through supported axes while maintaining layout and baseline.
+Magazine masthead build | Build a graphic cover by bringing in title, feature names, imagery, and layout rules in sequence.
+End-credit crawl | Pace credits at a constant readable speed with safe framing and distinct department grouping.
+Animated chapter initials | Draw an ornamental drop cap before revealing a surrounding block of running text.
+Physical flip-board typography | Animate slats rotating and replacing visible characters in a grid of mechanical cells.
+# 3D | Generative environments
+Procedural river meander | Construct a winding terrain channel and animate the water surface and downstream flow cues.
+Forest canopy growth | Grow layered procedural tree crowns while varying their height through a common canopy profile.
+Eroded canyon formation | Excavate channels in a heightfield and gradually expose different terrain strata.
+Ocean swell flyover | Combine large traveling wave components and move the camera over the crests.
+Dune slipface migration | Advance dune crests while sediment moves down the leeward slope.
+Volcanic lava channel | Move a heat-colored viscous stream between procedural banks and cool the edges.
+Destructible ice floe | Generate sheet fractures and separate large ice pieces under modeled movement.
+Cave formation reveal | Track the camera into a procedural enclosure and reveal layered shapes with moving local light.
+# Hybrid | Interactive and mixed-dimensional motion
+Pointer-directed puppet | Use live or recorded pointer motion to turn a rigged character's gaze and nearest joints.
+Scroll-linked spatial story | Map scroll progression to a seekable sequence of camera, scene, and caption changes.
+2D-to-3D extrusion transition | Turn vector silhouettes into dimensional solids while keeping their projected alignment.
+Projection-mapped sculpture | Project changing visual scenes onto geometry from a fixed camera or projector origin.
+Anamorphic viewpoint reveal | Arrange independent objects so an image resolves at one marked viewpoint.
+Forced-perspective room | Animate a camera that changes how relative scale is perceived across deliberately shaped geometry.
+Mirror maze reveal | Trace a moving source through mirror planes and use correlated reflections to reveal the layout.
+Augmented diagram overlay | Track responsive labels to rotating 3D parts while solving visibility and overlap in screen space.

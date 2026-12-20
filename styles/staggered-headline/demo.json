@@ -1,0 +1,14 @@
+{
+  "title": "Make motion matter",
+  "duration": 10,
+  "posterTime": 3.0,
+  "renderer": "Canvas 2D",
+  "source": "engine/motion.mjs",
+  "comparison": false,
+  "showcase": "Watch three words overshoot their baselines against a rotating graphic emblem.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

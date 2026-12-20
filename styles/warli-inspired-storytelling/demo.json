@@ -1,0 +1,14 @@
+{
+  "title": "The Seed",
+  "duration": 10,
+  "posterTime": 8.9,
+  "renderer": "Canvas 2D",
+  "source": "engine/story-2d.mjs",
+  "comparison": true,
+  "showcase": "Watch a village gather around a growing tree under a radiant sun, with line-drawn huts and dancing figures.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

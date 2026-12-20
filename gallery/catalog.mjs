@@ -1,0 +1,3060 @@
+export default [
+  {
+    "id": "watercolor-wash",
+    "title": "Watercolor wash",
+    "family": "Painted media",
+    "dimension": "2D",
+    "motion": "Carry transparent pigment outward through a wetness map, with pooling at drying edges.",
+    "edition": "Full collection",
+    "reference": "Watercolor"
+  },
+  {
+    "id": "oil-painting-and-impasto",
+    "title": "Oil painting and impasto",
+    "family": "Painted media",
+    "dimension": "2D",
+    "motion": "Build opaque color in directional brush passes, then relight procedural ridges as the camera pans.",
+    "edition": "Full collection",
+    "reference": "Oil Painting"
+  },
+  {
+    "id": "ink-wash-painting",
+    "title": "Ink wash painting",
+    "family": "Painted media",
+    "dimension": "2D",
+    "motion": "Vary darkness and edge bleed along pressure-driven, mostly monochrome strokes on absorbent paper.",
+    "edition": "Full collection",
+    "reference": "Ink Wash"
+  },
+  {
+    "id": "gouache-illustration",
+    "title": "Gouache illustration",
+    "family": "Painted media",
+    "dimension": "2D",
+    "motion": "Block in matte opaque shapes, then drag visibly dry highlights across their edges.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "wet-on-wet-marbling",
+    "title": "Wet-on-wet marbling",
+    "family": "Painted media",
+    "dimension": "2D",
+    "motion": "Advect floating color around animated comb paths and pull the finished pattern onto paper.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "fresco-mural",
+    "title": "Fresco mural",
+    "family": "Painted media",
+    "dimension": "2D",
+    "motion": "Expose matte pigment in successive plaster patches, with cracks and worn edges tracked to the wall.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "sgraffito-reveal",
+    "title": "Sgraffito reveal",
+    "family": "Painted media",
+    "dimension": "2D",
+    "motion": "Scratch through a moving top coat to expose a contrasting layer in rough-edged marks.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "pointillist-painting",
+    "title": "Pointillist painting",
+    "family": "Painted media",
+    "dimension": "2D",
+    "motion": "Lay down separate color dots in timed clusters that resolve into a subject at viewing distance.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "pencil-sketch",
+    "title": "Pencil sketch",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Draw pressure-varying graphite contours, then hatch the shadow planes by stroke direction.",
+    "edition": "Full collection",
+    "reference": "Pencil Sketch"
+  },
+  {
+    "id": "crayon-drawing",
+    "title": "Crayon drawing",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Layer wax marks over coarse paper grain, leaving broken coverage and overlapping colors.",
+    "edition": "Full collection",
+    "reference": "Crayon Drawing"
+  },
+  {
+    "id": "chalkboard-drawing",
+    "title": "Chalkboard drawing",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Draw dusty strokes, let chalk particles fall, and leave faint marks after a scripted erasure.",
+    "edition": "Free starter",
+    "reference": "Chalkboard",
+    "demo": {
+      "title": "The Seed",
+      "duration": 10,
+      "posterTime": 8.5,
+      "renderer": "Canvas 2D",
+      "source": "engine/story-2d.mjs",
+      "comparison": true,
+      "showcase": "Follow a gardener through a sketched mountain range, with chalk birds and drifting dust.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "charcoal-sketch",
+    "title": "Charcoal sketch",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Lay down soft black masses, drag a smudge across them, and lift highlights with an eraser mask.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "ballpoint-crosshatch",
+    "title": "Ballpoint crosshatch",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Build tonal depth with tightly spaced directional lines and occasional doubled strokes.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "pen-and-ink-technical-illustration",
+    "title": "Pen-and-ink technical illustration",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Draw precise contours at controlled line weights and alternate straight and stippled shading.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "marker-rendering",
+    "title": "Marker rendering",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Fill adjacent translucent marker passes with visible dark overlaps and directional streaks.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "continuous-line-drawing",
+    "title": "Continuous-line drawing",
+    "family": "Drawing and mark-making",
+    "dimension": "2D",
+    "motion": "Morph one uninterrupted pen path through successive readable forms without lifting it.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "ukiyo-e-inspired-woodblock",
+    "title": "Ukiyo-e-inspired woodblock",
+    "family": "Printmaking and graphic illustration",
+    "dimension": "2D",
+    "motion": "Register separate color-block passes, with carved contours and grain visible as each block lands.",
+    "edition": "Full collection",
+    "reference": "Ukiyo-e"
+  },
+  {
+    "id": "linocut-print",
+    "title": "Linocut print",
+    "family": "Printmaking and graphic illustration",
+    "dimension": "2D",
+    "motion": "Carve irregular white channels out of thick black silhouettes and reveal the inked plate in one press.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "risograph-registration",
+    "title": "Risograph registration",
+    "family": "Printmaking and graphic illustration",
+    "dimension": "2D",
+    "motion": "Separate the graphic into translucent spot-color plates and misregister them during an animated print pass.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "screenprint-squeegee",
+    "title": "Screenprint squeegee",
+    "family": "Printmaking and graphic illustration",
+    "dimension": "2D",
+    "motion": "Wipe flat spot colors through separate stencil screens and add visible overprint at intersections.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "comic-book-panels",
+    "title": "Comic book panels",
+    "family": "Printmaking and graphic illustration",
+    "dimension": "2D",
+    "motion": "Stage action inside bordered panels and use timed panels, speech balloons, and graphic impact marks.",
+    "edition": "Full collection",
+    "reference": "Comic Book"
+  },
+  {
+    "id": "newspaper-comic-strip",
+    "title": "Newspaper comic strip",
+    "family": "Printmaking and graphic illustration",
+    "dimension": "2D",
+    "motion": "Time a gag across a horizontal row of fixed frames with repeated staging and a final reveal.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "engraved-banknote-illustration",
+    "title": "Engraved banknote illustration",
+    "family": "Printmaking and graphic illustration",
+    "dimension": "2D",
+    "motion": "Route tightly spaced curved lines around form and deepen tone through crossing densities.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "letterpress-impression",
+    "title": "Letterpress impression",
+    "family": "Printmaking and graphic illustration",
+    "dimension": "2D",
+    "motion": "Press stiff type into simulated paper fibers while ink gathers at the type edges.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "madhubani-inspired-illustration",
+    "title": "Madhubani-inspired illustration",
+    "family": "Indian painting traditions",
+    "dimension": "2D",
+    "motion": "Fill original outlined figures with repeating interior patterns and reveal a decorative frame in passes.",
+    "edition": "Full collection",
+    "reference": "Madhubani"
+  },
+  {
+    "id": "warli-inspired-storytelling",
+    "title": "Warli-inspired storytelling",
+    "family": "Indian painting traditions",
+    "dimension": "2D",
+    "motion": "Stage triangular figures in a group activity and use a repeating collective movement.",
+    "edition": "Free starter",
+    "reference": "Warli",
+    "demo": {
+      "title": "The Seed",
+      "duration": 10,
+      "posterTime": 8.9,
+      "renderer": "Canvas 2D",
+      "source": "engine/story-2d.mjs",
+      "comparison": true,
+      "showcase": "Watch a village gather around a growing tree under a radiant sun, with line-drawn huts and dancing figures.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "indian-miniature-inspired-painting",
+    "title": "Indian miniature-inspired painting",
+    "family": "Indian painting traditions",
+    "dimension": "2D",
+    "motion": "Stage an original scene with ornamental borders and layered viewpoints, then animate a measured procession.",
+    "edition": "Full collection",
+    "reference": "Miniature Painting"
+  },
+  {
+    "id": "kalamkari-inspired-textile",
+    "title": "Kalamkari-inspired textile",
+    "family": "Indian painting traditions",
+    "dimension": "2D",
+    "motion": "Trace an original motif along visibly hand-drawn contours and apply color in discrete dye passes.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "gond-inspired-patterned-forms",
+    "title": "Gond-inspired patterned forms",
+    "family": "Indian painting traditions",
+    "dimension": "2D",
+    "motion": "Build organic subjects from repeated dot and dash marks that travel along their contours.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "pattachitra-inspired-scroll",
+    "title": "Pattachitra-inspired scroll",
+    "family": "Indian painting traditions",
+    "dimension": "2D",
+    "motion": "Unfurl an original continuous narrative across cloth-like panels framed by repeating borders.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "phad-inspired-painted-narrative",
+    "title": "Phad-inspired painted narrative",
+    "family": "Indian painting traditions",
+    "dimension": "2D",
+    "motion": "Guide attention across a long original painted tableau by lighting one scene at a time.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "pichwai-inspired-decorative-tableau",
+    "title": "Pichwai-inspired decorative tableau",
+    "family": "Indian painting traditions",
+    "dimension": "2D",
+    "motion": "Repeat original botanical and architectural motifs in a symmetrical scene with slow layered movement.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "folded-papercraft",
+    "title": "Folded papercraft",
+    "family": "Paper, collage and puppetry",
+    "dimension": "Hybrid",
+    "motion": "Fold scored paper faces around creases and lock tabs into a freestanding shape.",
+    "edition": "Full collection",
+    "reference": "Papercraft"
+  },
+  {
+    "id": "paper-cut-out-puppets",
+    "title": "Paper cut-out puppets",
+    "family": "Paper, collage and puppetry",
+    "dimension": "Hybrid",
+    "motion": "Rotate articulated flat cutouts at pinned joints with visible cut edges and offset shadows.",
+    "edition": "Free starter",
+    "reference": "Paper Cut-out",
+    "demo": {
+      "title": "The Seed",
+      "duration": 10,
+      "posterTime": 8.4,
+      "renderer": "Canvas 2D",
+      "source": "engine/story-2d.mjs",
+      "comparison": true,
+      "showcase": "Walk a layered paper valley as a stream winds past snowcaps and butterflies cross the sun.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "shadow-puppet-theatre",
+    "title": "Shadow puppet theatre",
+    "family": "Paper, collage and puppetry",
+    "dimension": "Hybrid",
+    "motion": "Backlight articulated silhouettes and vary softness and scale as they move away from the screen.",
+    "edition": "Full collection",
+    "reference": "Shadow Puppet"
+  },
+  {
+    "id": "torn-paper-collage",
+    "title": "Torn-paper collage",
+    "family": "Paper, collage and puppetry",
+    "dimension": "Hybrid",
+    "motion": "Assemble rough-edged fragments with tactile seams, parallax, and interrupted hand-placed motion.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "accordion-pop-up-book",
+    "title": "Accordion pop-up book",
+    "family": "Paper, collage and puppetry",
+    "dimension": "Hybrid",
+    "motion": "Couple a page turn to linked paper folds that raise a scene from the spine.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "paper-quilling",
+    "title": "Paper quilling",
+    "family": "Paper, collage and puppetry",
+    "dimension": "Hybrid",
+    "motion": "Uncoil narrow colored strips into spirals and arrange them into raised decorative forms.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "origami-crease-fold",
+    "title": "Origami crease fold",
+    "family": "Paper, collage and puppetry",
+    "dimension": "Hybrid",
+    "motion": "Compose rigid folds in sequence around shared crease axes from one continuous sheet.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "decoupage-layers",
+    "title": "Decoupage layers",
+    "family": "Paper, collage and puppetry",
+    "dimension": "Hybrid",
+    "motion": "Apply cut shapes over an object in staggered overlapping passes, with exposed paper edges.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "clay-stop-motion",
+    "title": "Clay stop-motion",
+    "family": "Tactile animation and miniatures",
+    "dimension": "Hybrid",
+    "motion": "Pose squat clay forms on stepped frames, with squash, fingerprints, and slight surface irregularity.",
+    "edition": "Free starter",
+    "reference": "Claymation",
+    "demo": {
+      "title": "The Seed",
+      "duration": 10,
+      "posterTime": 8.3,
+      "renderer": "Three.js with Canvas software projection fallback",
+      "source": "engine/scenes-3d.mjs",
+      "comparison": true,
+      "showcase": "Discover a miniature garden with wildflowers, a crawling snail and stepped butterfly wings.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "needle-felt-stop-motion",
+    "title": "Needle-felt stop-motion",
+    "family": "Tactile animation and miniatures",
+    "dimension": "Hybrid",
+    "motion": "Build fuzzy silhouettes with procedural fibers and hold handmade poses on stepped frames.",
+    "edition": "Full collection",
+    "reference": "Needle Felt"
+  },
+  {
+    "id": "sand-animation",
+    "title": "Sand animation",
+    "family": "Tactile animation and miniatures",
+    "dimension": "Hybrid",
+    "motion": "Push weighted grain fields across a lit surface to erase one silhouette and form another.",
+    "edition": "Full collection",
+    "reference": "Sand Animation"
+  },
+  {
+    "id": "wind-up-tin-toy",
+    "title": "Wind-up tin toy",
+    "family": "Tactile animation and miniatures",
+    "dimension": "Hybrid",
+    "motion": "Wind a key and transfer its rotation into a short, mechanically linked motion cycle on painted metal.",
+    "edition": "Full collection",
+    "reference": "Tin Toy"
+  },
+  {
+    "id": "wooden-peg-puppets",
+    "title": "Wooden peg puppets",
+    "family": "Tactile animation and miniatures",
+    "dimension": "Hybrid",
+    "motion": "Rotate carved segments on visible dowels and hold poses against a small stage.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "miniature-diorama",
+    "title": "Miniature diorama",
+    "family": "Tactile animation and miniatures",
+    "dimension": "Hybrid",
+    "motion": "Move focus through a small procedural set with deliberate scale cues and tabletop lighting.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "embroidery-stitches",
+    "title": "Embroidery stitches",
+    "family": "Tactile animation and miniatures",
+    "dimension": "Hybrid",
+    "motion": "Build visible loops one by one along a fabric-backed path with thread tension and shadow.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "yarn-stop-motion",
+    "title": "Yarn stop-motion",
+    "family": "Tactile animation and miniatures",
+    "dimension": "Hybrid",
+    "motion": "Move a continuous strand across a tabletop into mutable silhouettes while maintaining its visible twist.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "rubber-hose-cartoon",
+    "title": "Rubber-hose cartoon",
+    "family": "Character design and motion",
+    "dimension": "2D",
+    "motion": "Animate limbs with bending curves, loose jointless arcs, and offset squash-and-stretch timing.",
+    "edition": "Full collection",
+    "reference": "Rubber Hose"
+  },
+  {
+    "id": "limited-anime-action",
+    "title": "Limited anime action",
+    "family": "Character design and motion",
+    "dimension": "2D",
+    "motion": "Alternate drawn holds with brief high-impact pose changes, smears, and moving backgrounds.",
+    "edition": "Full collection",
+    "reference": "Anime"
+  },
+  {
+    "id": "fairytale-anime",
+    "title": "Fairytale anime",
+    "family": "Character design and motion",
+    "dimension": "2D",
+    "motion": "Animate a gently drawn character against layered painted-looking scenery with restrained acting and drifting atmospheric details.",
+    "edition": "Full collection",
+    "reference": "Fairytale Anime"
+  },
+  {
+    "id": "cel-animation",
+    "title": "Cel animation",
+    "family": "Character design and motion",
+    "dimension": "2D",
+    "motion": "Composite separately colored character cels and fixed backgrounds using held drawings and replacement poses.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "rotoscope-inspired-linework",
+    "title": "Rotoscope-inspired linework",
+    "family": "Character design and motion",
+    "dimension": "2D",
+    "motion": "Trace projected poses from an original procedural rig into subtly irregular per-frame contours.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "pixel-art-character-acting",
+    "title": "Pixel-art character acting",
+    "family": "Character design and motion",
+    "dimension": "2D",
+    "motion": "Use discrete original pixel poses, stepped shading, and economical keyframe timing.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "silhouette-acting",
+    "title": "Silhouette acting",
+    "family": "Character design and motion",
+    "dimension": "2D",
+    "motion": "Convey intent using only poses and clean negative space, with the camera held until the gesture reads.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "animated-doodle-character",
+    "title": "Animated doodle character",
+    "family": "Character design and motion",
+    "dimension": "2D",
+    "motion": "Use loose, redrawn contours and exaggerated pose accents to make simple figures feel hand-drawn.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "stylized-3d-character-film",
+    "title": "Stylized 3D character film",
+    "family": "Character acting and performance",
+    "dimension": "3D",
+    "motion": "Build an original rounded character with expressive proportions, lit materials, and staged facial and body acting.",
+    "edition": "Full collection",
+    "reference": "Pixar 3D"
+  },
+  {
+    "id": "cinematic-3d-narrative",
+    "title": "Cinematic 3D narrative",
+    "family": "Character acting and performance",
+    "dimension": "3D",
+    "motion": "Stage an original sequence with shot changes, camera blocking, motivated lighting, and depth cues.",
+    "edition": "Free starter",
+    "reference": "Cinematic 3D",
+    "demo": {
+      "title": "The Seed",
+      "duration": 10,
+      "posterTime": 8.7,
+      "renderer": "Three.js with Canvas software projection fallback",
+      "source": "engine/scenes-3d.mjs",
+      "comparison": true,
+      "showcase": "Follow a gardener through dusk mist, mountain silhouettes and fireflies across three camera setups.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "procedural-biped-locomotion",
+    "title": "Procedural biped locomotion",
+    "family": "Character acting and performance",
+    "dimension": "3D",
+    "motion": "Blend gait phases, foot locking, pelvis motion, and stride changes.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "procedural-quadruped-gaits",
+    "title": "Procedural quadruped gaits",
+    "family": "Character acting and performance",
+    "dimension": "3D",
+    "motion": "Drive phase-offset contact patterns that transition between four-legged gaits.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "facial-expression-and-lip-sync",
+    "title": "Facial expression and lip sync",
+    "family": "Character acting and performance",
+    "dimension": "3D",
+    "motion": "Combine editable expression shapes and timed mouth poses from a supplied phoneme or cue track.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "motion-retargeting",
+    "title": "Motion retargeting",
+    "family": "Character acting and performance",
+    "dimension": "3D",
+    "motion": "Map an original synthetic movement sequence across different rig proportions while preserving contacts.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "inverse-kinematic-manipulation",
+    "title": "Inverse-kinematic manipulation",
+    "family": "Character acting and performance",
+    "dimension": "3D",
+    "motion": "Reach and reposition an object while maintaining planted feet and plausible limb angles.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "cloth-secondary-acting",
+    "title": "Cloth secondary acting",
+    "family": "Character acting and performance",
+    "dimension": "3D",
+    "motion": "Drive fabric lag and settling from character motion without changing the primary performance.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "synthwave-landscape",
+    "title": "Synthwave landscape",
+    "family": "Retro, graphic and optical worlds",
+    "dimension": "Hybrid",
+    "motion": "Move a perspective grid toward camera beneath a banded sun and chromatic horizon silhouettes.",
+    "edition": "Full collection",
+    "reference": "Synthwave"
+  },
+  {
+    "id": "8-bit-parallax-platform-world",
+    "title": "8-bit parallax platform world",
+    "family": "Retro, graphic and optical worlds",
+    "dimension": "Hybrid",
+    "motion": "Scroll separately tiled background planes at distinct pixel-snapped speeds.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "vaporwave-collage",
+    "title": "Vaporwave collage",
+    "family": "Retro, graphic and optical worlds",
+    "dimension": "Hybrid",
+    "motion": "Stage floating geometry, tiled portals, and slow camera drift inside a pastel digital set.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "silhouette-noir",
+    "title": "Silhouette noir",
+    "family": "Retro, graphic and optical worlds",
+    "dimension": "Hybrid",
+    "motion": "Pass hard shadows across a restricted grayscale scene to reveal character position and environment.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "optical-toy-zoetrope",
+    "title": "Optical toy zoetrope",
+    "family": "Retro, graphic and optical worlds",
+    "dimension": "Hybrid",
+    "motion": "Animate discrete poses around a rotating cylinder and synchronize viewing through slits.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "kaleidoscope-chamber",
+    "title": "Kaleidoscope chamber",
+    "family": "Retro, graphic and optical worlds",
+    "dimension": "Hybrid",
+    "motion": "Rotate and mirror a procedural motif into repeated angular sectors.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "op-art-tunnel",
+    "title": "Op-art tunnel",
+    "family": "Retro, graphic and optical worlds",
+    "dimension": "Hybrid",
+    "motion": "Use displaced black-and-white contours to imply depth changes through optical motion.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "chromolithograph-poster",
+    "title": "Chromolithograph poster",
+    "family": "Retro, graphic and optical worlds",
+    "dimension": "Hybrid",
+    "motion": "Reveal broad historical print-like color plates beneath fine ornamental borders.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "stained-glass",
+    "title": "Stained glass",
+    "family": "Glass, stone and sculptural surfaces",
+    "dimension": "Hybrid",
+    "motion": "Construct enclosed panes with dark leading, colored transmission, and traveling light across the assembled image.",
+    "edition": "Full collection",
+    "reference": "Stained Glass"
+  },
+  {
+    "id": "marble-statue",
+    "title": "Marble statue",
+    "family": "Glass, stone and sculptural surfaces",
+    "dimension": "Hybrid",
+    "motion": "Sculpt an original form from geometry and use procedural stone veining, grazing light, and a slow orbit.",
+    "edition": "Full collection",
+    "reference": "Marble Statue"
+  },
+  {
+    "id": "porcelain-glaze",
+    "title": "Porcelain glaze",
+    "family": "Glass, stone and sculptural surfaces",
+    "dimension": "Hybrid",
+    "motion": "Fire a smooth ceramic shape visually through a changing specular glaze with fine crackle.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "kintsugi-inspired-ceramic-repair",
+    "title": "Kintsugi-inspired ceramic repair",
+    "family": "Glass, stone and sculptural surfaces",
+    "dimension": "Hybrid",
+    "motion": "Join procedural ceramic fragments and grow gold-colored seams along the aligned break lines.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "obsidian-facets",
+    "title": "Obsidian facets",
+    "family": "Glass, stone and sculptural surfaces",
+    "dimension": "Hybrid",
+    "motion": "Sweep a hard light across sharp dark facets that appear as a larger form rotates.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "brushed-metal-machining",
+    "title": "Brushed metal machining",
+    "family": "Glass, stone and sculptural surfaces",
+    "dimension": "Hybrid",
+    "motion": "Make tool passes leave directional striations that change the surface highlight direction.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "iridescent-foil",
+    "title": "Iridescent foil",
+    "family": "Glass, stone and sculptural surfaces",
+    "dimension": "Hybrid",
+    "motion": "Morph a foil surface and shift reflected hue with viewing angle and controlled wrinkles.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "frosted-glass-engraving",
+    "title": "Frosted glass engraving",
+    "family": "Glass, stone and sculptural surfaces",
+    "dimension": "Hybrid",
+    "motion": "Trace frosted grooves across a translucent sheet and use refraction to distort a background pattern.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "multiplane-scenic-parallax",
+    "title": "Multiplane scenic parallax",
+    "family": "Scene composition and camera",
+    "dimension": "2D",
+    "motion": "Separate foreground, midground, and background onto independently moving planes.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "cross-section-storybook",
+    "title": "Cross-section storybook",
+    "family": "Scene composition and camera",
+    "dimension": "2D",
+    "motion": "Open a layered illustrated building to follow activity occurring across rooms.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "silhouette-panorama",
+    "title": "Silhouette panorama",
+    "family": "Scene composition and camera",
+    "dimension": "2D",
+    "motion": "Pan across discrete skyline layers with scale cues and a continuously moving horizon.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "continuous-line-of-action-shot",
+    "title": "Continuous line-of-action shot",
+    "family": "Scene composition and camera",
+    "dimension": "2D",
+    "motion": "Follow a single continuous screen-space motion that leads the viewer between staged subjects.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "split-screen-parallel-action",
+    "title": "Split-screen parallel action",
+    "family": "Scene composition and camera",
+    "dimension": "2D",
+    "motion": "Synchronize two independent illustrated scenes at a shared visual beat.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "match-cut-montage",
+    "title": "Match-cut montage",
+    "family": "Scene composition and camera",
+    "dimension": "2D",
+    "motion": "Link different subjects using aligned shapes, direction, or action at hard cuts.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "time-lapse-illustration",
+    "title": "Time-lapse illustration",
+    "family": "Scene composition and camera",
+    "dimension": "2D",
+    "motion": "Show a scene changing over a compressed day with shifting shadows and recurring moving elements.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "spotlit-stage-blocking",
+    "title": "Spotlit stage blocking",
+    "family": "Scene composition and camera",
+    "dimension": "2D",
+    "motion": "Follow performers with independently animated spotlights across a fixed theatrical scene.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "dolly-zoom",
+    "title": "Dolly zoom",
+    "family": "Camera and presentation",
+    "dimension": "3D",
+    "motion": "Coordinate camera distance and focal length to preserve subject scale while the background compresses.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "rack-focus-reveal",
+    "title": "Rack focus reveal",
+    "family": "Camera and presentation",
+    "dimension": "3D",
+    "motion": "Move the focus plane from a foreground subject to a distant subject during one shot.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "macro-product-tracking",
+    "title": "Macro product tracking",
+    "family": "Camera and presentation",
+    "dimension": "3D",
+    "motion": "Track a shallow focus plane along small surface details with physically plausible depth cues.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "turntable-product-film",
+    "title": "Turntable product film",
+    "family": "Camera and presentation",
+    "dimension": "3D",
+    "motion": "Rotate a modeled object under fixed studio lights with controlled reveal angles.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "crane-establishing-shot",
+    "title": "Crane establishing shot",
+    "family": "Camera and presentation",
+    "dimension": "3D",
+    "motion": "Rise from a near detail into a wider spatial layout with purposeful framing.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "first-person-simulated-flight",
+    "title": "First-person simulated flight",
+    "family": "Camera and presentation",
+    "dimension": "3D",
+    "motion": "Steer a camera along a smooth position-and-orientation path with coordinated banking.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "room-to-room-walkthrough",
+    "title": "Room-to-room walkthrough",
+    "family": "Camera and presentation",
+    "dimension": "3D",
+    "motion": "Pass through connected interior spaces while maintaining camera height and continuous orientation.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "long-take-orbit-transition",
+    "title": "Long-take orbit transition",
+    "family": "Camera and presentation",
+    "dimension": "3D",
+    "motion": "Use an occluding object during a moving orbit as a concealed cut between layouts.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "boolean-solid-reveal",
+    "title": "Boolean solid reveal",
+    "family": "Geometry and structural transforms",
+    "dimension": "3D",
+    "motion": "Animate constructive geometry operations to expose how intersecting forms build a solid.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "marching-cubes-metamorphosis",
+    "title": "Marching-cubes metamorphosis",
+    "family": "Geometry and structural transforms",
+    "dimension": "3D",
+    "motion": "Merge implicit fields and rebuild a continuous surface as their centers move.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "subdivision-growth",
+    "title": "Subdivision growth",
+    "family": "Geometry and structural transforms",
+    "dimension": "3D",
+    "motion": "Progressively refine a coarse control cage into a smooth surface while preserving silhouette intent.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "twist-extrusion",
+    "title": "Twist extrusion",
+    "family": "Geometry and structural transforms",
+    "dimension": "3D",
+    "motion": "Extrude changing profiles and vary twist as the form grows along its axis.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "fracture-and-reassembly",
+    "title": "Fracture and reassembly",
+    "family": "Geometry and structural transforms",
+    "dimension": "3D",
+    "motion": "Split a volumetric object into seeded pieces and reassemble it into its source form.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "mesh-unfolding",
+    "title": "Mesh unfolding",
+    "family": "Geometry and structural transforms",
+    "dimension": "3D",
+    "motion": "Unfold connected mesh faces into a flat net while preserving their shared edges.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "surface-remeshing-transition",
+    "title": "Surface remeshing transition",
+    "family": "Geometry and structural transforms",
+    "dimension": "3D",
+    "motion": "Transform an original surface across wireframe densities while maintaining a recognizable shape.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "parametric-shell-growth",
+    "title": "Parametric shell growth",
+    "family": "Geometry and structural transforms",
+    "dimension": "3D",
+    "motion": "Generate an expanding spiral shell with changing cross-section and clearly visible growth bands.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "rigid-body-tower-collapse",
+    "title": "Rigid-body tower collapse",
+    "family": "Physical simulation",
+    "dimension": "3D",
+    "motion": "Drop a support and permit stacked parts to fall, collide, and settle in simulation.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "cloth-drape-and-fold",
+    "title": "Cloth drape and fold",
+    "family": "Physical simulation",
+    "dimension": "3D",
+    "motion": "Release a subdivided sheet over a form and animate the resulting folds.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "soft-body-impact",
+    "title": "Soft-body impact",
+    "family": "Physical simulation",
+    "dimension": "3D",
+    "motion": "Deform a flexible object on impact and let its volume and shape recover over time.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "granular-avalanche",
+    "title": "Granular avalanche",
+    "family": "Physical simulation",
+    "dimension": "3D",
+    "motion": "Let interacting granular particles form a slope, slip, and find a stable pile.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "shallow-water-propagation",
+    "title": "Shallow-water propagation",
+    "family": "Physical simulation",
+    "dimension": "3D",
+    "motion": "Cause a surface disturbance that travels, reflects from edges, and interferes.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "viscous-flow-ribbon",
+    "title": "Viscous flow ribbon",
+    "family": "Physical simulation",
+    "dimension": "3D",
+    "motion": "Extrude a flowing ribbon whose outline responds to bent motion and slowing flow.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "procedural-smoke-advection",
+    "title": "Procedural smoke advection",
+    "family": "Physical simulation",
+    "dimension": "3D",
+    "motion": "Move a density field through a curl-driven velocity field with diffusion and dissipation.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "hair-or-fiber-dynamics",
+    "title": "Hair or fiber dynamics",
+    "family": "Physical simulation",
+    "dimension": "3D",
+    "motion": "Deform procedural strands around form and forces while maintaining their roots and lag.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "volumetric-light-shafts",
+    "title": "Volumetric light shafts",
+    "family": "Atmospheric effects",
+    "dimension": "Hybrid",
+    "motion": "Cast animated beams through a procedural density field and occlude them behind objects.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "stage-fog-crawl",
+    "title": "Stage fog crawl",
+    "family": "Atmospheric effects",
+    "dimension": "Hybrid",
+    "motion": "Move layered low fog across a floor and thin it around heated or lit regions.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "storm-front",
+    "title": "Storm front",
+    "family": "Atmospheric effects",
+    "dimension": "Hybrid",
+    "motion": "Advance layered cloud structures, rain curtains, and occasional branching flashes across a landscape.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "cloudscape-boil",
+    "title": "Cloudscape boil",
+    "family": "Atmospheric effects",
+    "dimension": "Hybrid",
+    "motion": "Evolve nested cloud volumes slowly while drifting them past a shared sun direction.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "heat-haze-refraction",
+    "title": "Heat haze refraction",
+    "family": "Atmospheric effects",
+    "dimension": "Hybrid",
+    "motion": "Distort background samples upward along a localized, moving temperature field.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "procedural-flame",
+    "title": "Procedural flame",
+    "family": "Atmospheric effects",
+    "dimension": "Hybrid",
+    "motion": "Advect and distort a bright tapering plume while sparks rise independently.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "underwater-caustics",
+    "title": "Underwater caustics",
+    "family": "Atmospheric effects",
+    "dimension": "Hybrid",
+    "motion": "Project moving, intersecting bands of light across an underwater floor and objects.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "ice-crystal-growth",
+    "title": "Ice crystal growth",
+    "family": "Atmospheric effects",
+    "dimension": "Hybrid",
+    "motion": "Extend branching crystals along repeatable local growth rules as frost spreads.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "architectural-massing",
+    "title": "Architectural massing",
+    "family": "Architecture and built environments",
+    "dimension": "3D",
+    "motion": "Grow modular building masses on controlled footprints and reveal usable volumes in steps.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "floorplan-to-building",
+    "title": "Floorplan-to-building",
+    "family": "Architecture and built environments",
+    "dimension": "3D",
+    "motion": "Raise walls from an original plan, then assemble floors and roof at aligned positions.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "sectional-building-reveal",
+    "title": "Sectional building reveal",
+    "family": "Architecture and built environments",
+    "dimension": "3D",
+    "motion": "Move a cutting plane through an occupied building and hold on individual interior levels.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "facade-pattern-installation",
+    "title": "Facade pattern installation",
+    "family": "Architecture and built environments",
+    "dimension": "3D",
+    "motion": "Fit repetitive panels to changing facade orientations, maintaining a common datum line.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "modular-shelter-assembly",
+    "title": "Modular shelter assembly",
+    "family": "Architecture and built environments",
+    "dimension": "3D",
+    "motion": "Move prefab components into a locked order according to their construction dependencies.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "construction-time-lapse",
+    "title": "Construction time-lapse",
+    "family": "Architecture and built environments",
+    "dimension": "3D",
+    "motion": "Change visible building stages while cranes and scaffold activity move in distinct cycles.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "solar-shadow-study",
+    "title": "Solar shadow study",
+    "family": "Architecture and built environments",
+    "dimension": "3D",
+    "motion": "Animate sun angle across hours to show the changing shadow footprint of a modeled structure.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "infrastructure-flyover",
+    "title": "Infrastructure flyover",
+    "family": "Architecture and built environments",
+    "dimension": "3D",
+    "motion": "Follow a transport or utility corridor and reveal grade changes with camera and topographic cues.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "molecular-docking-illustration",
+    "title": "Molecular docking illustration",
+    "family": "Science, nature and space",
+    "dimension": "3D",
+    "motion": "Position original molecular shapes and show how two surfaces approach and align.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "cell-membrane-cross-section",
+    "title": "Cell membrane cross-section",
+    "family": "Science, nature and space",
+    "dimension": "3D",
+    "motion": "Model a layered membrane and animate transport through an appropriate opening.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "planetary-terminator",
+    "title": "Planetary terminator",
+    "family": "Science, nature and space",
+    "dimension": "3D",
+    "motion": "Sweep a day-night boundary across a rotating sphere with atmospheric edge lighting.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "binary-star-barycenter",
+    "title": "Binary star barycenter",
+    "family": "Science, nature and space",
+    "dimension": "3D",
+    "motion": "Animate two stellar bodies around a shared center of mass with editable relative masses.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "accretion-disk-visualization",
+    "title": "Accretion disk visualization",
+    "family": "Science, nature and space",
+    "dimension": "3D",
+    "motion": "Drive visible material around a center with radius-dependent orbital speed.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "iceberg-cross-section",
+    "title": "Iceberg cross-section",
+    "family": "Science, nature and space",
+    "dimension": "3D",
+    "motion": "Tilt and cut a modeled iceberg to compare its visible top with submerged structure.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "botanical-phyllotaxis",
+    "title": "Botanical phyllotaxis",
+    "family": "Science, nature and space",
+    "dimension": "3D",
+    "motion": "Grow leaves or seeds over a surface using adjustable divergence angle and spacing.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "coral-polyp-growth",
+    "title": "Coral polyp growth",
+    "family": "Science, nature and space",
+    "dimension": "3D",
+    "motion": "Extend branching geometry incrementally while small independently animated polyps emerge.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "gear-train",
+    "title": "Gear train",
+    "family": "Mechanisms and assembly",
+    "dimension": "3D",
+    "motion": "Synchronize meshed gears using tooth counts to transfer speed and reverse directions.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "geneva-drive",
+    "title": "Geneva drive",
+    "family": "Mechanisms and assembly",
+    "dimension": "3D",
+    "motion": "Turn continuous input into intermittent indexed output with visible dwell periods.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "cam-and-follower",
+    "title": "Cam and follower",
+    "family": "Mechanisms and assembly",
+    "dimension": "3D",
+    "motion": "Convert a rotating custom profile into the linear motion of a tracked contact point.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "four-bar-linkage",
+    "title": "Four-bar linkage",
+    "family": "Mechanisms and assembly",
+    "dimension": "3D",
+    "motion": "Constrain connected bars to fixed lengths while the coupler traces its output path.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "piston-and-crankshaft",
+    "title": "Piston and crankshaft",
+    "family": "Mechanisms and assembly",
+    "dimension": "3D",
+    "motion": "Map a rotating shaft into the reciprocating motion of linked pistons.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "robot-arm-pick-and-place",
+    "title": "Robot arm pick and place",
+    "family": "Mechanisms and assembly",
+    "dimension": "3D",
+    "motion": "Interpolate joint configurations and keep grasped parts attached through each transfer.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "mechanical-iris",
+    "title": "Mechanical iris",
+    "family": "Mechanisms and assembly",
+    "dimension": "3D",
+    "motion": "Rotate overlapping blade pivots to vary an aperture while maintaining blade order.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "escapement-mechanism",
+    "title": "Escapement mechanism",
+    "family": "Mechanisms and assembly",
+    "dimension": "3D",
+    "motion": "Advance a tooth wheel in timed increments using an oscillating locking lever.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "l-system-border",
+    "title": "L-system border",
+    "family": "Procedural patterns and textiles",
+    "dimension": "Hybrid",
+    "motion": "Extend a branching grammar along an ornamental edge and vary it through controlled rules.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "voronoi-cell-growth",
+    "title": "Voronoi cell growth",
+    "family": "Procedural patterns and textiles",
+    "dimension": "Hybrid",
+    "motion": "Seed and expand neighboring cells until their boundaries meet in a moving mosaic.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "truchet-tiles",
+    "title": "Truchet tiles",
+    "family": "Procedural patterns and textiles",
+    "dimension": "Hybrid",
+    "motion": "Rotate repeatable arc tiles to form long connected paths from a finite set of pieces.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "islamic-geometric-pattern-inspired-construction",
+    "title": "Islamic geometric pattern-inspired construction",
+    "family": "Procedural patterns and textiles",
+    "dimension": "Hybrid",
+    "motion": "Draw a geometric guide lattice and reveal original interlocking star-and-polygon shapes.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "jacquard-weaving",
+    "title": "Jacquard weaving",
+    "family": "Procedural patterns and textiles",
+    "dimension": "Hybrid",
+    "motion": "Interlace moving warp and weft strands according to an editable pattern matrix.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "basket-weave-assembly",
+    "title": "Basket weave assembly",
+    "family": "Procedural patterns and textiles",
+    "dimension": "Hybrid",
+    "motion": "Bend wide strips over and under existing strands with visible physical spacing.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "knitted-loop-construction",
+    "title": "Knitted loop construction",
+    "family": "Procedural patterns and textiles",
+    "dimension": "Hybrid",
+    "motion": "Connect loops row by row while showing the running yarn and changing fabric tension.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "pleat-and-gather",
+    "title": "Pleat and gather",
+    "family": "Procedural patterns and textiles",
+    "dimension": "Hybrid",
+    "motion": "Fold a patterned textile along marked crease guides as anchor spacing compresses.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "beat-synced-kinetic-cut",
+    "title": "Beat-synced kinetic cut",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Change original visual scenes at editable cue points and sustain motion between beats.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "spectral-waterfall",
+    "title": "Spectral waterfall",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Move successive measured frequency slices through a time-depth view.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "oscilloscope-xy-drawing",
+    "title": "Oscilloscope XY drawing",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Convert two independent audio channels or synthetic signals into a joint moving trace.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "spectrum-driven-geometry",
+    "title": "Spectrum-driven geometry",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Transform independent parts of a procedural form in response to frequency bands.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "rhythmic-choreography",
+    "title": "Rhythmic choreography",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Move original characters or shapes on contrasting beat subdivisions with common phrase endings.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "animated-musical-score",
+    "title": "Animated musical score",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Scroll notes past a playhead and highlight active notation when it sounds.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "audio-envelope-ligature",
+    "title": "Audio envelope ligature",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Use attack and release timing to drive deforming links between typographic elements.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "spatial-audio-field-illustration",
+    "title": "Spatial audio field illustration",
+    "family": "Audio and rhythm",
+    "dimension": "Hybrid",
+    "motion": "Animate sound sources and visualize directional intensity across a modeled listening area.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "storyboard-animatic",
+    "title": "Storyboard animatic",
+    "family": "Narrative technique and performance",
+    "dimension": "2D",
+    "motion": "Sequence timed panels with framing cues, temporary captions, and camera guides.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "motion-comic",
+    "title": "Motion comic",
+    "family": "Narrative technique and performance",
+    "dimension": "2D",
+    "motion": "Move separately cut layers within illustrated panels while holding the original framing and read order.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "visual-metaphor-transformation",
+    "title": "Visual metaphor transformation",
+    "family": "Narrative technique and performance",
+    "dimension": "2D",
+    "motion": "Animate one subject into a related symbol through shared silhouette landmarks.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "anticipation-and-payoff",
+    "title": "Anticipation and payoff",
+    "family": "Narrative technique and performance",
+    "dimension": "2D",
+    "motion": "Stage a preparatory movement, delayed action, and readable reaction using deliberately spaced poses.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "ghosted-pose-overlay",
+    "title": "Ghosted pose overlay",
+    "family": "Narrative technique and performance",
+    "dimension": "2D",
+    "motion": "Layer prior and future poses at controlled opacities to teach movement through space.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "screen-direction-chase",
+    "title": "Screen-direction chase",
+    "family": "Narrative technique and performance",
+    "dimension": "2D",
+    "motion": "Maintain consistent travel direction across changing views and control pace with cut spacing.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "environmental-reveal-through-action",
+    "title": "Environmental reveal through action",
+    "family": "Narrative technique and performance",
+    "dimension": "2D",
+    "motion": "Let a character movement uncover or activate details in the surroundings.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "interactive-looking-loop",
+    "title": "Interactive-looking loop",
+    "family": "Narrative technique and performance",
+    "dimension": "2D",
+    "motion": "Design a looping scene where character, background, and sound cues settle back into the starting pose.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "dimensional-letter-sculpture",
+    "title": "Dimensional letter sculpture",
+    "family": "Typography, titles and publication",
+    "dimension": "Hybrid",
+    "motion": "Construct letterforms from modeled components and reveal readability through camera alignment.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "modular-glyph-construction",
+    "title": "Modular glyph construction",
+    "family": "Typography, titles and publication",
+    "dimension": "Hybrid",
+    "motion": "Assemble characters from a fixed set of reusable pieces with visible shared structural rules.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "liquid-letter-morph",
+    "title": "Liquid letter morph",
+    "family": "Typography, titles and publication",
+    "dimension": "Hybrid",
+    "motion": "Form and separate type through merging contours while protecting legibility at holds.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "variable-font-axis-choreography",
+    "title": "Variable-font axis choreography",
+    "family": "Typography, titles and publication",
+    "dimension": "Hybrid",
+    "motion": "Animate width or weight through supported axes while maintaining layout and baseline.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "magazine-masthead-build",
+    "title": "Magazine masthead build",
+    "family": "Typography, titles and publication",
+    "dimension": "Hybrid",
+    "motion": "Build a graphic cover by bringing in title, feature names, imagery, and layout rules in sequence.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "end-credit-crawl",
+    "title": "End-credit crawl",
+    "family": "Typography, titles and publication",
+    "dimension": "Hybrid",
+    "motion": "Pace credits at a constant readable speed with safe framing and distinct department grouping.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "animated-chapter-initials",
+    "title": "Animated chapter initials",
+    "family": "Typography, titles and publication",
+    "dimension": "Hybrid",
+    "motion": "Draw an ornamental drop cap before revealing a surrounding block of running text.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "physical-flip-board-typography",
+    "title": "Physical flip-board typography",
+    "family": "Typography, titles and publication",
+    "dimension": "Hybrid",
+    "motion": "Animate slats rotating and replacing visible characters in a grid of mechanical cells.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "procedural-river-meander",
+    "title": "Procedural river meander",
+    "family": "Generative environments",
+    "dimension": "3D",
+    "motion": "Construct a winding terrain channel and animate the water surface and downstream flow cues.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "forest-canopy-growth",
+    "title": "Forest canopy growth",
+    "family": "Generative environments",
+    "dimension": "3D",
+    "motion": "Grow layered procedural tree crowns while varying their height through a common canopy profile.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "eroded-canyon-formation",
+    "title": "Eroded canyon formation",
+    "family": "Generative environments",
+    "dimension": "3D",
+    "motion": "Excavate channels in a heightfield and gradually expose different terrain strata.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "ocean-swell-flyover",
+    "title": "Ocean swell flyover",
+    "family": "Generative environments",
+    "dimension": "3D",
+    "motion": "Combine large traveling wave components and move the camera over the crests.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "dune-slipface-migration",
+    "title": "Dune slipface migration",
+    "family": "Generative environments",
+    "dimension": "3D",
+    "motion": "Advance dune crests while sediment moves down the leeward slope.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "volcanic-lava-channel",
+    "title": "Volcanic lava channel",
+    "family": "Generative environments",
+    "dimension": "3D",
+    "motion": "Move a heat-colored viscous stream between procedural banks and cool the edges.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "destructible-ice-floe",
+    "title": "Destructible ice floe",
+    "family": "Generative environments",
+    "dimension": "3D",
+    "motion": "Generate sheet fractures and separate large ice pieces under modeled movement.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "cave-formation-reveal",
+    "title": "Cave formation reveal",
+    "family": "Generative environments",
+    "dimension": "3D",
+    "motion": "Track the camera into a procedural enclosure and reveal layered shapes with moving local light.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "pointer-directed-puppet",
+    "title": "Pointer-directed puppet",
+    "family": "Interactive and mixed-dimensional motion",
+    "dimension": "Hybrid",
+    "motion": "Use live or recorded pointer motion to turn a rigged character's gaze and nearest joints.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "scroll-linked-spatial-story",
+    "title": "Scroll-linked spatial story",
+    "family": "Interactive and mixed-dimensional motion",
+    "dimension": "Hybrid",
+    "motion": "Map scroll progression to a seekable sequence of camera, scene, and caption changes.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "2d-to-3d-extrusion-transition",
+    "title": "2D-to-3D extrusion transition",
+    "family": "Interactive and mixed-dimensional motion",
+    "dimension": "Hybrid",
+    "motion": "Turn vector silhouettes into dimensional solids while keeping their projected alignment.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "projection-mapped-sculpture",
+    "title": "Projection-mapped sculpture",
+    "family": "Interactive and mixed-dimensional motion",
+    "dimension": "Hybrid",
+    "motion": "Project changing visual scenes onto geometry from a fixed camera or projector origin.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "anamorphic-viewpoint-reveal",
+    "title": "Anamorphic viewpoint reveal",
+    "family": "Interactive and mixed-dimensional motion",
+    "dimension": "Hybrid",
+    "motion": "Arrange independent objects so an image resolves at one marked viewpoint.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "forced-perspective-room",
+    "title": "Forced-perspective room",
+    "family": "Interactive and mixed-dimensional motion",
+    "dimension": "Hybrid",
+    "motion": "Animate a camera that changes how relative scale is perceived across deliberately shaped geometry.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "mirror-maze-reveal",
+    "title": "Mirror maze reveal",
+    "family": "Interactive and mixed-dimensional motion",
+    "dimension": "Hybrid",
+    "motion": "Trace a moving source through mirror planes and use correlated reflections to reveal the layout.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "augmented-diagram-overlay",
+    "title": "Augmented diagram overlay",
+    "family": "Interactive and mixed-dimensional motion",
+    "dimension": "Hybrid",
+    "motion": "Track responsive labels to rotating 3D parts while solving visibility and overlap in screen space.",
+    "edition": "Full collection",
+    "reference": null
+  },
+  {
+    "id": "staggered-headline",
+    "title": "Staggered headline",
+    "family": "Kinetic typography",
+    "dimension": "Motion graphics",
+    "motion": "Lift each word from a shared baseline with a delayed overshoot.",
+    "edition": "Free starter",
+    "reference": null,
+    "use": "Hooks and title cards",
+    "demo": {
+      "title": "Make motion matter",
+      "duration": 10,
+      "posterTime": 3.0,
+      "renderer": "Canvas 2D",
+      "source": "engine/motion.mjs",
+      "comparison": false,
+      "showcase": "Watch three words overshoot their baselines against a rotating graphic emblem.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "typewriter-terminal",
+    "title": "Typewriter terminal",
+    "family": "Kinetic typography",
+    "dimension": "Motion graphics",
+    "motion": "Reveal one character at a time with a blinking block caret.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Coding and command-line stories"
+  },
+  {
+    "id": "rolling-digits",
+    "title": "Rolling digits",
+    "family": "Kinetic typography",
+    "dimension": "Motion graphics",
+    "motion": "Run three staggered odometers into a locked final reading.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Metrics and milestones"
+  },
+  {
+    "id": "split-shutter-type",
+    "title": "Split shutter type",
+    "family": "Kinetic typography",
+    "dimension": "Motion graphics",
+    "motion": "Bring the cropped top and bottom halves of the same headline together.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Section openers"
+  },
+  {
+    "id": "perspective-crawl",
+    "title": "Perspective crawl",
+    "family": "Kinetic typography",
+    "dimension": "Motion graphics",
+    "motion": "Project lines as a receding floor crawl with shrinking type.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Timelines and introductions"
+  },
+  {
+    "id": "tracking-burst",
+    "title": "Tracking burst",
+    "family": "Kinetic typography",
+    "dimension": "Motion graphics",
+    "motion": "Spread individual glyphs radially and snap them into a tight wordmark.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Announcements and emphasis"
+  },
+  {
+    "id": "outline-wipe-type",
+    "title": "Outline wipe type",
+    "family": "Kinetic typography",
+    "dimension": "Motion graphics",
+    "motion": "Hold the outline while a left-to-right mask fills the letters.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Logo and chapter reveals"
+  },
+  {
+    "id": "caption-highlight",
+    "title": "Caption highlight",
+    "family": "Kinetic typography",
+    "dimension": "Motion graphics",
+    "motion": "Keep the whole line legible and advance a timed highlight under each phrase.",
+    "edition": "Free starter",
+    "reference": null,
+    "use": "Narrated clips and accessibility",
+    "demo": {
+      "title": "Words in focus",
+      "duration": 10,
+      "posterTime": 3.1,
+      "renderer": "Canvas 2D",
+      "source": "engine/motion.mjs",
+      "comparison": false,
+      "showcase": "Follow the active Hindi and English cues against a timing strip.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "ranked-bars",
+    "title": "Ranked bars",
+    "family": "Data and diagrams",
+    "dimension": "Motion graphics",
+    "motion": "Grow horizontal measures from a fixed baseline in rank order.",
+    "edition": "Free starter",
+    "reference": null,
+    "use": "Comparing categories",
+    "demo": {
+      "title": "Where time goes",
+      "duration": 10,
+      "posterTime": 3.0,
+      "renderer": "Canvas 2D",
+      "source": "engine/motion.mjs",
+      "comparison": false,
+      "showcase": "Compare five categories on a shared scale and watch their total resolve.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "ribbon-area",
+    "title": "Ribbon area",
+    "family": "Data and diagrams",
+    "dimension": "Motion graphics",
+    "motion": "Trace a line left to right and fill under the revealed path.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Trends over time"
+  },
+  {
+    "id": "segmented-donut",
+    "title": "Segmented donut",
+    "family": "Data and diagrams",
+    "dimension": "Motion graphics",
+    "motion": "Sweep labeled ring segments in one continuous direction.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Composition and market share"
+  },
+  {
+    "id": "scatter-clusters",
+    "title": "Scatter clusters",
+    "family": "Data and diagrams",
+    "dimension": "Motion graphics",
+    "motion": "Assemble distinct point clouds from deterministic sample locations.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Distribution and outliers"
+  },
+  {
+    "id": "matrix-heatmap",
+    "title": "Matrix heatmap",
+    "family": "Data and diagrams",
+    "dimension": "Motion graphics",
+    "motion": "Color a matrix diagonally from low to high values.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Schedules and concentration"
+  },
+  {
+    "id": "slope-comparison",
+    "title": "Slope comparison",
+    "family": "Data and diagrams",
+    "dimension": "Motion graphics",
+    "motion": "Stretch lines between fixed left markers and changing right endpoints.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Before and after"
+  },
+  {
+    "id": "waterfall-ledger",
+    "title": "Waterfall ledger",
+    "family": "Data and diagrams",
+    "dimension": "Motion graphics",
+    "motion": "Stack positive and negative steps against the previous running total.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Cost and balance narratives"
+  },
+  {
+    "id": "bullet-gauges",
+    "title": "Bullet gauges",
+    "family": "Data and diagrams",
+    "dimension": "Motion graphics",
+    "motion": "Animate measures against background bands and fixed target markers.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Targets and progress"
+  },
+  {
+    "id": "exploded-product",
+    "title": "Exploded product",
+    "family": "Product and interface",
+    "dimension": "Motion graphics",
+    "motion": "Translate layered plates apart along a common axis and reassemble.",
+    "edition": "Free starter",
+    "reference": null,
+    "use": "Hardware and assembly explainers",
+    "demo": {
+      "title": "Inside the Relay",
+      "duration": 10,
+      "posterTime": 5.1,
+      "renderer": "Three.js with Canvas software projection fallback",
+      "source": "engine/scenes-3d.mjs",
+      "comparison": false,
+      "showcase": "Inspect the recorder’s battery cells, circuit board and display as it separates, reassembles and powers on.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "feature-hotspots",
+    "title": "Feature hotspots",
+    "family": "Product and interface",
+    "dimension": "Motion graphics",
+    "motion": "Pulse labeled callouts on a single fixed object silhouette.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Showing what a product does"
+  },
+  {
+    "id": "card-stack",
+    "title": "Card stack",
+    "family": "Product and interface",
+    "dimension": "Motion graphics",
+    "motion": "Fan overlapping cards on offset curved trajectories.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Portfolios and feature menus"
+  },
+  {
+    "id": "dashboard-sequence",
+    "title": "Dashboard sequence",
+    "family": "Product and interface",
+    "dimension": "Motion graphics",
+    "motion": "Mount navigation and metric blocks in reading order.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Product walkthroughs"
+  },
+  {
+    "id": "command-palette",
+    "title": "Command palette",
+    "family": "Product and interface",
+    "dimension": "Motion graphics",
+    "motion": "Open a search panel, type a query, and step selection through results.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Shortcut and workflow demos"
+  },
+  {
+    "id": "swipe-onboarding",
+    "title": "Swipe onboarding",
+    "family": "Product and interface",
+    "dimension": "Motion graphics",
+    "motion": "Slide separate panels through a fixed device mask with pagination.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Mobile onboarding"
+  },
+  {
+    "id": "toast-queue",
+    "title": "Toast queue",
+    "family": "Product and interface",
+    "dimension": "Motion graphics",
+    "motion": "Add timestamped messages to an anchored stack and expire the oldest.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Notification and system flows"
+  },
+  {
+    "id": "skeleton-fill",
+    "title": "Skeleton fill",
+    "family": "Product and interface",
+    "dimension": "Motion graphics",
+    "motion": "Sweep a shimmer over placeholders and replace them with content.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Loading and reveal states"
+  },
+  {
+    "id": "orbital-clock",
+    "title": "Orbital clock",
+    "family": "Geometry and optical loops",
+    "dimension": "Motion graphics",
+    "motion": "Orbit differently sized points on concentric tracks at distinct angular rates.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Motion loops and rhythms"
+  },
+  {
+    "id": "spirograph",
+    "title": "Spirograph",
+    "family": "Geometry and optical loops",
+    "dimension": "Motion graphics",
+    "motion": "Draw a rolling-circle curve using two counter-rotating vectors.",
+    "edition": "Free starter",
+    "reference": null,
+    "use": "Generative draws and title backgrounds",
+    "demo": {
+      "title": "Rose engine",
+      "duration": 10,
+      "posterTime": 6.8,
+      "renderer": "Canvas 2D",
+      "source": "engine/motion.mjs",
+      "comparison": false,
+      "showcase": "Follow a tracing point and its rolling construction circle as they draw a rosette.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "moir-grating",
+    "title": "Moiré grating",
+    "family": "Geometry and optical loops",
+    "dimension": "Motion graphics",
+    "motion": "Rotate one spatial grating above a stationary grating.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Optical interference"
+  },
+  {
+    "id": "breathing-polygons",
+    "title": "Breathing polygons",
+    "family": "Geometry and optical loops",
+    "dimension": "Motion graphics",
+    "motion": "Change the radius and angle of multiple nested regular polygons.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Abstract cycles"
+  },
+  {
+    "id": "lissajous-trace",
+    "title": "Lissajous trace",
+    "family": "Geometry and optical loops",
+    "dimension": "Motion graphics",
+    "motion": "Trace orthogonal sine waves with unequal frequencies.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Signals and harmonics"
+  },
+  {
+    "id": "shape-tessellation",
+    "title": "Shape tessellation",
+    "family": "Geometry and optical loops",
+    "dimension": "Motion graphics",
+    "motion": "Rotate cells independently on a regular tile grid.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Systems and repeating motifs"
+  },
+  {
+    "id": "radial-fan",
+    "title": "Radial fan",
+    "family": "Geometry and optical loops",
+    "dimension": "Motion graphics",
+    "motion": "Open repeated wedges with a progressive angular delay.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Radial transitions"
+  },
+  {
+    "id": "penrose-steps",
+    "title": "Penrose steps",
+    "family": "Geometry and optical loops",
+    "dimension": "Motion graphics",
+    "motion": "Advance light accents along a projected staircase loop.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Architectural abstraction"
+  },
+  {
+    "id": "comet-trails",
+    "title": "Comet trails",
+    "family": "Particles",
+    "dimension": "Motion graphics",
+    "motion": "Move fixed-seed particles along wrapped paths with tapered tails.",
+    "edition": "Free starter",
+    "reference": null,
+    "use": "Speed and motion accents",
+    "demo": {
+      "title": "Night crossing",
+      "duration": 10,
+      "posterTime": 4.0,
+      "renderer": "Canvas 2D",
+      "source": "engine/motion.mjs",
+      "comparison": false,
+      "showcase": "Watch seeded meteor trails pass over a crescent moon and a lit observatory.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "fountain-spray",
+    "title": "Fountain spray",
+    "family": "Particles",
+    "dimension": "Motion graphics",
+    "motion": "Recycle ballistic arcs through a common floor origin.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Energy and celebration"
+  },
+  {
+    "id": "confetti-tumbler",
+    "title": "Confetti tumbler",
+    "family": "Particles",
+    "dimension": "Motion graphics",
+    "motion": "Drop spinning flat pieces with a slow sideways drift.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Milestones and releases"
+  },
+  {
+    "id": "magnetic-gathering",
+    "title": "Magnetic gathering",
+    "family": "Particles",
+    "dimension": "Motion graphics",
+    "motion": "Pull a dispersed cloud into a clearly bounded target ring.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Logos and convergence"
+  },
+  {
+    "id": "firefly-field",
+    "title": "Firefly field",
+    "family": "Particles",
+    "dimension": "Motion graphics",
+    "motion": "Drift small lights with independent oscillations and blinking phases.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Soft backgrounds and nature"
+  },
+  {
+    "id": "ripple-emitters",
+    "title": "Ripple emitters",
+    "family": "Particles",
+    "dimension": "Motion graphics",
+    "motion": "Emit expanding rings from staggered fixed sources.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Activation and propagation"
+  },
+  {
+    "id": "snow-drift",
+    "title": "Snow drift",
+    "family": "Particles",
+    "dimension": "Motion graphics",
+    "motion": "Fall gentle flakes at different speeds with horizontal wind.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Weather and seasonal stories"
+  },
+  {
+    "id": "radial-shockwave",
+    "title": "Radial shockwave",
+    "family": "Particles",
+    "dimension": "Motion graphics",
+    "motion": "Launch dots from one center with fading interlocking shock rings.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Impact and emphasis"
+  },
+  {
+    "id": "isometric-city",
+    "title": "Isometric city",
+    "family": "Projection and dimensional motion",
+    "dimension": "Motion graphics",
+    "motion": "Rise extruded blocks on an isometric grid from fixed footprints.",
+    "edition": "Free starter",
+    "reference": null,
+    "use": "Architecture and infrastructure",
+    "demo": {
+      "title": "The city wakes",
+      "duration": 10,
+      "posterTime": 5.0,
+      "renderer": "Three.js with Canvas software projection fallback",
+      "source": "engine/scenes-3d.mjs",
+      "comparison": false,
+      "showcase": "Watch a tram pass lit towers, a pocket park and a rooftop solar array.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "wireframe-globe",
+    "title": "Wireframe globe",
+    "family": "Projection and dimensional motion",
+    "dimension": "Motion graphics",
+    "motion": "Rotate latitude and longitude curves through a shared projection.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Geography and global systems"
+  },
+  {
+    "id": "orbiting-satellites",
+    "title": "Orbiting satellites",
+    "family": "Projection and dimensional motion",
+    "dimension": "Motion graphics",
+    "motion": "Give bodies separate tilted elliptical paths with depth ordering.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Space and network explainers"
+  },
+  {
+    "id": "voxel-assembly",
+    "title": "Voxel assembly",
+    "family": "Projection and dimensional motion",
+    "dimension": "Motion graphics",
+    "motion": "Stack isometric cells in a staggered, layer-first order.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Manufacturing and abstract builds"
+  },
+  {
+    "id": "tunnel-flythrough",
+    "title": "Tunnel flythrough",
+    "family": "Projection and dimensional motion",
+    "dimension": "Motion graphics",
+    "motion": "Move nested polygon rings toward the camera through perspective.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Scene transitions"
+  },
+  {
+    "id": "spinning-polyhedron",
+    "title": "Spinning polyhedron",
+    "family": "Projection and dimensional motion",
+    "dimension": "Motion graphics",
+    "motion": "Transform and project visible cube faces according to depth.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Math and form studies"
+  },
+  {
+    "id": "terrain-ridges",
+    "title": "Terrain ridges",
+    "family": "Projection and dimensional motion",
+    "dimension": "Motion graphics",
+    "motion": "Scroll projected contour rows past a fixed camera.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Landscapes and elevation"
+  },
+  {
+    "id": "depth-carousel",
+    "title": "Depth carousel",
+    "family": "Projection and dimensional motion",
+    "dimension": "Motion graphics",
+    "motion": "Rotate cards around a depth axis and paint from far to near.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Asset galleries"
+  },
+  {
+    "id": "hub-and-spokes",
+    "title": "Hub and spokes",
+    "family": "Maps and networks",
+    "dimension": "Motion graphics",
+    "motion": "Reveal one line at a time from a primary hub and send visible pulses along it.",
+    "edition": "Free starter",
+    "reference": null,
+    "use": "Distribution and systems",
+    "demo": {
+      "title": "One to many",
+      "duration": 10,
+      "posterTime": 3.2,
+      "renderer": "Canvas 2D",
+      "source": "engine/motion.mjs",
+      "comparison": false,
+      "showcase": "Follow individual signal pulses from a radar-style hub to six stations.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "circuit-routing",
+    "title": "Circuit routing",
+    "family": "Maps and networks",
+    "dimension": "Motion graphics",
+    "motion": "Move bright fronts through orthogonal tracks in an isometric board palette.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Chips and technical pathways"
+  },
+  {
+    "id": "transit-map",
+    "title": "Transit map",
+    "family": "Maps and networks",
+    "dimension": "Motion graphics",
+    "motion": "Move markers along two distinct station routes with shared transfer stops.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Mobility and connections"
+  },
+  {
+    "id": "dependency-graph",
+    "title": "Dependency graph",
+    "family": "Maps and networks",
+    "dimension": "Motion graphics",
+    "motion": "Highlight connected nodes in layers from dependencies to consumers.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Architecture and tasks"
+  },
+  {
+    "id": "message-relay",
+    "title": "Message relay",
+    "family": "Maps and networks",
+    "dimension": "Motion graphics",
+    "motion": "Traverse an explicit route in a grid and flash active handoff points.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Distributed systems"
+  },
+  {
+    "id": "route-arc",
+    "title": "Route arc",
+    "family": "Maps and networks",
+    "dimension": "Motion graphics",
+    "motion": "Draw two locations connected by a swept arc and a moving marker.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Logistics and geography"
+  },
+  {
+    "id": "force-map",
+    "title": "Force map",
+    "family": "Maps and networks",
+    "dimension": "Motion graphics",
+    "motion": "Settle a seeded network into separated groups with damped motion.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Communities and relationships"
+  },
+  {
+    "id": "subnet-scan",
+    "title": "Subnet scan",
+    "family": "Maps and networks",
+    "dimension": "Motion graphics",
+    "motion": "Sweep a scanning bar over clustered devices and expose their status.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Infrastructure explanations"
+  },
+  {
+    "id": "blueprint-plan",
+    "title": "Blueprint plan",
+    "family": "Technical drawing",
+    "dimension": "Motion graphics",
+    "motion": "Plot structural geometry on a measurement grid with dimension arrows.",
+    "edition": "Free starter",
+    "reference": "Blueprint",
+    "use": "Engineering and construction",
+    "demo": {
+      "title": "Field station",
+      "duration": 10,
+      "posterTime": 7.0,
+      "renderer": "Canvas 2D",
+      "source": "engine/motion.mjs",
+      "comparison": false,
+      "showcase": "Watch a field station assemble line by line, down to furnishings, windows and dimensions.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "dashed-schematics",
+    "title": "Dashed schematics",
+    "family": "Technical drawing",
+    "dimension": "Motion graphics",
+    "motion": "Assemble a diagram from marching dashes and fixed pin marks.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "System overview"
+  },
+  {
+    "id": "waveform-oscilloscope",
+    "title": "Waveform oscilloscope",
+    "family": "Technical drawing",
+    "dimension": "Motion graphics",
+    "motion": "Sweep a phase-modulated signal across a phosphor-style grid.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Audio and sensors"
+  },
+  {
+    "id": "annotated-cutaway",
+    "title": "Annotated cutaway",
+    "family": "Technical drawing",
+    "dimension": "Motion graphics",
+    "motion": "Slide a clipping plane to reveal nested internal structure.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Anatomy and components"
+  },
+  {
+    "id": "timeline-ruler",
+    "title": "Timeline ruler",
+    "family": "Technical drawing",
+    "dimension": "Motion graphics",
+    "motion": "Track a playhead across a ruler and connect it to event markers.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Chronology and edits"
+  },
+  {
+    "id": "signal-decoder",
+    "title": "Signal decoder",
+    "family": "Technical drawing",
+    "dimension": "Motion graphics",
+    "motion": "Sample a step waveform on clock edges and reveal bits in order.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Digital signal explanations"
+  },
+  {
+    "id": "radar-sweep",
+    "title": "Radar sweep",
+    "family": "Technical drawing",
+    "dimension": "Motion graphics",
+    "motion": "Rotate a fading sector and illuminate targets nearest the beam.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Exploration and sensing"
+  },
+  {
+    "id": "cad-dimension-walk",
+    "title": "CAD dimension walk",
+    "family": "Technical drawing",
+    "dimension": "Motion graphics",
+    "motion": "Highlight edges and corresponding dimension guides in sequence.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Product specifications"
+  },
+  {
+    "id": "paper-panels",
+    "title": "Paper panels",
+    "family": "Editorial and collage",
+    "dimension": "Motion graphics",
+    "motion": "Fold paper-colored panels into a laid-out composition in staggered order.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Feature stories and explainers"
+  },
+  {
+    "id": "news-ticker",
+    "title": "News ticker",
+    "family": "Editorial and collage",
+    "dimension": "Motion graphics",
+    "motion": "Slide headlines through a clipped crawl beneath a fixed masthead.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Editorial updates"
+  },
+  {
+    "id": "poster-stack",
+    "title": "Poster stack",
+    "family": "Editorial and collage",
+    "dimension": "Motion graphics",
+    "motion": "Flip illustrated posters through a rotating stack.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Launches and visual storytelling"
+  },
+  {
+    "id": "chapter-tabs",
+    "title": "Chapter tabs",
+    "family": "Editorial and collage",
+    "dimension": "Motion graphics",
+    "motion": "Advance through a tabbed index and expand the active section.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Multi-part stories"
+  },
+  {
+    "id": "block-quote",
+    "title": "Block quote",
+    "family": "Editorial and collage",
+    "dimension": "Motion graphics",
+    "motion": "Draw a quote rule and fade successive lines into a legible pull quote.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Interviews and testimonials"
+  },
+  {
+    "id": "contact-sheet",
+    "title": "Contact sheet",
+    "family": "Editorial and collage",
+    "dimension": "Motion graphics",
+    "motion": "Sequence procedural thumbnails across a contact sheet and hold the selected frame.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Photos and scene breakdowns"
+  },
+  {
+    "id": "editorial-margin-notes",
+    "title": "Editorial margin notes",
+    "family": "Editorial and collage",
+    "dimension": "Motion graphics",
+    "motion": "Link margin annotations to successive content lines as they draw in.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Process and case studies"
+  },
+  {
+    "id": "ink-stamp",
+    "title": "Ink stamp",
+    "family": "Editorial and collage",
+    "dimension": "Motion graphics",
+    "motion": "Compress an angled impression with jitter and concentric ink accents.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Status and badges"
+  },
+  {
+    "id": "ocean-bands",
+    "title": "Ocean bands",
+    "family": "Organic and simulation",
+    "dimension": "Motion graphics",
+    "motion": "Layer phase-shifted waves with different amplitude and tempo.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Atmosphere and water"
+  },
+  {
+    "id": "growing-fern",
+    "title": "Growing fern",
+    "family": "Organic and simulation",
+    "dimension": "Motion graphics",
+    "motion": "Reveal a recursive branch system outward through the hierarchy.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Nature and branching diagrams"
+  },
+  {
+    "id": "jelly-spring",
+    "title": "Jelly spring",
+    "family": "Organic and simulation",
+    "dimension": "Motion graphics",
+    "motion": "Oscillate a soft outline while preserving a steady visual centroid.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Elastic motion explainers"
+  },
+  {
+    "id": "bloom-petals",
+    "title": "Bloom petals",
+    "family": "Organic and simulation",
+    "dimension": "Motion graphics",
+    "motion": "Unfold layered radial petals through a slow phase shift.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Growth and transformations"
+  },
+  {
+    "id": "flocking-silhouettes",
+    "title": "Flocking silhouettes",
+    "family": "Organic and simulation",
+    "dimension": "Motion graphics",
+    "motion": "Move stylized birds on seeded paths with heading-aligned wings.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Collective motion"
+  },
+  {
+    "id": "falling-dominoes",
+    "title": "Falling dominoes",
+    "family": "Organic and simulation",
+    "dimension": "Motion graphics",
+    "motion": "Advance a delayed cascade of tumbling rectangular pieces.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Cause and effect"
+  },
+  {
+    "id": "reaction-spots",
+    "title": "Reaction spots",
+    "family": "Organic and simulation",
+    "dimension": "Motion graphics",
+    "motion": "Evolve circles on a hexagonal field using neighboring phase patterns.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Organic texture"
+  },
+  {
+    "id": "ink-diffusion",
+    "title": "Ink diffusion",
+    "family": "Organic and simulation",
+    "dimension": "Motion graphics",
+    "motion": "Expand translucent seeded blobs from one point with irregular contours.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Soft atmospheric transitions"
+  },
+  {
+    "id": "iris-aperture",
+    "title": "Iris aperture",
+    "family": "Transitions and masks",
+    "dimension": "Motion graphics",
+    "motion": "Expand a circular clip from a focal point to replace the underlying scene.",
+    "edition": "Free starter",
+    "reference": null,
+    "use": "Openings and closings",
+    "demo": {
+      "title": "Night to day",
+      "duration": 10,
+      "posterTime": 3.2,
+      "renderer": "Canvas 2D",
+      "source": "engine/motion.mjs",
+      "comparison": false,
+      "showcase": "Open a moonlit mountain valley onto a sunrise with a winding path and crossing butterflies.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
+  },
+  {
+    "id": "diagonal-wipe",
+    "title": "Diagonal wipe",
+    "family": "Transitions and masks",
+    "dimension": "Motion graphics",
+    "motion": "Push a slanted clip across the frame with a leading keyline.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Switching sections"
+  },
+  {
+    "id": "venetian-slats",
+    "title": "Venetian slats",
+    "family": "Transitions and masks",
+    "dimension": "Motion graphics",
+    "motion": "Replace alternating bands with staggered horizontal shutters.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Comparison sequences"
+  },
+  {
+    "id": "mosaic-reveal",
+    "title": "Mosaic reveal",
+    "family": "Transitions and masks",
+    "dimension": "Motion graphics",
+    "motion": "Unlock grid cells in deterministic shuffled order.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Introducing a new scene"
+  },
+  {
+    "id": "clock-wipe",
+    "title": "Clock wipe",
+    "family": "Transitions and masks",
+    "dimension": "Motion graphics",
+    "motion": "Sweep a sector from the top around a fixed pivot.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Timers and section transitions"
+  },
+  {
+    "id": "pixel-dissolve",
+    "title": "Pixel dissolve",
+    "family": "Transitions and masks",
+    "dimension": "Motion graphics",
+    "motion": "Dither the incoming scene in by coordinate with discrete square cells.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Digital glitches"
+  },
+  {
+    "id": "torn-edge-wipe",
+    "title": "Torn edge wipe",
+    "family": "Transitions and masks",
+    "dimension": "Motion graphics",
+    "motion": "Traverse an angular silhouette with a fixed jagged profile.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Editorial scene changes"
+  },
+  {
+    "id": "page-turn",
+    "title": "Page turn",
+    "family": "Transitions and masks",
+    "dimension": "Motion graphics",
+    "motion": "Collapse the incoming panel around a moving edge and draw a folding highlight.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Chapter changes"
+  },
+  {
+    "id": "scanline-terminal",
+    "title": "Scanline terminal",
+    "family": "Retro and texture",
+    "dimension": "Motion graphics",
+    "motion": "Scroll a bright sweep and redraw short terminal lines beneath analog scanlines.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Retro computing"
+  },
+  {
+    "id": "crt-bloom",
+    "title": "CRT bloom",
+    "family": "Retro and texture",
+    "dimension": "Motion graphics",
+    "motion": "Pulse a soft luminous ellipse beneath offset colored text.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Legacy interfaces"
+  },
+  {
+    "id": "halftone-field",
+    "title": "Halftone field",
+    "family": "Retro and texture",
+    "dimension": "Motion graphics",
+    "motion": "Modulate dot sizes with a traveling band across a print grid.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Print-inspired backgrounds"
+  },
+  {
+    "id": "dither-gradient",
+    "title": "Dither gradient",
+    "family": "Retro and texture",
+    "dimension": "Motion graphics",
+    "motion": "Move a stepped gradient through a repeating threshold matrix.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Low-bit artwork"
+  },
+  {
+    "id": "vhs-tracking-slip",
+    "title": "VHS tracking slip",
+    "family": "Retro and texture",
+    "dimension": "Motion graphics",
+    "motion": "Offset selected horizontal slices during one brief tracking fault.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Archival treatments"
+  },
+  {
+    "id": "film-leader",
+    "title": "Film leader",
+    "family": "Retro and texture",
+    "dimension": "Motion graphics",
+    "motion": "Count down against a rotating reel sector and fixed registration lines.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Editorial transitions"
+  },
+  {
+    "id": "pixel-sprite-walk",
+    "title": "Pixel sprite walk",
+    "family": "Retro and texture",
+    "dimension": "Motion graphics",
+    "motion": "Animate an original geometric sprite across a scrolling tiled horizon.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Games and nostalgia"
+  },
+  {
+    "id": "vector-grid-racer",
+    "title": "Vector grid racer",
+    "family": "Retro and texture",
+    "dimension": "Motion graphics",
+    "motion": "Move road-grid rungs toward the camera and steer a wireframe object.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Arcade technology"
+  },
+  {
+    "id": "gradient-ribbon",
+    "title": "Gradient ribbon",
+    "family": "Light and color",
+    "dimension": "Motion graphics",
+    "motion": "Sweep a thick color gradient along a live parametric ribbon.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Ambient titles"
+  },
+  {
+    "id": "laser-crosshairs",
+    "title": "Laser crosshairs",
+    "family": "Light and color",
+    "dimension": "Motion graphics",
+    "motion": "Intersect drifting guides at an emphasized focal point.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Technical reveals"
+  },
+  {
+    "id": "prism-split",
+    "title": "Prism split",
+    "family": "Light and color",
+    "dimension": "Motion graphics",
+    "motion": "Split a single beam into rays at a geometric prism.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Spectra and transformations"
+  },
+  {
+    "id": "spotlight-scan",
+    "title": "Spotlight scan",
+    "family": "Light and color",
+    "dimension": "Motion graphics",
+    "motion": "Move a soft aperture across fixed objects to illuminate them in turn.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Presentation cues"
+  },
+  {
+    "id": "chromatic-offset",
+    "title": "Chromatic offset",
+    "family": "Light and color",
+    "dimension": "Motion graphics",
+    "motion": "Separate color channels on movement and merge them during the hold.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Impact and glitch"
+  },
+  {
+    "id": "light-streaks",
+    "title": "Light streaks",
+    "family": "Light and color",
+    "dimension": "Motion graphics",
+    "motion": "Stretch points into tapered trails with layered additive color.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Speed and highlights"
+  },
+  {
+    "id": "aurora-curtains",
+    "title": "Aurora curtains",
+    "family": "Light and color",
+    "dimension": "Motion graphics",
+    "motion": "Wave translucent color bands across the frame at staggered phases.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Atmosphere and stage backgrounds"
+  },
+  {
+    "id": "neon-path-trace",
+    "title": "Neon path trace",
+    "family": "Light and color",
+    "dimension": "Motion graphics",
+    "motion": "Light up a continuous contour with a moving segment and softer halo.",
+    "edition": "Full collection",
+    "reference": "Neon Lines",
+    "use": "Wayfinding and titles"
+  },
+  {
+    "id": "process-conveyor",
+    "title": "Process conveyor",
+    "family": "Information storytelling",
+    "dimension": "Motion graphics",
+    "motion": "Move labeled work units along a conveyor through fixed stages.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Operations and workflows"
+  },
+  {
+    "id": "swimlane-handoffs",
+    "title": "Swimlane handoffs",
+    "family": "Information storytelling",
+    "dimension": "Motion graphics",
+    "motion": "Advance a work token through named lanes with pinned transition markers.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Responsibilities and service flows"
+  },
+  {
+    "id": "branch-decision",
+    "title": "Branch decision",
+    "family": "Information storytelling",
+    "dimension": "Motion graphics",
+    "motion": "Extend a route from its root to a highlighted outcome while keeping alternatives visible.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Decisions and policy"
+  },
+  {
+    "id": "comparison-split",
+    "title": "Comparison split",
+    "family": "Information storytelling",
+    "dimension": "Motion graphics",
+    "motion": "Slide a separator across aligned visual evidence in two states.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Before and after"
+  },
+  {
+    "id": "calendar-cadence",
+    "title": "Calendar cadence",
+    "family": "Information storytelling",
+    "dimension": "Motion graphics",
+    "motion": "Fill calendar cells in date order with distinct recurring events.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Scheduling and change over time"
+  },
+  {
+    "id": "assembly-checklist",
+    "title": "Assembly checklist",
+    "family": "Information storytelling",
+    "dimension": "Motion graphics",
+    "motion": "Check a small list one by one and reveal the corresponding artifacts.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Procedures and tutorials"
+  },
+  {
+    "id": "layer-cake",
+    "title": "Layer cake",
+    "family": "Information storytelling",
+    "dimension": "Motion graphics",
+    "motion": "Build a stack from the bottom, showing where each layer fits.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Stack architecture"
+  },
+  {
+    "id": "count-and-classify",
+    "title": "Count and classify",
+    "family": "Information storytelling",
+    "dimension": "Motion graphics",
+    "motion": "Visually group individual units into labeled bins with consistent markers.",
+    "edition": "Full collection",
+    "reference": null,
+    "use": "Explaining quantities"
+  }
+];

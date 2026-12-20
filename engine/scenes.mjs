@@ -1,0 +1,47 @@
+import {paper,chalk,warli} from "./story-2d.mjs";
+import {exploded,garden,city} from "./scenes-3d.mjs";
+import * as motion from "./motion.mjs";
+import {beat,clamp,label,rect} from "./draw.mjs";
+
+export const scenes = {
+  "paper-cut-out-puppets":paper,
+  "chalkboard-drawing":chalk,
+  "warli-inspired-storytelling":warli,
+  "clay-stop-motion":(c,f)=>garden(c,f,true),
+  "cinematic-3d-narrative":garden,
+  "exploded-product":exploded,
+  "isometric-city":city,
+  "staggered-headline":motion.headline,
+  "caption-highlight":motion.captions,
+  "ranked-bars":motion.bars,
+  spirograph:motion.spiro,
+  "comet-trails":motion.comet,
+  "hub-and-spokes":motion.hub,
+  "blueprint-plan":motion.blueprint,
+  "iris-aperture":motion.iris
+};
+export const duration=10;
+export const threeIDs=new Set(["clay-stop-motion","cinematic-3d-narrative","exploded-product","isometric-city"]);
+export function paint(canvas,id,time,{meshRenderer,inputs={}}={}){
+  const ctx=canvas.getContext("2d",{alpha:false});
+  const scale=canvas.height/(canvas.width<canvas.height?960:540);
+  const frame={w:canvas.width/scale,h:canvas.height/scale,t:clamp(time,0,duration),scale,meshRenderer,inputs};
+  ctx.save();
+  try{
+    ctx.setTransform(scale,0,0,scale,0,0);
+    ctx.lineCap="round"; ctx.lineJoin="round"; ctx.globalAlpha=1; ctx.shadowColor="transparent";
+    scenes[id](ctx,frame);
+    if(inputs.credit&&frame.t>=duration-2.2){
+      ctx.setTransform(scale,0,0,scale,0,0);
+      ctx.shadowColor="transparent";
+      ctx.globalAlpha=beat(frame.t,duration-2.2,duration-1.95);
+      const size=Math.min(16,frame.w*.033), padding=size*.62;
+      const text="Made with TriReel";
+      ctx.font="650 "+size+"px system-ui";
+      const width=ctx.measureText(text).width+padding*2;
+      const right=frame.w*.955, y=frame.h*.942;
+      rect(ctx,right-width,y-padding*1.4,width,padding*2.8,"#121916e8",4);
+      label(ctx,text,right-padding,y,{align:"right",size,color:"#f2f5e8",weight:650});
+    }
+  }finally{ ctx.restore(); }
+}

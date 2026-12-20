@@ -1,0 +1,14 @@
+{
+  "title": "Rose engine",
+  "duration": 10,
+  "posterTime": 6.8,
+  "renderer": "Canvas 2D",
+  "source": "engine/motion.mjs",
+  "comparison": false,
+  "showcase": "Follow a tracing point and its rolling construction circle as they draw a rosette.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Where time goes",
+  "duration": 10,
+  "posterTime": 3.0,
+  "renderer": "Canvas 2D",
+  "source": "engine/motion.mjs",
+  "comparison": false,
+  "showcase": "Compare five categories on a shared scale and watch their total resolve.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

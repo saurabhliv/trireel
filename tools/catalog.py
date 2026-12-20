@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Build the searchable catalog from the project brief and installed demo metadata."""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SPEC = ROOT / "TriReel-animation-catalog-v2.md"
+
+def slug(title):
+    return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+
+def read_catalog():
+    entries, references = [], {}
+    family = None
+    for line in SPEC.read_text().splitlines():
+        if line.startswith("## "):
+            family = None
+        if line.startswith("### "):
+            heading = line[4:]
+            match = re.fullmatch(r"(.*) \((2D|3D|Hybrid)\)", heading)
+            family, dimension = match.groups() if match else (heading, "Motion graphics")
+        if not line.startswith("| "):
+            continue
+        cells = [cell.strip() for cell in line.strip("|").split("|")]
+        if cells[0] in ("Reference", "Style", "Entry"):
+            continue
+        if len(cells) == 2 and family is None:
+            references[cells[1]] = cells[0]
+        if family and cells[-1] in ("Free starter", "Full collection"):
+            title, *description, edition = cells
+            entry = dict(id=slug(title), title=title, family=family, dimension=dimension,
+                         motion=description[-1], edition=edition, reference=references.get(title))
+            if len(description) == 2:
+                entry["use"] = description[0]
+            entries.append(entry)
+    assert len(entries) == len({entry["id"] for entry in entries}) == 304
+    assert len(references) == sum(bool(entry["reference"]) for entry in entries) == 28
+    assert sum(entry["edition"] == "Free starter" for entry in entries) == 15
+    return entries
+
+def build():
+    entries = read_catalog()
+    by_id = {entry["id"]: entry for entry in entries}
+    for path in (ROOT / "styles").glob("*/demo.json"):
+        id = path.parent.name
+        if id not in by_id:
+            raise ValueError(f"Uncatalogued demo: {path}")
+        if by_id[id]["edition"] != "Free starter":
+            raise ValueError(f"Paid editable demo source belongs outside the public starter: {path}")
+    for entry in entries:
+        path = ROOT / "styles" / entry["id"]
+        if (metadata := path / "demo.json").is_file():
+            entry["demo"] = json.loads(metadata.read_text())
+            assert (path / "SKILL.md").is_file() and (path / "scene" / "index.html").is_file()
+    target = ROOT / "gallery" / "catalog.mjs"
+    target.write_text("export default " + json.dumps(entries, ensure_ascii=False, indent=2) + ";\n")
+
+if __name__ == "__main__":
+    build()
