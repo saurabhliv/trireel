@@ -39,3 +39,12 @@ Read 20 December 2026. The comparisons below are based on the current 304-entry 
 - **Baseline as of the original release.** The three showcases have public video previews in both formats.
 
 - **Stained glass, The Kingfisher Window:** Added to the editable starter. Separate panes form a kingfisher, reeds and a sun. A moving backlight changes the transmitted colours while the leaded pattern holds still.
+
+
+## 21 December 2026 starter batch
+
+| Style | Original demo | Closest technique and defining difference |
+| --- | --- | --- |
+| Watercolor wash | A sailboat crosses a misty mountain lake as pigment spreads into wet areas and gathers at the drying edges. | Compare with gouache. Translucent washes let the paper and earlier layers show through. |
+| Linocut print | A reversed heron plate passes through a press and transfers a two-ink coastal illustration. | Compare with direct film scratching. Carved negative spaces control what transfers to paper during a relief impression. |
+| Optical toy zoetrope | A moth strip spins in a slotted drum, with a separate view that shows the sampled wingbeats. | Compare with general looping motion. The drum and slit views share the same sequence of discrete poses. |

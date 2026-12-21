@@ -1,0 +1,14 @@
+{
+  "title": "Night Wings",
+  "duration": 10,
+  "posterTime": 7.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/zoetrope.mjs",
+  "comparison": false,
+  "showcase": "A hand-cranked drum spins a strip of moth drawings. Look through a slit to see the separate poses turn into wingbeats.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

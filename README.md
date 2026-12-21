@@ -2,7 +2,7 @@
 
 [Explore the live gallery](https://saurabhliv.github.io/trireel/) · [Compare five versions of The Seed](https://saurabhliv.github.io/trireel/#comparison) · [Download the offline gallery](preview.html) · [Read the catalog brief](TriReel-animation-catalog-v2.md)
 
-TriReel is a code-rendered animation library for Codex and other coding agents. The starter includes **16 original, 10-second demos**. The searchable catalog contains **307 entries in 38 families**, including the 28 deduplicated screenshot references. Three styles also have public video previews. The remaining **288 entries are planned**. The starter source uses Apache-2.0. See the [edition plan](docs/editions.md) for the starter’s attribution request. Register for collection updates via the [gallery](https://saurabhliv.github.io/trireel/#updates).
+TriReel is a code-rendered animation library for Codex and other coding agents. The starter includes **19 original, 10-second demos**. The searchable catalog contains **307 entries in 38 families**, including the 28 deduplicated screenshot references. Three styles also have public video previews. The remaining **285 entries are planned**. The starter source uses Apache-2.0. See the [edition plan](docs/editions.md) for the starter’s attribution request. Register for collection updates via the [gallery](https://saurabhliv.github.io/trireel/#updates).
 
 ## Demo gallery
 
@@ -11,6 +11,8 @@ TriReel is a code-rendered animation library for Codex and other coding agents. 
 | The Seed | [Paper cut-out puppets](styles/paper-cut-out-puppets/scene/index.html), [Chalkboard drawing](styles/chalkboard-drawing/scene/index.html), [Warli-inspired storytelling](styles/warli-inspired-storytelling/scene/index.html), [Clay stop-motion](styles/clay-stop-motion/scene/index.html), [Cinematic 3D narrative](styles/cinematic-3d-narrative/scene/index.html) |
 | Technical films | [Exploded product](styles/exploded-product/scene/index.html), [Blueprint plan](styles/blueprint-plan/scene/index.html), [Isometric city](styles/isometric-city/scene/index.html), [Hub and spokes](styles/hub-and-spokes/scene/index.html) |
 | Type and information | [Staggered headline](styles/staggered-headline/scene/index.html), [Caption highlight](styles/caption-highlight/scene/index.html), [Ranked bars](styles/ranked-bars/scene/index.html) |
+| Paint and print | [Stained glass](styles/stained-glass/scene/index.html), [Watercolor wash](styles/watercolor-wash/scene/index.html), [Linocut print](styles/linocut-print/scene/index.html) |
+| Optical toy | [Optical toy zoetrope](styles/optical-toy-zoetrope/scene/index.html) |
 | Motion studies | [Spirograph](styles/spirograph/scene/index.html), [Comet trails](styles/comet-trails/scene/index.html), [Iris aperture](styles/iris-aperture/scene/index.html) |
 
 Open `preview.html` in a current browser without setup. It bundles the gallery and the Canvas renderers. The hosted scene links above work when you serve the project directory. The gallery comparison uses a shared 10-second timeline so you can inspect the same moment across all five versions.

@@ -5,8 +5,22 @@ export default [
     "family": "Painted media",
     "dimension": "2D",
     "motion": "Carry transparent pigment outward through a wetness map, with pooling at drying edges.",
-    "edition": "Full collection",
-    "reference": "Watercolor"
+    "edition": "Free starter",
+    "reference": "Watercolor",
+    "demo": {
+      "title": "After the Rain",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/watercolor.mjs",
+      "comparison": false,
+      "showcase": "Watch pigment gather along wet mountain washes as a sailboat crosses the misty lake and swallows pass overhead.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "oil-painting-and-impasto",
@@ -172,8 +186,22 @@ export default [
     "family": "Printmaking and graphic illustration",
     "dimension": "2D",
     "motion": "Carve irregular white channels out of thick black silhouettes and reveal the inked plate in one press.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Heron Press",
+      "duration": 10,
+      "posterTime": 8.8,
+      "renderer": "Canvas 2D",
+      "source": "engine/linocut.mjs",
+      "comparison": false,
+      "showcase": "A press transfers a carved heron, a low sun and tidal channels into a two-ink relief print.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "risograph-registration",
@@ -687,8 +715,22 @@ export default [
     "family": "Retro, graphic and optical worlds",
     "dimension": "Hybrid",
     "motion": "Animate discrete poses around a rotating cylinder and synchronize viewing through slits.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Night Wings",
+      "duration": 10,
+      "posterTime": 7.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/zoetrope.mjs",
+      "comparison": false,
+      "showcase": "A hand-cranked drum spins a strip of moth drawings. Look through a slit to see the separate poses turn into wingbeats.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "kaleidoscope-chamber",

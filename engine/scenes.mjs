@@ -1,5 +1,8 @@
 import {paper,chalk,warli} from "./story-2d.mjs";
 import {exploded,garden,city} from "./scenes-3d.mjs";
+import {watercolor} from "./watercolor.mjs";
+import {linocut} from "./linocut.mjs";
+import {zoetrope} from "./zoetrope.mjs";
 import {stainedGlass} from "./glass.mjs";
 import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
@@ -20,7 +23,10 @@ export const scenes = {
   "hub-and-spokes":motion.hub,
   "blueprint-plan":motion.blueprint,
   "iris-aperture":motion.iris,
-  "stained-glass":stainedGlass
+  "stained-glass":stainedGlass,
+  "watercolor-wash":watercolor,
+  "linocut-print":linocut,
+  "optical-toy-zoetrope":zoetrope
 };
 export const duration=10;
 export const threeIDs=new Set(["clay-stop-motion","cinematic-3d-narrative","exploded-product","isometric-city"]);

@@ -1,0 +1,14 @@
+{
+  "title": "After the Rain",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/watercolor.mjs",
+  "comparison": false,
+  "showcase": "Watch pigment gather along wet mountain washes as a sailboat crosses the misty lake and swallows pass overhead.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

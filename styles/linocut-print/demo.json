@@ -1,0 +1,14 @@
+{
+  "title": "The Heron Press",
+  "duration": 10,
+  "posterTime": 8.8,
+  "renderer": "Canvas 2D",
+  "source": "engine/linocut.mjs",
+  "comparison": false,
+  "showcase": "A press transfers a carved heron, a low sun and tidal channels into a two-ink relief print.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

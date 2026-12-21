@@ -6,6 +6,9 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "watercolor-wash": ("After the Rain", 9.3, "watercolor.mjs", "Layer cool washes over warm paper. Let soft pigment fronts expand and pool while preserving clear paper in the mountain mist."),
+    "linocut-print": ("The Heron Press", 8.8, "linocut.mjs", "Carve tapered gaps through flat ink shapes. Show the reversed block before revealing the two-ink impression on paper."),
+    "optical-toy-zoetrope": ("Night Wings", 7.3, "zoetrope.mjs", "Arrange twelve distinct moth poses on a rotating strip. Derive the magnified view from the slit sampling index on the same drum."),
     "stained-glass": ("The Kingfisher Window", 7.4, "glass.mjs", "Build the bird, sun, reeds and background as separate glass panes. Keep their lead boundaries fixed and move the backlight behind them."),
     "paper-cut-out-puppets": ("The Seed", 8.4, "story-2d.mjs", "Layer warm paper hills and align articulated cutout limbs. Preserve hard edges and offset shadows."),
     "chalkboard-drawing": ("The Seed", 8.5, "story-2d.mjs", "Use four sparse offset chalk strokes per contour. Leave room for falling dust at the planting beat."),
@@ -24,6 +27,9 @@ DEMOS = {
     "iris-aperture": ("Night to day", 3.2, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "watercolor-wash": "Watch pigment gather along wet mountain washes as a sailboat crosses the misty lake and swallows pass overhead.",
+    "linocut-print": "A press transfers a carved heron, a low sun and tidal channels into a two-ink relief print.",
+    "optical-toy-zoetrope": "A hand-cranked drum spins a strip of moth drawings. Look through a slit to see the separate poses turn into wingbeats.",
     "stained-glass": "Watch daylight cross a kingfisher, a cut-glass sun and riverside reeds, then spill into the room.",
     'paper-cut-out-puppets': 'Walk a layered paper valley as a stream winds past snowcaps and butterflies cross the sun.',
     'chalkboard-drawing': 'Follow a gardener through a sketched mountain range, with chalk birds and drifting dust.',
@@ -40,6 +46,23 @@ SHOWCASES = {
     'hub-and-spokes': 'Follow individual signal pulses from a radar-style hub to six stations.',
     'blueprint-plan': 'Watch a field station assemble line by line, down to furnishings, windows and dimensions.',
     'iris-aperture': 'Open a moonlit mountain valley onto a sunrise with a winding path and crossing butterflies.',
+}
+TECHNIQUE_NOTES = {
+    "watercolor-wash": (
+        "0 to 3 s, spread translucent sky washes. 3 to 6 s, build overlapping mountain and lake washes. 6 to 10 s, add the boat, reeds and birds as the lake settles.",
+        "[Watercolor, The Metropolitan Museum of Art](https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-watercolor). "
+        "The radial gradients approximate wet pigment spread and drying edges. The landscape is original."
+    ),
+    "linocut-print": (
+        "0 to 2 s, expose the reversed plate. 2 to 7 s, lower the sheet and roll the press. 7 to 10 s, hold on the print for inspection.",
+        "[Linoleum cut, Museum of Modern Art](https://www.moma.org/collection/terms/linoleum-cut). "
+        "The plate, paper and ink geometry are original."
+    ),
+    "optical-toy-zoetrope": (
+        "0 to 4 s, show the drum accelerating with separate drawings inside. 4 to 6 s, reveal the sampled view. 6 to 10 s, let the wingbeats run.",
+        "[Zoetrope, Science Museum Group](https://collection.sciencemuseumgroup.org.uk/objects/co8180454/zoetrope). "
+        "The inset clarifies the sampled phases without simulating a flickering light. The drum illustration and moth strip are original."
+    ),
 }
 PROOF = ["paper-cut-out-puppets", "chalkboard-drawing", "warli-inspired-storytelling", "clay-stop-motion", "cinematic-3d-narrative"]
 MESH = {"clay-stop-motion", "cinematic-3d-narrative", "exploded-product", "isometric-city"}
@@ -87,6 +110,9 @@ def bootstrap():
                       "Reviewed 20 December 2026.")
             timeline = ("Reveal the leaded arch at 0 to 2.5 s, sweep daylight across the bird and reeds "
                         "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
+        if id in TECHNIQUE_NOTES:
+            timeline, reference = TECHNIQUE_NOTES[id]
+            origin = "Material or mechanism reference: " + reference + " Reviewed 21 December 2026."
         folder = ROOT / "styles" / id
         (folder / "scene").mkdir(parents=True, exist_ok=True)
         (folder / "scene" / "index.html").write_text(SCENE.format(title=escape(title), demo=escape(demo), id=id))

@@ -67,7 +67,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 
 | Entry | Distinct technique | Proposed edition |
 |---|---|---|
-| Watercolor wash | Carry transparent pigment outward through a wetness map, with pooling at drying edges. | Full collection |
+| Watercolor wash | Carry transparent pigment outward through a wetness map, with pooling at drying edges. | Free starter |
 | Oil painting and impasto | Build opaque color in directional brush passes, then relight procedural ridges as the camera pans. | Full collection |
 | Ink wash painting | Vary darkness and edge bleed along pressure-driven, mostly monochrome strokes on absorbent paper. | Full collection |
 | Gouache illustration | Block in matte opaque shapes, then drag visibly dry highlights across their edges. | Full collection |
@@ -94,7 +94,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Entry | Distinct technique | Proposed edition |
 |---|---|---|
 | Ukiyo-e-inspired woodblock | Register separate color-block passes, with carved contours and grain visible as each block lands. | Full collection |
-| Linocut print | Carve irregular white channels out of thick black silhouettes and reveal the inked plate in one press. | Full collection |
+| Linocut print | Carve irregular white channels out of thick black silhouettes and reveal the inked plate in one press. | Free starter |
 | Risograph registration | Separate the graphic into translucent spot-color plates and misregister them during an animated print pass. | Full collection |
 | Screenprint squeegee | Wipe flat spot colors through separate stencil screens and add visible overprint at intersections. | Full collection |
 | Comic book panels | Stage action inside bordered panels and use timed panels, speech balloons, and graphic impact marks. | Full collection |
@@ -175,7 +175,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | 8-bit parallax platform world | Scroll separately tiled background planes at distinct pixel-snapped speeds. | Full collection |
 | Vaporwave collage | Stage floating geometry, tiled portals, and slow camera drift inside a pastel digital set. | Full collection |
 | Silhouette noir | Pass hard shadows across a restricted grayscale scene to reveal character position and environment. | Full collection |
-| Optical toy zoetrope | Animate discrete poses around a rotating cylinder and synchronize viewing through slits. | Full collection |
+| Optical toy zoetrope | Animate discrete poses around a rotating cylinder and synchronize viewing through slits. | Free starter |
 | Kaleidoscope chamber | Rotate and mirror a procedural motif into repeated angular sectors. | Full collection |
 | Op-art tunnel | Use displaced black-and-white contours to imply depth changes through optical motion. | Full collection |
 | Chromolithograph poster | Reveal broad historical print-like color plates beneath fine ornamental borders. | Full collection |
