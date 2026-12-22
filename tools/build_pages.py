@@ -32,6 +32,10 @@ def build(destination: Path, software_only: bool):
             path = destination / folder / name
             path.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / folder / name, path)
+    for name in ("after-the-rain.jpg", "after-the-rain.mp4"):
+        path = destination / "media" / "hero" / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT / "media" / "hero" / name, path)
     for entry in read_showcases():
         for assets in entry["preview"]["formats"].values():
             for name in assets.values():
