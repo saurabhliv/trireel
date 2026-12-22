@@ -26,10 +26,11 @@ def main():
     target = ROOT / "preview.html"
     html = (ROOT / "index.html").read_text()
     css = (ROOT / "gallery/gallery.css").read_text()
-    html = html.replace('<link rel="stylesheet" href="gallery/gallery.css">', "<style>" + css + "</style>")
+    html = re.sub(r'<link rel="stylesheet" href="gallery/gallery\.css(?:\?[^"]*)?">',
+                  lambda _: "<style>" + css + "</style>", html)
     modules = browser_modules()
-    html = html.replace('<script type="module" src="gallery/gallery.mjs"></script>', modules +
-                        '<script type="module">import "@trireel/gallery/gallery.mjs";</script>')
+    html = re.sub(r'<script type="module" src="gallery/gallery\.mjs(?:\?[^"]*)?"></script>',
+                  lambda _: modules + '<script type="module">import "@trireel/gallery/gallery.mjs";</script>', html)
     # Preserve native scene links for the served edition. The portable preview opens
     # standalone scene players in new tabs without a network or file-origin fetch.
     metadata = ROOT / "gallery/catalog.mjs"
