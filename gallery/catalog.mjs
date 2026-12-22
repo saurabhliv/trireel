@@ -2021,13 +2021,13 @@ export default [
     "reference": null,
     "use": "Narrated clips and accessibility",
     "demo": {
-      "title": "Words in focus",
+      "title": "Rooftop Post",
       "duration": 10,
-      "posterTime": 3.1,
+      "posterTime": 5.4,
       "renderer": "Canvas 2D",
       "source": "engine/motion.mjs",
       "comparison": false,
-      "showcase": "Follow the active Hindi and English cues against a timing strip.",
+      "showcase": "A paper plane carries a letter across the city to a rooftop cat. Follow the highlighted words in Hindi and English.",
       "formats": [
         "16:9",
         "9:16"
@@ -2329,11 +2329,11 @@ export default [
     "demo": {
       "title": "Night crossing",
       "duration": 10,
-      "posterTime": 5.9,
+      "posterTime": 3.6,
       "renderer": "Canvas 2D",
       "source": "engine/motion.mjs",
       "comparison": false,
-      "showcase": "A telescope tracks a fireball above the mountains as it breaks into a ring of glowing fragments.",
+      "showcase": "A telescope follows a fireball across a mountain lake. Its reflection fades as the fragments fall and the observatory lights come on.",
       "formats": [
         "16:9",
         "9:16"
@@ -3255,7 +3255,7 @@ export default [
     },
     "preview": {
       "title": "Signal Garden",
-      "description": "Three rhythms animate a garden of graphic forms. The same score draws the strips and synthesizes the audio.",
+      "description": "Follow the glowing playhead as three musical voices grow a garden. Each note lights up its own flower and releases a spark of pollen.",
       "duration": 12,
       "audio": true,
       "formats": {

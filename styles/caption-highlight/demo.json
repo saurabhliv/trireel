@@ -1,11 +1,11 @@
 {
-  "title": "Words in focus",
+  "title": "Rooftop Post",
   "duration": 10,
-  "posterTime": 3.1,
+  "posterTime": 5.4,
   "renderer": "Canvas 2D",
   "source": "engine/motion.mjs",
   "comparison": false,
-  "showcase": "Follow the active Hindi and English cues against a timing strip.",
+  "showcase": "A paper plane carries a letter across the city to a rooftop cat. Follow the highlighted words in Hindi and English.",
   "formats": [
     "16:9",
     "9:16"

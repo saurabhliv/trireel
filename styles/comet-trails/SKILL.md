@@ -5,9 +5,9 @@ description: Create a comet trails animated film using this TriReel style and de
 
 # Comet trails
 
-A telescope tracks a fireball above the mountains as it breaks into a ring of glowing fragments.
+A telescope follows a fireball across a mountain lake. Its reflection fades as the fragments fall and the observatory lights come on.
 
-Derive path phase, altitude and velocity from a seed. Aim the telescope at the main trail and release the fragments from its endpoint.
+Trace the wake from previous positions on the flight curve. Aim from the telescope pivot. At 5.15 seconds release the seeded fragments and fade the core.
 
 ## Scene recipe
 

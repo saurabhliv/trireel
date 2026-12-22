@@ -2,4 +2,4 @@
 
 [Style and scene recipe](SKILL.md) · [Demo](scene/index.html)
 
-Derive path phase, altitude and velocity from a seed. Aim the telescope at the main trail and release the fragments from its endpoint.
+Trace the wake from previous positions on the flight curve. Aim from the telescope pivot. At 5.15 seconds release the seeded fragments and fade the core.

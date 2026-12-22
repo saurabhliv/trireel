@@ -47,7 +47,7 @@
     },
     "preview": {
       "title": "Signal Garden",
-      "description": "Three rhythms animate a garden of graphic forms. The same score draws the strips and synthesizes the audio.",
+      "description": "Follow the glowing playhead as three musical voices grow a garden. Each note lights up its own flower and releases a spark of pollen.",
       "stem": "signal-garden",
       "duration": 12,
       "audio": true

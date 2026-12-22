@@ -5,9 +5,9 @@ description: Create a caption highlight animated film using this TriReel style a
 
 # Caption highlight
 
-Follow the active Hindi and English cues against a timing strip.
+A paper plane carries a letter across the city to a rooftop cat. Follow the highlighted words in Hindi and English.
 
-Use UTF-8 cue text with start and end times in seconds. Highlight one cue and retain neighbouring phrases.
+Use UTF-8 cue text with start and end times in seconds. Divide each cue evenly across its words. Page longer cues at word boundaries and hide the caption during gaps.
 
 ## Scene recipe
 
