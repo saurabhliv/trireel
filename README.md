@@ -4,6 +4,12 @@
 
 TriReel is a library for code-rendered video and procedural 2D and 3D animation. Turn a brief into an editable JavaScript scene and play it in your browser with Canvas or Three.js. Where a conventional video generator gives you a clip, TriReel gives you control of the scene. Adjust the camera, timing, or motion in code and render again while keeping the parts you like.
 
+## A collection of 500+ animation styles
+
+**In development.** The upcoming TriReel collection spans hand-drawn 2D, cinematic 3D, motion graphics, and tactile styles such as printmaking and shadow puppetry. Every style will have a film you can watch before choosing a look. The free starter is growing to **50 editable styles**.
+
+[Get updates on the 500+ style collection](https://saurabhliv.github.io/trireel/#updates) · [Explore the demos available today](https://saurabhliv.github.io/trireel/#library)
+
 ## See TriReel in motion
 
 | Watercolor wash | Risograph registration | Shadow puppet theatre |
@@ -11,13 +17,13 @@ TriReel is a library for code-rendered video and procedural 2D and 3D animation.
 | <img src="media/readme/after-the-rain.gif" alt="A sailboat crosses a misty watercolor lake toward a lantern-lit dock" width="240"> | <img src="media/readme/saturday-at-the-market.gif" alt="A misaligned pink ink pass shifts into register on a market poster" width="240"> | <img src="media/readme/the-lantern-door.gif" alt="A shadow-puppet bird lifts a latch and frees a glowing lantern" width="240"> |
 | *After the Rain* | *Saturday at the Market* | *The Lantern Door* |
 
-[Explore all demos](https://saurabhliv.github.io/trireel/#library) · [Compare five styles side by side](https://saurabhliv.github.io/trireel/#comparison) · [Get collection updates](https://saurabhliv.github.io/trireel/#updates)
+[Compare the same scene in five styles](https://saurabhliv.github.io/trireel/#comparison)
 
 - **Bring your model.** Use GPT, Claude, Gemini, or a local coding model. Give it the [TriReel film skill](skills/make-film/SKILL.md) and a style recipe to start.
 - **Make targeted revisions.** Keep the same scene and assets while changing a shot, a pose, or the duration of a beat. Render the result in landscape or portrait.
 - **Start from a working example.** The public library includes 19 editable starter styles and five collection previews. The starter source is Apache-2.0 with a [credit request for finished films](docs/editions.md).
 
-[Offline gallery](preview.html) · [Catalog brief](TriReel-animation-catalog-v2.md) · [Production goal](docs/demo-production-goal.md)
+[Open the offline gallery](preview.html)
 
 **Find a style you want to use?** [Star TriReel on GitHub](https://github.com/saurabhliv/trireel) to save it for your next film.
 
@@ -58,7 +64,7 @@ npx playwright install chromium
 ./render.sh iris-aperture --output renders/iris-demo.gif
 ```
 
-The export pipeline seeks to exact frame times, captures each frame in Chromium, and encodes MP4 or GIF with FFmpeg. The default output is 960×540 or 540×960. Use `--full` for 1920×1080 or 1080×1920 and `--fps` for the output frame rate. Starter MP4 and GIF exports display “Made with TriReel” during the final hold. Each artifact gets a sibling `.perf.json` report containing measured capture throughput and the active renderer. Use `--renderer three` to require Three.js for a 3D scene.
+The export pipeline seeks to exact frame times, captures each frame in Chromium, and encodes MP4 or GIF with FFmpeg. The default output is 960×540 or 540×960. Use `--full` for 1920×1080 or 1080×1920 and `--fps` for the output frame rate. Starter MP4 and GIF exports display “Made with TriReel” during the final hold. Use `--renderer three` to require Three.js for a 3D scene.
 
 ### Recorded Hindi or Hinglish voiceover
 
@@ -78,15 +84,3 @@ The sample caption scene accepts nonoverlapping cues within its 10-second timeli
 `./install.sh` installs the film skill into the project's Codex and Claude Code directories. Cursor and other agents can read [the same plain Markdown skill](skills/make-film/SKILL.md) and the selected style recipe.
 
 > Make a 10-second vertical film in Exploded product style. Introduce a portable air monitor, reveal its four internal modules, and finish with a readable product hold.
-
-## Catalog and verification
-
-The [v2 catalog](TriReel-animation-catalog-v2.md) is the source of truth for planned entries. Run `python3 tools/catalog.py` after changing the catalog or adding a demo and `python3 tools/portable.py` to rebuild the offline preview. Start a new style with an independent technique, editable source, documented inputs and original audiovisual assets. A different palette or crop is a variant.
-
-`npm run verify` checks the inventory, scene recipes, cue parsing, and exact repeatability of the draw commands in both formats. `npm run verify:browser` checks browser pixels and requires the installed Three.js and Playwright dependencies. The offline preview also provides a Canvas check at `preview.html?qa=1`.
-
-### GitHub publishing
-
-The [catalog roadmap](docs/catalog-roadmap.md) targets 50 editable free styles in total and 500+ additional rendered previews, with research and admission criteria for each style. The count grows as demos pass review.
-
-The GitHub workflow tests changes and builds a Pages artifact from the starter gallery. It bundles the pinned Three.js build and its license. The deploy job runs only on a manual dispatch from the public repository's `main` branch, after Pages is enabled with GitHub Actions in its settings. Preview films are published as rendered video. Explore them and follow collection updates on GitHub Pages.

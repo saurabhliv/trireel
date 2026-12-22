@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Make editable, repeatable 2D and 3D animation with any AI model that can write JavaScript. Explore the TriReel style library.">
+<meta name="description" content="Create editable AI animations with any model that writes JavaScript. Watch TriReel demos and follow a collection of 500+ animation styles in development.">
 <title>TriReel | Animation library</title>
-<link rel="stylesheet" href="gallery/gallery.css?v=20261222-carousel">
+<link rel="stylesheet" href="gallery/gallery.css?v=20261222-collection">
 </head>
 <body>
 <header class="mast"><a class="brand" href="./"><span class="mark" aria-hidden="true">◩</span> TriReel</a>
-<nav aria-label="Main navigation"><a href="#library">Library</a><a href="#comparison">Compare styles</a><a href="#updates">Collection updates</a><a href="README.md">Setup</a></nav></header>
+<nav aria-label="Main navigation"><a href="#library">Library</a><a href="#comparison">Compare styles</a><a href="#updates">500+ style collection</a><a href="README.md">Setup</a></nav></header>
 <main>
 <section class="hero" aria-label="What you can do with TriReel" aria-roledescription="carousel">
   <div class="hero-tabs" role="tablist" aria-label="TriReel benefits" hidden>
@@ -22,7 +22,7 @@
       <h1 class="hero-title">AI animation<br> <em>you can edit.</em></h1>
       <p class="intro">AI video generators give you a clip. TriReel gives you the editable scene code. Change the camera, timing, or motion and render the scene again with the rest intact.</p>
       <p class="model-note"><strong>Use any AI model that writes JavaScript.</strong> GPT, Claude, Gemini, and local coding models can use the same workflow. TriReel renders in your browser.</p>
-      <div class="hero-actions"><a class="button primary" href="#library">Browse the library <span aria-hidden="true">↘</span></a><a href="skills/make-film/SKILL.md" class="quiet">Make a film <span aria-hidden="true">↗</span></a></div>
+      <div class="hero-actions"><a class="button primary" href="#library">Browse the library <span aria-hidden="true">↘</span></a><a href="#updates" class="quiet">Follow the 500+ style collection <span aria-hidden="true">↘</span></a></div>
     </div>
     <figure class="hero-reel">
       <video id="hero-video" controls playsinline preload="none" width="960" height="540" poster="media/hero/after-the-rain.jpg" aria-labelledby="hero-rain-title">
@@ -63,6 +63,18 @@
     </figure>
   </div>
 </section>
+<section id="updates" class="updates" aria-labelledby="updates-title">
+  <div>
+    <p class="kicker">COLLECTION IN DEVELOPMENT</p>
+    <h2 id="updates-title"><strong>500+</strong> animation styles</h2>
+  </div>
+  <div class="updates-copy">
+    <p>Find the right look for your next film, from watercolor and shadow puppets to cinematic 3D and motion graphics. Each style will have its own watchable demo.</p>
+    <p>The free starter is growing to <strong>50 editable styles</strong>. Sign up to hear when new demos and styles arrive.</p>
+    <a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfthn-bTmWSOdX1zTO3-1T9Cj_BfNM_FDXq_Y2KmqX8ntg8lQ/viewform" target="_blank" rel="noopener noreferrer">Get collection updates <span aria-hidden="true">↗</span></a>
+    <small>Google sign-in is required.</small>
+  </div>
+</section>
 <section id="comparison" class="compare" aria-labelledby="compare-title">
   <div class="section-line"><div><p class="kicker">THE SEED</p><h2 id="compare-title">One story. Five styles.</h2></div><button class="button" id="compare-play">Play together <span aria-hidden="true">▶</span></button></div>
   <div class="compare-grid" id="comparison-grid"></div>
@@ -81,14 +93,6 @@
   <div id="results" class="results"></div>
   <button type="button" id="more" class="button" hidden>Show more styles</button>
 </section>
-<section id="updates" class="updates" aria-labelledby="updates-title">
-  <div>
-    <h2 id="updates-title">Follow the full collection</h2>
-    <p>We’re building toward 50 editable free styles in total across 2D, 3D and hybrid animation, plus 500+ additional films you can explore in the gallery.</p>
-    <p>Sign in with Google to register your verified email. Each account can sign up once.</p>
-    <a class="button primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfthn-bTmWSOdX1zTO3-1T9Cj_BfNM_FDXq_Y2KmqX8ntg8lQ/viewform" target="_blank" rel="noopener noreferrer">Get collection updates ↗</a>
-  </div>
-</section>
 </main>
 <dialog id="showcase-player" aria-labelledby="showcase-title" class="showcase-player">
   <div class="showcase-heading">
@@ -102,7 +106,7 @@
     <span id="showcase-sound"></span>
   </div>
 </dialog>
-<footer class="site-footer"><a class="brand" href="./"><span class="mark" aria-hidden="true">◩</span> TriReel</a><a href="TriReel-animation-catalog-v2.md">Catalog brief</a><a href="LICENSE">Apache-2.0</a></footer>
+<footer class="site-footer"><a class="brand" href="./"><span class="mark" aria-hidden="true">◩</span> TriReel</a><a href="#updates">Collection updates</a><a href="LICENSE">Apache-2.0</a></footer>
 <script type="module" src="gallery/gallery.mjs?v=20261222-carousel"></script>
 </body>
 </html>
