@@ -3,6 +3,48 @@ import {duration,paint} from "../engine/scenes.mjs";
 
 const q=id=>document.getElementById(id);
 const url=id=>"styles/"+id+"/scene/";
+const heroTabs=document.querySelector(".hero-tabs");
+const benefits=[...heroTabs.querySelectorAll('[role="tab"]')].map(tab=>{
+  const panel=q(tab.getAttribute("aria-controls"));
+  return {tab,panel,video:panel.querySelector("video")};
+});
+let activeBenefit=0;
+function showBenefit(index){
+  if(activeBenefit===index)return;
+  const previous=benefits[activeBenefit];
+  previous.video.pause();
+  previous.panel.hidden=true;
+  previous.tab.tabIndex=-1;
+  previous.tab.setAttribute("aria-selected","false");
+
+  const benefit=benefits[index];
+  const {tab,panel,video}=benefit;
+  const source=video.querySelector("source[data-src]");
+  if(source){
+    video.poster=video.dataset.poster;
+    source.src=source.dataset.src;
+    source.removeAttribute("data-src");
+    video.load();
+  }
+  panel.hidden=false;
+  tab.tabIndex=0;
+  tab.setAttribute("aria-selected","true");
+  activeBenefit=index;
+}
+heroTabs.addEventListener("click",event=>{
+  const index=benefits.findIndex(({tab})=>tab===event.target);
+  if(index>=0)showBenefit(index);
+});
+heroTabs.addEventListener("keydown",event=>{
+  const n=benefits.length;
+  const selected={ArrowLeft:(activeBenefit+n-1)%n,ArrowRight:(activeBenefit+1)%n,Home:0,End:n-1}[event.key];
+  if(selected===undefined)return;
+  event.preventDefault();
+  showBenefit(selected);
+  benefits[selected].tab.focus();
+});
+heroTabs.hidden=false;
+
 const count=entries.filter(entry=>entry.demo).length;
 const showcaseCount=entries.filter(entry=>entry.preview).length;
 q("inventory").textContent=count+" runnable demos · "+showcaseCount+" video previews · "+entries.length+" catalog entries";
