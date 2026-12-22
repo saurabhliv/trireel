@@ -5,9 +5,9 @@ description: Create a hub and spokes animated film using this TriReel style and 
 
 # Hub and spokes
 
-Follow individual signal pulses from a radar-style hub to six stations.
+Trace a signal from the hub to six stations and watch the confirmation ring close.
 
-Expand six radial edges from the hub and send timed pulses after each endpoint appears.
+Expand six radial edges from the hub and send timed pulses after each endpoint appears. Close the ring once the final signal arrives.
 
 ## Scene recipe
 

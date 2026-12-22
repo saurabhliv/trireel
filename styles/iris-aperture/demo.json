@@ -1,11 +1,11 @@
 {
   "title": "Night to day",
   "duration": 10,
-  "posterTime": 3.2,
+  "posterTime": 7.8,
   "renderer": "Canvas 2D",
   "source": "engine/motion.mjs",
   "comparison": false,
-  "showcase": "Open a moonlit mountain valley onto a sunrise with a winding path and crossing butterflies.",
+  "showcase": "A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.",
   "formats": [
     "16:9",
     "9:16"

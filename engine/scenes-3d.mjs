@@ -49,11 +49,11 @@ export function exploded(c,f){
     }
   });
   ellipse(c,w*.5,h*.725,w*(portrait?.31:.21),h*.036,"#060d175c");
-  const project=world(c,f,objects,{eye:[4.6,3.2,6.7],target:[0,.38+spread*.87,0],zoom:portrait?1.45:1.37,center:.55});
+  const project=world(c,f,objects,{eye:[4.6,3.2,6.7],target:[0,.38+spread*.87,0],zoom:portrait?1.45:1.37-spread*.18,center:portrait?.55:.58+spread*.04});
   const x=w*.076;
   label(c,"S T U D I O   /   P R O D U C T",x,h*.103,{size:Math.min(15,w*.03),color:"#98d6c2"});
-  label(c,"Inside the Relay",x,h*.18,{size:Math.min(w*.092,70),color:"#ecf8f1",weight:800});
-  label(c,spread>.84?"Four layers. One signal.":"A modular field recorder",x,h*.245,{size:Math.min(18,w*.034),color:"#adbec9"});
+  label(c,"Inside the Relay",x,h*.18,{size:Math.min(w*.088,48),color:"#ecf8f1",weight:800});
+  label(c,spread>.84?"Four layers. One signal.":"A modular field recorder",x,h*.241,{size:Math.min(18,w*.034),color:"#adbec9"});
   c.globalAlpha=beat(spread,.42,.84);
   levels.forEach((y,i)=>{
     const [px,py]=project([1.31*Math.cos(yaw),y,-1.31*Math.sin(yaw)]);
@@ -172,7 +172,7 @@ export function city(c,f){
     objects.push(box(x,y/2,z,.52,y,.52,palette[Math.floor(variant*4)]));
     if(y>1.25) objects.push(box(x,y+.05,z,.27,.10,.27,"#dfdfc0"));
     if(y>.45) for(let j=1;j<Math.min(5,y/.22);j++){
-      const lit=(i+j)%3!==0;
+      const lit=f.t>4+(i*7+j*3)%31*.14 && (i+j)%3!==0;
       objects.push(box(x,j*.21,z+.265,.30,.052,.012,lit?"#fff0a9":"#46546c"));
     }
   });
@@ -180,7 +180,7 @@ export function city(c,f){
   for(let i=-4;i<5;i++) objects.push(box(.006,.025,i*.56,.039,.008,.23,"#bbc9b7"));
   const tramX=-2.8+(f.t*.71)%5.6;
   objects.push(box(tramX,.14,-.13,.61,.23,.21,"#d87070"),box(tramX,.27,-.13,.57,.038,.185,"#f4b483"));
-  world(c,f,objects,{eye:[7,6.1,7],target:[0,.48,0],zoom:1.68,ortho:true,center:.59});
-  label(c,"The city wakes",f.w*.08,f.h*.14,{size:Math.min(54,f.w*.1),color:"#e8f1ed"});
+  world(c,f,objects,{eye:[7,6.1,7],target:[0,.48,0],zoom:f.w<f.h?1.54:1.40,ortho:true,center:.606});
+  label(c,"The city wakes",f.w*.08,f.h*.14,{size:Math.min(43,f.w*.09),color:"#e8f1ed"});
   label(c,"ISOMETRIC STUDY  /  FIXED FOOTPRINTS",f.w*.08,f.h*.215,{size:Math.min(13,f.w*.035),color:"#9ac9c2",family:"monospace"});
 }

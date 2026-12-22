@@ -1,11 +1,11 @@
 {
   "title": "Rose engine",
   "duration": 10,
-  "posterTime": 6.8,
+  "posterTime": 9.1,
   "renderer": "Canvas 2D",
   "source": "engine/motion.mjs",
   "comparison": false,
-  "showcase": "Follow a tracing point and its rolling construction circle as they draw a rosette.",
+  "showcase": "A rolling pen traces a rosette. Nested copies rotate into a luminous flower as the guide fades.",
   "formats": [
     "16:9",
     "9:16"

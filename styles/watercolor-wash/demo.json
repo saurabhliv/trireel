@@ -5,7 +5,7 @@
   "renderer": "Canvas 2D",
   "source": "engine/watercolor.mjs",
   "comparison": false,
-  "showcase": "Watch pigment gather along wet mountain washes as a sailboat crosses the misty lake and swallows pass overhead.",
+  "showcase": "A lantern boat crosses a rain-dark mountain lake. The storm breaks, swallows pass overhead and the boat reaches a lit landing.",
   "formats": [
     "16:9",
     "9:16"

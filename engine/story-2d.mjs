@@ -82,7 +82,9 @@ function rough(c, points, color, width, seed) {
 export function chalk(c,f) {
   backdrop(c,f,"#173c37","#0b2325");
   texture(c,f,"#e1ede3",.17);
-  subject(c,f,Math.min(1,f.w/710));
+  const framing=beat(f.t,0,4.7);
+  subject(c,f,Math.min(1.32,f.w/580)+framing*.17);
+  c.translate((1-framing)*103,0);
   const d = story(f.t);
   const snow = "#f6ead0";
   for (let k=0;k<9;k++) rough(c,[[-355,106+k*4],[-143,113+k*4],[81,110+k*4],[355,109+k*4]],snow,.7,k);
@@ -150,7 +152,9 @@ export function warli(c,f) {
     path(c,[[30,y],[f.w-30,y]],{stroke:ink,width:1});
     for(let x=40;x<f.w-49;x+=14) path(c,[[x,y+7],[x+6,y+14],[x+12,y+7]],{stroke:ink,width:1});
   }
-  subject(c,f,Math.min(1,f.w/745));
+  const gather=beat(f.t,5.6,8.4);
+  subject(c,f,Math.min(1.34,f.w/555)*(1-.06*gather));
+  c.translate((1-beat(f.t,0,4.5))*85,0);
   const d=story(f.t);
   circle(c,150,-139,25,ink); circle(c,150,-139,20,"#9a4b30");
   for(let i=0;i<14;i++){
@@ -172,7 +176,7 @@ export function warli(c,f) {
   }
   if(d.flourish){
     c.globalAlpha=d.flourish;
-    [-191,153,238].forEach((x,i)=>warliPerson(c,x,109,1,Math.sin(f.t*5+i)*13,0,ink));
+    [-191,153,225].forEach((x,i)=>warliPerson(c,x,109,1,Math.sin(f.t*5+i)*13,0,ink));
     c.globalAlpha=1;
   }
   const huts=[[-247,-39,45],[-320,22,32],[252,28,40]];

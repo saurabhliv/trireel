@@ -1,11 +1,11 @@
 {
   "title": "Night crossing",
   "duration": 10,
-  "posterTime": 4.0,
+  "posterTime": 5.9,
   "renderer": "Canvas 2D",
   "source": "engine/motion.mjs",
   "comparison": false,
-  "showcase": "Watch seeded meteor trails pass over a crescent moon and a lit observatory.",
+  "showcase": "A telescope tracks a fireball above the mountains as it breaks into a ring of glowing fragments.",
   "formats": [
     "16:9",
     "9:16"

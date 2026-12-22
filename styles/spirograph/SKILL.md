@@ -5,9 +5,9 @@ description: Create a spirograph animated film using this TriReel style and dete
 
 # Spirograph
 
-Follow a tracing point and its rolling construction circle as they draw a rosette.
+A rolling pen traces a rosette. Nested copies rotate into a luminous flower as the guide fades.
 
-Trace a rolling-circle equation with a single advancing head. Keep the full path faintly visible.
+Trace a rolling-circle equation with a single advancing head. Keep the guide faint and rotate three smaller copies as the curve closes.
 
 ## Scene recipe
 

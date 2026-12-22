@@ -5,7 +5,7 @@ description: Create a iris aperture animated film using this TriReel style and d
 
 # Iris aperture
 
-Open a moonlit mountain valley onto a sunrise with a winding path and crossing butterflies.
+A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.
 
 Expand a circular mask around the centre until the underlying sunrise fills both formats.
 

@@ -1,11 +1,11 @@
 {
   "title": "One to many",
   "duration": 10,
-  "posterTime": 3.2,
+  "posterTime": 9.0,
   "renderer": "Canvas 2D",
   "source": "engine/motion.mjs",
   "comparison": false,
-  "showcase": "Follow individual signal pulses from a radar-style hub to six stations.",
+  "showcase": "Trace a signal from the hub to six stations and watch the confirmation ring close.",
   "formats": [
     "16:9",
     "9:16"

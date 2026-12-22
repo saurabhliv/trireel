@@ -5,7 +5,7 @@ description: Create a blueprint plan animated film using this TriReel style and 
 
 # Blueprint plan
 
-Watch a field station assemble line by line, down to furnishings, windows and dimensions.
+Survey marks become a field station. A scan reveals the rooms, with a second elevation view in portrait.
 
 Draw the exterior and partitions in measured strokes. Fade in dimension arrows and room labels after the plan.
 

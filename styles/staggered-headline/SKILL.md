@@ -5,7 +5,7 @@ description: Create a staggered headline animated film using this TriReel style 
 
 # Staggered headline
 
-Watch three words overshoot their baselines against a rotating graphic emblem.
+Three words snap into place, leave coloured echoes and settle above a sweeping underline.
 
 Stack three large words behind masks. Offset the baseline reveals by 390 ms and settle each overshoot.
 

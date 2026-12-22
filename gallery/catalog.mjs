@@ -14,7 +14,7 @@ export default [
       "renderer": "Canvas 2D",
       "source": "engine/watercolor.mjs",
       "comparison": false,
-      "showcase": "Watch pigment gather along wet mountain washes as a sailboat crosses the misty lake and swallows pass overhead.",
+      "showcase": "A lantern boat crosses a rain-dark mountain lake. The storm breaks, swallows pass overhead and the boat reaches a lit landing.",
       "formats": [
         "16:9",
         "9:16"
@@ -1939,11 +1939,11 @@ export default [
     "demo": {
       "title": "Make motion matter",
       "duration": 10,
-      "posterTime": 3.0,
+      "posterTime": 8.9,
       "renderer": "Canvas 2D",
       "source": "engine/motion.mjs",
       "comparison": false,
-      "showcase": "Watch three words overshoot their baselines against a rotating graphic emblem.",
+      "showcase": "Three words snap into place, leave coloured echoes and settle above a sweeping underline.",
       "formats": [
         "16:9",
         "9:16"
@@ -2047,11 +2047,11 @@ export default [
     "demo": {
       "title": "Where time goes",
       "duration": 10,
-      "posterTime": 3.0,
+      "posterTime": 9.0,
       "renderer": "Canvas 2D",
       "source": "engine/motion.mjs",
       "comparison": false,
-      "showcase": "Compare five categories on a shared scale and watch their total resolve.",
+      "showcase": "Follow a 95-hour project from prototype to sound, then see which task took a third of the time.",
       "formats": [
         "16:9",
         "9:16"
@@ -2245,11 +2245,11 @@ export default [
     "demo": {
       "title": "Rose engine",
       "duration": 10,
-      "posterTime": 6.8,
+      "posterTime": 9.1,
       "renderer": "Canvas 2D",
       "source": "engine/motion.mjs",
       "comparison": false,
-      "showcase": "Follow a tracing point and its rolling construction circle as they draw a rosette.",
+      "showcase": "A rolling pen traces a rosette. Nested copies rotate into a luminous flower as the guide fades.",
       "formats": [
         "16:9",
         "9:16"
@@ -2329,11 +2329,11 @@ export default [
     "demo": {
       "title": "Night crossing",
       "duration": 10,
-      "posterTime": 4.0,
+      "posterTime": 5.9,
       "renderer": "Canvas 2D",
       "source": "engine/motion.mjs",
       "comparison": false,
-      "showcase": "Watch seeded meteor trails pass over a crescent moon and a lit observatory.",
+      "showcase": "A telescope tracks a fireball above the mountains as it breaks into a ring of glowing fragments.",
       "formats": [
         "16:9",
         "9:16"
@@ -2517,11 +2517,11 @@ export default [
     "demo": {
       "title": "One to many",
       "duration": 10,
-      "posterTime": 3.2,
+      "posterTime": 9.0,
       "renderer": "Canvas 2D",
       "source": "engine/motion.mjs",
       "comparison": false,
-      "showcase": "Follow individual signal pulses from a radar-style hub to six stations.",
+      "showcase": "Trace a signal from the hub to six stations and watch the confirmation ring close.",
       "formats": [
         "16:9",
         "9:16"
@@ -2611,11 +2611,11 @@ export default [
     "demo": {
       "title": "Field station",
       "duration": 10,
-      "posterTime": 7.0,
+      "posterTime": 9.0,
       "renderer": "Canvas 2D",
       "source": "engine/motion.mjs",
       "comparison": false,
-      "showcase": "Watch a field station assemble line by line, down to furnishings, windows and dimensions.",
+      "showcase": "Survey marks become a field station. A scan reveals the rooms, with a second elevation view in portrait.",
       "formats": [
         "16:9",
         "9:16"
@@ -2865,11 +2865,11 @@ export default [
     "demo": {
       "title": "Night to day",
       "duration": 10,
-      "posterTime": 3.2,
+      "posterTime": 7.8,
       "renderer": "Canvas 2D",
       "source": "engine/motion.mjs",
       "comparison": false,
-      "showcase": "Open a moonlit mountain valley onto a sunrise with a winding path and crossing butterflies.",
+      "showcase": "A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.",
       "formats": [
         "16:9",
         "9:16"

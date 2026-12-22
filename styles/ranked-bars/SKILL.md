@@ -5,9 +5,9 @@ description: Create a ranked bars animated film using this TriReel style and det
 
 # Ranked bars
 
-Compare five categories on a shared scale and watch their total resolve.
+Follow a 95-hour project from prototype to sound, then see which task took a third of the time.
 
-Share one fixed scale and baseline. Grow each measure and round its live value during playback.
+Share one fixed scale and baseline. Stagger the measures and derive the dial, summary strip and leading share from the same samples.
 
 ## Scene recipe
 

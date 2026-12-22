@@ -1,11 +1,11 @@
 {
   "title": "Field station",
   "duration": 10,
-  "posterTime": 7.0,
+  "posterTime": 9.0,
   "renderer": "Canvas 2D",
   "source": "engine/motion.mjs",
   "comparison": false,
-  "showcase": "Watch a field station assemble line by line, down to furnishings, windows and dimensions.",
+  "showcase": "Survey marks become a field station. A scan reveals the rooms, with a second elevation view in portrait.",
   "formats": [
     "16:9",
     "9:16"

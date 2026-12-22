@@ -5,9 +5,9 @@ description: Create a comet trails animated film using this TriReel style and de
 
 # Comet trails
 
-Watch seeded meteor trails pass over a crescent moon and a lit observatory.
+A telescope tracks a fireball above the mountains as it breaks into a ring of glowing fragments.
 
-Derive path phase, altitude and velocity from a seed. Use a transparent-to-bright trail per particle.
+Derive path phase, altitude and velocity from a seed. Aim the telescope at the main trail and release the fragments from its endpoint.
 
 ## Scene recipe
 

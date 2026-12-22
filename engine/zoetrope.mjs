@@ -61,16 +61,18 @@ function drum(c,angle){
 
 export function zoetrope(c,{w,h,t}){
   backdrop(c,{w,h},"#252639","#13162a");
-  const scale=Math.min(w/596,h/438);
+  const portrait=w<h;
+  const scale=portrait?w/366:Math.min(w/596,h/438);
   c.translate(w/2,h/2);c.scale(scale,scale);
   const spin=(t+Math.sin(t*.51)*-1.3)*TAU*.78;
   const panel=beat(t,4.05,5.55);
-  const x=mix(0,-128,panel);
+  const x=portrait?0:mix(0,-128,panel);
   const halo=c.createRadialGradient(x,10,25,x,10,198);
   halo.addColorStop(0,"#b5885a55");halo.addColorStop(1,"#b5885a00");
   c.fillStyle=halo;c.fillRect(-298,-215,596,430);
-  c.save();c.translate(x,-4);drum(c,spin);c.restore();
+  c.save();c.translate(x,portrait?-135*panel:-4);drum(c,spin);c.restore();
   if(panel){
+    if(portrait)c.translate(-158,158);
     c.globalAlpha=panel;
     rect(c,39,-110,237,181,"#8b7056",7);
     rect(c,44,-105,227,171,"#2b2430",5);

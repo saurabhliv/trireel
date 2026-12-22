@@ -7,7 +7,7 @@ from catalog import ROOT, read_catalog
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
     "botanical-phyllotaxis": ("The Golden Hour", 9.2, "sunflower.mjs", "Set the divergence with goldenAngle and the spacing with the square-root radius. Keep the incoming bee clear of the disc until the petals open."),
-    "watercolor-wash": ("After the Rain", 9.3, "watercolor.mjs", "Layer cool washes over warm paper. Let soft pigment fronts expand and pool while preserving clear paper in the mountain mist."),
+    "watercolor-wash": ("After the Rain", 9.3, "watercolor.mjs", "Build layered, granulated washes on warm paper. Let the rain clear into an amber wash and carry the boat’s lantern across the frame to the landing."),
     "linocut-print": ("The Heron Press", 8.8, "linocut.mjs", "Carve tapered gaps through flat ink shapes. Show the reversed block before revealing the two-ink impression on paper."),
     "optical-toy-zoetrope": ("Night Wings", 7.3, "zoetrope.mjs", "Arrange twelve distinct moth poses on a rotating strip. Derive the magnified view from the slit sampling index on the same drum."),
     "stained-glass": ("The Kingfisher Window", 7.4, "glass.mjs", "Build the bird, sun, reeds and background as separate glass panes. Keep their lead boundaries fixed and move the backlight behind them."),
@@ -18,18 +18,18 @@ DEMOS = {
     "cinematic-3d-narrative": ("The Seed", 8.7, "scenes-3d.mjs", "Move from the approach to a closer planting shot, then pull back for the tree reveal."),
     "exploded-product": ("Inside the Relay", 5.1, "scenes-3d.mjs", "Use a cool-lit studio, a warm battery layer and four aligned callouts. Orbit, separate, hold and reassemble."),
     "isometric-city": ("The city wakes", 5.0, "scenes-3d.mjs", "Use an orthographic camera, fixed lot positions and a staggered vertical rise. Keep transport on the road."),
-    "staggered-headline": ("Make motion matter", 3.0, "motion.mjs", "Stack three large words behind masks. Offset the baseline reveals by 390 ms and settle each overshoot."),
+    "staggered-headline": ("Make motion matter", 8.9, "motion.mjs", "Stack three large words behind masks. Offset the baseline reveals by 390 ms and settle each overshoot."),
     "caption-highlight": ("Words in focus", 3.1, "motion.mjs", "Use UTF-8 cue text with start and end times in seconds. Highlight one cue and retain neighbouring phrases."),
-    "ranked-bars": ("Where time goes", 3.0, "motion.mjs", "Share one fixed scale and baseline. Grow each measure and round its live value during playback."),
-    "spirograph": ("Rose engine", 6.8, "motion.mjs", "Trace a rolling-circle equation with a single advancing head. Keep the full path faintly visible."),
-    "comet-trails": ("Night crossing", 4.0, "motion.mjs", "Derive path phase, altitude and velocity from a seed. Use a transparent-to-bright trail per particle."),
-    "hub-and-spokes": ("One to many", 3.2, "motion.mjs", "Expand six radial edges from the hub and send timed pulses after each endpoint appears."),
-    "blueprint-plan": ("Field station", 7.0, "motion.mjs", "Draw the exterior and partitions in measured strokes. Fade in dimension arrows and room labels after the plan."),
-    "iris-aperture": ("Night to day", 3.2, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
+    "ranked-bars": ("Where time goes", 9.0, "motion.mjs", "Share one fixed scale and baseline. Stagger the measures and derive the dial, summary strip and leading share from the same samples."),
+    "spirograph": ("Rose engine", 9.1, "motion.mjs", "Trace a rolling-circle equation with a single advancing head. Keep the guide faint and rotate three smaller copies as the curve closes."),
+    "comet-trails": ("Night crossing", 5.9, "motion.mjs", "Derive path phase, altitude and velocity from a seed. Aim the telescope at the main trail and release the fragments from its endpoint."),
+    "hub-and-spokes": ("One to many", 9.0, "motion.mjs", "Expand six radial edges from the hub and send timed pulses after each endpoint appears. Close the ring once the final signal arrives."),
+    "blueprint-plan": ("Field station", 9.0, "motion.mjs", "Draw the exterior and partitions in measured strokes. Fade in dimension arrows and room labels after the plan."),
+    "iris-aperture": ("Night to day", 7.8, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
     "botanical-phyllotaxis": "A close-up of two interlocking seed spirals pulls back to reveal a sunflower as a bee lands.",
-    "watercolor-wash": "Watch pigment gather along wet mountain washes as a sailboat crosses the misty lake and swallows pass overhead.",
+    "watercolor-wash": "A lantern boat crosses a rain-dark mountain lake. The storm breaks, swallows pass overhead and the boat reaches a lit landing.",
     "linocut-print": "A press transfers a carved heron, a low sun and tidal channels into a two-ink relief print.",
     "optical-toy-zoetrope": "A hand-cranked drum spins a strip of moth drawings. Look through a slit to see the separate poses turn into wingbeats.",
     "stained-glass": "Watch daylight cross a kingfisher, a cut-glass sun and riverside reeds, then spill into the room.",
@@ -40,21 +40,21 @@ SHOWCASES = {
     'cinematic-3d-narrative': 'Follow a gardener through dusk mist, mountain silhouettes and fireflies across three camera setups.',
     'exploded-product': 'Inspect the recorder’s battery cells, circuit board and display as it separates, reassembles and powers on.',
     'isometric-city': 'Watch a tram pass lit towers, a pocket park and a rooftop solar array.',
-    'staggered-headline': 'Watch three words overshoot their baselines against a rotating graphic emblem.',
+    'staggered-headline': 'Three words snap into place, leave coloured echoes and settle above a sweeping underline.',
     'caption-highlight': 'Follow the active Hindi and English cues against a timing strip.',
-    'ranked-bars': 'Compare five categories on a shared scale and watch their total resolve.',
-    'spirograph': 'Follow a tracing point and its rolling construction circle as they draw a rosette.',
-    'comet-trails': 'Watch seeded meteor trails pass over a crescent moon and a lit observatory.',
-    'hub-and-spokes': 'Follow individual signal pulses from a radar-style hub to six stations.',
-    'blueprint-plan': 'Watch a field station assemble line by line, down to furnishings, windows and dimensions.',
-    'iris-aperture': 'Open a moonlit mountain valley onto a sunrise with a winding path and crossing butterflies.',
+    'ranked-bars': 'Follow a 95-hour project from prototype to sound, then see which task took a third of the time.',
+    'spirograph': 'A rolling pen traces a rosette. Nested copies rotate into a luminous flower as the guide fades.',
+    'comet-trails': 'A telescope tracks a fireball above the mountains as it breaks into a ring of glowing fragments.',
+    'hub-and-spokes': 'Trace a signal from the hub to six stations and watch the confirmation ring close.',
+    'blueprint-plan': 'Survey marks become a field station. A scan reveals the rooms, with a second elevation view in portrait.',
+    'iris-aperture': 'A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.',
 }
 TECHNIQUE_NOTES = {
     "botanical-phyllotaxis": ("Grow 377 florets through 5 s, pull back through 6.8 s and land the bee at 8.5 s.", "[Phyllotaxis, Wolfram MathWorld](https://mathworld.wolfram.com/Phyllotaxis.html). Original procedural art with seed 734."),
     "watercolor-wash": (
-        "0 to 3 s, spread translucent sky washes. 3 to 6 s, build overlapping mountain and lake washes. 6 to 10 s, add the boat, reeds and birds as the lake settles.",
+        "0 to 3 s, establish the crossing through rain. 3 to 7 s, open a warm wash in the sky and carry its reflection onto the lake. 7 to 10 s, settle the boat beside the landing light.",
         "[Watercolor, The Metropolitan Museum of Art](https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-watercolor). "
-        "The radial gradients approximate wet pigment spread and drying edges. The landscape is original."
+        "Seeded granulation, irregular ridge contours and translucent gradients approximate wet pigment and drying edges. The landscape and all scene geometry are original."
     ),
     "linocut-print": (
         "0 to 2 s, expose the reversed plate. 2 to 7 s, lower the sheet and roll the press. 7 to 10 s, hold on the print for inspection.",
