@@ -36,6 +36,10 @@ def build(destination: Path, software_only: bool):
         path = destination / "media" / "hero" / name
         path.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / "media" / "hero" / name, path)
+    for snippet in sorted((ROOT / "media" / "readme").glob("*.gif")):
+        path = destination / "media" / "readme" / snippet.name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(snippet, path)
     for entry in read_showcases():
         for assets in entry["preview"]["formats"].values():
             for name in assets.values():

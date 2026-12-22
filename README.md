@@ -1,8 +1,25 @@
 # TriReel
 
-[Explore the live gallery](https://saurabhliv.github.io/trireel/) · [Compare five versions of The Seed](https://saurabhliv.github.io/trireel/#comparison) · [Download the offline gallery](preview.html) · [Read the catalog brief](TriReel-animation-catalog-v2.md) · [Demo production goal](docs/demo-production-goal.md)
+**Open-source AI animation you can edit, with any model that writes JavaScript.**
 
-TriReel is a code-rendered animation library for Codex and other coding agents. The starter includes **19 original, 10-second demos**. The searchable catalog contains **307 entries in 38 families**, including the 28 deduplicated screenshot references. Five styles also have public video previews. The remaining **283 entries are planned**. The starter source uses Apache-2.0. See the [edition plan](docs/editions.md) for the starter’s attribution request. Register for collection updates via the [gallery](https://saurabhliv.github.io/trireel/#updates).
+TriReel is a library for code-rendered video and procedural 2D and 3D animation. Turn a brief into an editable JavaScript scene and play it in your browser with Canvas or Three.js. Where a conventional video generator gives you a clip, TriReel gives you control of the scene. Adjust the camera, timing, or motion in code and render again while keeping the parts you like.
+
+## See TriReel in motion
+
+| Watercolor wash | Risograph registration | Shadow puppet theatre |
+| :---: | :---: | :---: |
+| <img src="media/readme/after-the-rain.gif" alt="A sailboat crosses a misty watercolor lake toward a lantern-lit dock" width="260"> | <img src="media/readme/saturday-at-the-market.gif" alt="A misaligned pink ink pass shifts into register on a market poster" width="260"> | <img src="media/readme/the-lantern-door.gif" alt="A shadow-puppet bird lifts a latch and frees a glowing lantern" width="260"> |
+| *After the Rain* | *Saturday at the Market* | *The Lantern Door* |
+
+[Explore all demos](https://saurabhliv.github.io/trireel/#library) · [Compare five styles side by side](https://saurabhliv.github.io/trireel/#comparison) · [Get collection updates](https://saurabhliv.github.io/trireel/#updates)
+
+- **Bring your model.** Use GPT, Claude, Gemini, or a local coding model. Give it the [TriReel film skill](skills/make-film/SKILL.md) and a style recipe to start.
+- **Make targeted revisions.** Keep the same scene and assets while changing a shot, a pose, or the duration of a beat. Render the result in landscape or portrait.
+- **Start from a working example.** The public library includes 19 editable starter styles and five collection previews. The starter source is Apache-2.0 with a [credit request for finished films](docs/editions.md).
+
+[Offline gallery](preview.html) · [Catalog brief](TriReel-animation-catalog-v2.md) · [Production goal](docs/demo-production-goal.md)
+
+**Find a style you want to use?** [Star TriReel on GitHub](https://github.com/saurabhliv/trireel) to save it for your next film.
 
 ## Demo gallery
 
