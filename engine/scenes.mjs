@@ -1,3 +1,4 @@
+import {sunflower} from "./sunflower.mjs";
 import {paper,chalk,warli} from "./story-2d.mjs";
 import {exploded,garden,city} from "./scenes-3d.mjs";
 import {watercolor} from "./watercolor.mjs";
@@ -8,6 +9,7 @@ import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
 
 export const scenes = {
+  "botanical-phyllotaxis":sunflower,
   "paper-cut-out-puppets":paper,
   "chalkboard-drawing":chalk,
   "warli-inspired-storytelling":warli,

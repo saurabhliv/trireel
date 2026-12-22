@@ -1,0 +1,14 @@
+{
+  "title": "The Golden Hour",
+  "duration": 10,
+  "posterTime": 9.2,
+  "renderer": "Canvas 2D",
+  "source": "engine/sunflower.mjs",
+  "comparison": false,
+  "showcase": "A close-up of two interlocking seed spirals pulls back to reveal a sunflower as a bee lands.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

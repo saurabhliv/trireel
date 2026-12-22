@@ -82,5 +82,20 @@
       "duration": 13,
       "audio": false
     }
+  },
+  {
+    "id": "kaleidoscope-chamber",
+    "title": "Kaleidoscope chamber",
+    "research": {
+      "title": "Kaleidoscope, University of Wisconsin Physics Museum",
+      "url": "https://www.physics.wisc.edu/ingersollmuseum/exhibits/opticscolor/kaleidoscope/"
+    },
+    "preview": {
+      "title": "Prism Lock",
+      "description": "Two turns of a brass kaleidoscope tumble the coloured glass. Watch a cross break into a ring and click into an eight-point compass rose.",
+      "stem": "prism-lock",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

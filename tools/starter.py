@@ -6,6 +6,7 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "botanical-phyllotaxis": ("The Golden Hour", 9.2, "sunflower.mjs", "Set the divergence with goldenAngle and the spacing with the square-root radius. Keep the incoming bee clear of the disc until the petals open."),
     "watercolor-wash": ("After the Rain", 9.3, "watercolor.mjs", "Layer cool washes over warm paper. Let soft pigment fronts expand and pool while preserving clear paper in the mountain mist."),
     "linocut-print": ("The Heron Press", 8.8, "linocut.mjs", "Carve tapered gaps through flat ink shapes. Show the reversed block before revealing the two-ink impression on paper."),
     "optical-toy-zoetrope": ("Night Wings", 7.3, "zoetrope.mjs", "Arrange twelve distinct moth poses on a rotating strip. Derive the magnified view from the slit sampling index on the same drum."),
@@ -27,6 +28,7 @@ DEMOS = {
     "iris-aperture": ("Night to day", 3.2, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "botanical-phyllotaxis": "A close-up of two interlocking seed spirals pulls back to reveal a sunflower as a bee lands.",
     "watercolor-wash": "Watch pigment gather along wet mountain washes as a sailboat crosses the misty lake and swallows pass overhead.",
     "linocut-print": "A press transfers a carved heron, a low sun and tidal channels into a two-ink relief print.",
     "optical-toy-zoetrope": "A hand-cranked drum spins a strip of moth drawings. Look through a slit to see the separate poses turn into wingbeats.",
@@ -48,6 +50,7 @@ SHOWCASES = {
     'iris-aperture': 'Open a moonlit mountain valley onto a sunrise with a winding path and crossing butterflies.',
 }
 TECHNIQUE_NOTES = {
+    "botanical-phyllotaxis": ("Grow 377 florets through 5 s, pull back through 6.8 s and land the bee at 8.5 s.", "[Phyllotaxis, Wolfram MathWorld](https://mathworld.wolfram.com/Phyllotaxis.html). Original procedural art with seed 734."),
     "watercolor-wash": (
         "0 to 3 s, spread translucent sky washes. 3 to 6 s, build overlapping mountain and lake washes. 6 to 10 s, add the boat, reeds and birds as the lake settles.",
         "[Watercolor, The Metropolitan Museum of Art](https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-watercolor). "
@@ -112,7 +115,8 @@ def bootstrap():
                         "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
         if id in TECHNIQUE_NOTES:
             timeline, reference = TECHNIQUE_NOTES[id]
-            origin = "Material or mechanism reference: " + reference + " Reviewed 21 December 2026."
+            reviewed = "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
+            origin = f"Material or mechanism reference: {reference} Reviewed {reviewed}."
         folder = ROOT / "styles" / id
         (folder / "scene").mkdir(parents=True, exist_ok=True)
         (folder / "scene" / "index.html").write_text(SCENE.format(title=escape(title), demo=escape(demo), id=id))

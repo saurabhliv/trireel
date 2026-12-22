@@ -779,7 +779,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Rotate and mirror a procedural motif into repeated angular sectors.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Kaleidoscope, University of Wisconsin Physics Museum",
+      "url": "https://www.physics.wisc.edu/ingersollmuseum/exhibits/opticscolor/kaleidoscope/"
+    },
+    "preview": {
+      "title": "Prism Lock",
+      "description": "Two turns of a brass kaleidoscope tumble the coloured glass. Watch a cross break into a ring and click into an eight-point compass rose.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/prism-lock-16x9.mp4",
+          "poster": "media/showcases/prism-lock-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/prism-lock-9x16.mp4",
+          "poster": "media/showcases/prism-lock-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "op-art-tunnel",
@@ -1377,8 +1397,22 @@ export default [
     "family": "Science, nature and space",
     "dimension": "3D",
     "motion": "Grow leaves or seeds over a surface using adjustable divergence angle and spacing.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Golden Hour",
+      "duration": 10,
+      "posterTime": 9.2,
+      "renderer": "Canvas 2D",
+      "source": "engine/sunflower.mjs",
+      "comparison": false,
+      "showcase": "A close-up of two interlocking seed spirals pulls back to reveal a sunflower as a bee lands.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "coral-polyp-growth",

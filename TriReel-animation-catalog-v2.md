@@ -281,7 +281,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Binary star barycenter | Animate two stellar bodies around a shared center of mass with editable relative masses. | Full collection |
 | Accretion disk visualization | Drive visible material around a center with radius-dependent orbital speed. | Full collection |
 | Iceberg cross-section | Tilt and cut a modeled iceberg to compare its visible top with submerged structure. | Full collection |
-| Botanical phyllotaxis | Grow leaves or seeds over a surface using adjustable divergence angle and spacing. | Full collection |
+| Botanical phyllotaxis | Grow leaves or seeds over a surface using adjustable divergence angle and spacing. | Free starter |
 | Coral polyp growth | Extend branching geometry incrementally while small independently animated polyps emerge. | Full collection |
 
 ### Mechanisms and assembly (3D)
