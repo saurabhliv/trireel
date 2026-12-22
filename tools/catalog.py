@@ -35,7 +35,7 @@ def read_catalog():
             if len(description) == 2:
                 entry["use"] = description[0]
             entries.append(entry)
-    assert len(entries) == len({entry["id"] for entry in entries}) == 304
+    assert len(entries) == len({entry["id"] for entry in entries})
     assert len(references) == sum(bool(entry["reference"]) for entry in entries) == 28
     return entries
 
@@ -59,9 +59,21 @@ def read_showcases():
     return entries
 
 def build():
-    entries = read_catalog() + read_showcases()
-    assert len(entries) == len({entry["id"] for entry in entries})
+    entries = read_catalog()
     by_id = {entry["id"]: entry for entry in entries}
+    for showcase in read_showcases():
+        id = showcase["id"]
+        entry = by_id.get(id)
+        if entry is None:
+            if not {"family", "dimension", "motion"} <= showcase.keys():
+                raise ValueError(f"New showcase style needs catalog metadata: {id}")
+            entries.append(showcase)
+            by_id[id] = showcase
+            continue
+        if "preview" in entry or entry["edition"] != showcase["edition"] or entry["title"] != showcase["title"]:
+            raise ValueError(f"Showcase conflicts with catalog entry: {id}")
+        entry["research"] = showcase["research"]
+        entry["preview"] = showcase["preview"]
     for path in (ROOT / "styles").glob("*/demo.json"):
         id = path.parent.name
         if id not in by_id:

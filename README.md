@@ -1,8 +1,8 @@
 # TriReel
 
-[Explore the live gallery](https://saurabhliv.github.io/trireel/) · [Compare five versions of The Seed](https://saurabhliv.github.io/trireel/#comparison) · [Download the offline gallery](preview.html) · [Read the catalog brief](TriReel-animation-catalog-v2.md)
+[Explore the live gallery](https://saurabhliv.github.io/trireel/) · [Compare five versions of The Seed](https://saurabhliv.github.io/trireel/#comparison) · [Download the offline gallery](preview.html) · [Read the catalog brief](TriReel-animation-catalog-v2.md) · [Demo production goal](docs/demo-production-goal.md)
 
-TriReel is a code-rendered animation library for Codex and other coding agents. The starter includes **19 original, 10-second demos**. The searchable catalog contains **307 entries in 38 families**, including the 28 deduplicated screenshot references. Three styles also have public video previews. The remaining **285 entries are planned**. The starter source uses Apache-2.0. See the [edition plan](docs/editions.md) for the starter’s attribution request. Register for collection updates via the [gallery](https://saurabhliv.github.io/trireel/#updates).
+TriReel is a code-rendered animation library for Codex and other coding agents. The starter includes **19 original, 10-second demos**. The searchable catalog contains **307 entries in 38 families**, including the 28 deduplicated screenshot references. Five styles also have public video previews. The remaining **283 entries are planned**. The starter source uses Apache-2.0. See the [edition plan](docs/editions.md) for the starter’s attribution request. Register for collection updates via the [gallery](https://saurabhliv.github.io/trireel/#updates).
 
 ## Demo gallery
 

@@ -18,7 +18,7 @@ def build(destination: Path, software_only: bool):
         for source in (ROOT / name).iterdir():
             if source.suffix in (".mjs", ".css"):
                 shutil.copyfile(source, path / source.name)
-    for name in ("docs/editions.md", "docs/catalog-roadmap.md", "skills/make-film/SKILL.md"):
+    for name in ("docs/editions.md", "docs/catalog-roadmap.md", "docs/demo-production-goal.md", "skills/make-film/SKILL.md"):
         path = destination / name
         path.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(ROOT / name, path)

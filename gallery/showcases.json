@@ -52,5 +52,35 @@
       "duration": 12,
       "audio": true
     }
+  },
+  {
+    "id": "risograph-registration",
+    "title": "Risograph registration",
+    "research": {
+      "title": "Risograph File Preparation, Fashion Institute of Technology",
+      "url": "https://www.fitnyc.edu/documents/printfx/pfx-guide-riso.pdf"
+    },
+    "preview": {
+      "title": "Saturday at the Market",
+      "description": "A two-ink flower-market poster comes off the press with a shifted pink pass. Compare its registration marks with the corrected proof before the final print goes up in the square.",
+      "stem": "saturday-at-the-market",
+      "duration": 13,
+      "audio": false
+    }
+  },
+  {
+    "id": "shadow-puppet-theatre",
+    "title": "Shadow puppet theatre",
+    "research": {
+      "title": "Chinese shadow puppetry, UNESCO",
+      "url": "https://ich.unesco.org/en/RL/chinese-shadow-puppetry-00421"
+    },
+    "preview": {
+      "title": "The Lantern Door",
+      "description": "A rod-controlled bird lifts a latch on a backlit cloth screen, opening a carved doorway and freeing the glowing lantern inside.",
+      "stem": "the-lantern-door",
+      "duration": 13,
+      "audio": false
+    }
   }
 ]

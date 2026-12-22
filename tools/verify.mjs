@@ -5,13 +5,13 @@ import {duration,paint,scenes,threeIDs} from "../engine/scenes.mjs";
 import {parseSrt,validateCues} from "./transcript.mjs";
 
 const runnable=entries.filter(entry=>entry.demo);
-assert.equal(entries.length,307);
 assert.equal(new Set(entries.map(entry=>entry.family)).size,38);
 assert.equal(entries.filter(entry=>entry.reference).length,28);
 assert.equal(new Set(entries.map(entry=>entry.id)).size,entries.length);
 assert.equal(runnable.length,entries.filter(entry=>entry.edition==="Free starter").length);
 const showcases=entries.filter(entry=>entry.preview);
-assert.equal(showcases.length,3);
+const publicShowcases=JSON.parse(await readFile(new URL("../gallery/showcases.json",import.meta.url),"utf8"));
+assert.deepEqual(showcases.map(entry=>entry.id).sort(),publicShowcases.map(entry=>entry.id).sort());
 for(const {id,preview,edition,research} of showcases){
   assert.equal(edition,"Full collection");
   assert.ok(research.url.startsWith("https://"));

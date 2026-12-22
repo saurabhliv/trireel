@@ -210,7 +210,27 @@ export default [
     "dimension": "2D",
     "motion": "Separate the graphic into translucent spot-color plates and misregister them during an animated print pass.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Risograph File Preparation, Fashion Institute of Technology",
+      "url": "https://www.fitnyc.edu/documents/printfx/pfx-guide-riso.pdf"
+    },
+    "preview": {
+      "title": "Saturday at the Market",
+      "description": "A two-ink flower-market poster comes off the press with a shifted pink pass. Compare its registration marks with the corrected proof before the final print goes up in the square.",
+      "duration": 13,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/saturday-at-the-market-16x9.mp4",
+          "poster": "media/showcases/saturday-at-the-market-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/saturday-at-the-market-9x16.mp4",
+          "poster": "media/showcases/saturday-at-the-market-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "screenprint-squeegee",
@@ -382,7 +402,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Backlight articulated silhouettes and vary softness and scale as they move away from the screen.",
     "edition": "Full collection",
-    "reference": "Shadow Puppet"
+    "reference": "Shadow Puppet",
+    "research": {
+      "title": "Chinese shadow puppetry, UNESCO",
+      "url": "https://ich.unesco.org/en/RL/chinese-shadow-puppetry-00421"
+    },
+    "preview": {
+      "title": "The Lantern Door",
+      "description": "A rod-controlled bird lifts a latch on a backlit cloth screen, opening a carved doorway and freeing the glowing lantern inside.",
+      "duration": 13,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-lantern-door-16x9.mp4",
+          "poster": "media/showcases/the-lantern-door-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-lantern-door-9x16.mp4",
+          "poster": "media/showcases/the-lantern-door-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "torn-paper-collage",
