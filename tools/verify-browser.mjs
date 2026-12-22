@@ -9,7 +9,19 @@ await browserSession(async (browser,base)=>{
   const runnable=entries.filter(entry=>entry.demo).length;
   const previews=entries.filter(entry=>entry.preview).length;
   await gallery.getByText(`Passed: ${runnable} styles, 2 formats, ${runnable*10} Canvas snapshots.`).waitFor();
-  assert.equal(await gallery.locator("#results article").count(),runnable+previews);
+  async function verifyPages(expected){
+    const cards=gallery.locator("#results article");
+    const more=gallery.getByRole("button",{name:"Show more styles"});
+    let count=await cards.count();
+    while(await more.isVisible()){
+      await more.click();
+      const next=await cards.count();
+      assert.ok(next>count && next<=expected,"Each page must add matching styles");
+      count=next;
+    }
+    assert.equal(count,expected);
+  }
+  await verifyPages(runnable+previews);
   const hero=gallery.getByRole("region",{name:"What you can do with TriReel"});
   const editTab=hero.getByRole("tab",{name:"Edit the scene"});
   const modelTab=hero.getByRole("tab",{name:"Bring your model"});
@@ -30,7 +42,7 @@ await browserSession(async (browser,base)=>{
   const signupUrl=await signupLink.getAttribute("href");
   assert.match(signupUrl,/^https:\/\/docs\.google\.com\/forms\/d\/e\/[^/]+\/viewform$/);
   await gallery.locator("#status").selectOption("preview");
-  assert.equal(await gallery.locator("#results article").count(),previews);
+  await verifyPages(previews);
   await gallery.getByRole("link",{name:"Watch Last Light",exact:true}).first().click();
   const player=gallery.getByRole("dialog",{name:"Last Light"});
   await player.waitFor();
