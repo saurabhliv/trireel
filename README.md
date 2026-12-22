@@ -8,7 +8,7 @@ TriReel is a library for code-rendered video and procedural 2D and 3D animation.
 
 | Watercolor wash | Risograph registration | Shadow puppet theatre |
 | :---: | :---: | :---: |
-| <img src="media/readme/after-the-rain.gif" alt="A sailboat crosses a misty watercolor lake toward a lantern-lit dock" width="260"> | <img src="media/readme/saturday-at-the-market.gif" alt="A misaligned pink ink pass shifts into register on a market poster" width="260"> | <img src="media/readme/the-lantern-door.gif" alt="A shadow-puppet bird lifts a latch and frees a glowing lantern" width="260"> |
+| <img src="media/readme/after-the-rain.gif" alt="A sailboat crosses a misty watercolor lake toward a lantern-lit dock" width="240"> | <img src="media/readme/saturday-at-the-market.gif" alt="A misaligned pink ink pass shifts into register on a market poster" width="240"> | <img src="media/readme/the-lantern-door.gif" alt="A shadow-puppet bird lifts a latch and frees a glowing lantern" width="240"> |
 | *After the Rain* | *Saturday at the Market* | *The Lantern Door* |
 
 [Explore all demos](https://saurabhliv.github.io/trireel/#library) · [Compare five styles side by side](https://saurabhliv.github.io/trireel/#comparison) · [Get collection updates](https://saurabhliv.github.io/trireel/#updates)
