@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore original code-rendered 2D, 3D and hybrid animation styles.">
+<meta name="description" content="Make editable, repeatable 2D and 3D animation with any AI model that can write JavaScript. Explore the TriReel style library.">
 <title>TriReel | Animation library</title>
 <link rel="stylesheet" href="gallery/gallery.css">
 </head>
@@ -13,17 +13,17 @@
 <main>
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-copy">
-    <p class="kicker">THE ANIMATION LIBRARY</p>
-    <h1 id="hero-title">Put your story<br> <em>in motion.</em></h1>
-    <p class="intro">Explore 2D, 3D, and hybrid animation styles. Open an editable demo, choose your frame, and turn a scene into a film.</p>
+    <h1 id="hero-title">AI animation<br> <em>you can edit.</em></h1>
+    <p class="intro">AI video generators give you a clip. TriReel gives you the editable scene code. Change the camera, timing, or motion and render the scene again with the rest intact.</p>
+    <p class="model-note"><strong>Use any AI model that writes JavaScript.</strong> GPT, Claude, Gemini, and local coding models can use the same workflow. TriReel renders in your browser.</p>
     <div class="hero-actions"><a class="button primary" href="#library">Browse the library <span aria-hidden="true">↘</span></a><a href="skills/make-film/SKILL.md" class="quiet">Make a film <span aria-hidden="true">↗</span></a></div>
   </div>
   <figure class="hero-reel">
-    <a href="styles/exploded-product/scene/" aria-label="Play Inside the Relay, the Exploded product demo">
-      <canvas width="960" height="540" id="feature" aria-hidden="true"></canvas>
-      <span class="play-dot" aria-hidden="true">▶</span>
-    </a>
-    <figcaption><span><strong>Inside the Relay</strong> / Exploded product</span><span>00:10</span></figcaption>
+    <video id="hero-video" controls playsinline preload="none" width="960" height="540" poster="media/showcases/last-light-16x9.jpg" aria-labelledby="hero-film-title">
+      <source src="media/showcases/last-light-16x9.mp4" type="video/mp4">
+      <a href="media/showcases/last-light-16x9.mp4">Download Last Light</a>
+    </video>
+    <figcaption><span><strong id="hero-film-title">Last Light</strong> · Pinscreen relief</span><span>0:12 · Silent</span></figcaption>
   </figure>
 </section>
 <section id="comparison" class="compare" aria-labelledby="compare-title">

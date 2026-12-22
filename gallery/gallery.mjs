@@ -44,7 +44,6 @@ player.addEventListener("close",()=>{
   url.searchParams.delete("showcase");
   history.replaceState(null,"",url);
 });
-paint(q("feature"),"exploded-product",5.1);
 const make=(tag,text,parent,cls)=>{
   const element=document.createElement(tag);
   if(text) element.textContent=text;

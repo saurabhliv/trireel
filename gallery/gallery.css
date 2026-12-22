@@ -13,9 +13,11 @@ main{max-width:1450px;margin:auto;padding:0 clamp(20px,5vw,78px)}
 .hero{display:grid;grid-template-columns:1fr 1.16fr;gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(54px,7vw,112px) 0 clamp(48px,7vw,100px)}
 .kicker{font:650 .71rem/1.25 ui-monospace,monospace;letter-spacing:.17em;color:var(--lime);margin:0 0 14px}
 h1,h2,h3,p,figure{margin:0}
-h1{font-size:clamp(48px,7.2vw,116px);line-height:.91;letter-spacing:-.081em;font-weight:780}
+h1{font-size:clamp(44px,5.8vw,89px);line-height:.91;letter-spacing:-.081em;font-weight:780}
 h1 em{font-family:Georgia,serif;font-weight:400;color:var(--lime);letter-spacing:-.08em}
-.intro{max-width:440px;color:var(--muted);font-size:clamp(.95rem,1.28vw,1.15rem);margin:24px 0 28px}
+.intro{max-width:475px;color:var(--muted);font-size:clamp(1rem,1.28vw,1.12rem);margin:22px 0 14px}
+.model-note{max-width:450px;color:var(--muted);font-size:.91rem;margin:0 0 24px}
+.model-note strong{color:var(--text)}
 .hero-actions{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 .button{white-space:nowrap;display:inline-flex;justify-content:center;align-items:center;gap:15px;background:var(--panel);color:var(--text);border:1px solid #62694d;border-radius:6px;padding:10px 15px;font-size:.9rem;font-weight:660;cursor:pointer}
 .button:hover{border-color:var(--lime)}
@@ -23,9 +25,7 @@ h1 em{font-family:Georgia,serif;font-weight:400;color:var(--lime);letter-spacing
 .quiet{color:var(--muted);font-size:.9rem}
 canvas{display:block;width:100%;height:auto}
 .hero-reel{padding:10px;border:1px solid #60634f;border-radius:13px;background:#25291e;min-width:0;box-shadow:0 30px 70px #06070561}
-.hero-reel a{display:block;position:relative}
-.hero-reel canvas{aspect-ratio:16/9;background:#21323a;border-radius:6px}
-.play-dot{position:absolute;bottom:8%;right:5%;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--lime);color:#202917;font-size:1rem}
+.hero-reel video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#26231b;border-radius:6px}
 figcaption{display:flex;justify-content:space-between;gap:10px;padding:10px 3px 1px;color:var(--muted);font-size:.78rem}
 figcaption strong{color:var(--text)}
 .compare,.library{border-top:1px solid var(--line);padding:clamp(33px,5vw,64px) 0}
