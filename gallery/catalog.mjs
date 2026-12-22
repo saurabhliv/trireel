@@ -195,7 +195,7 @@ export default [
       "renderer": "Canvas 2D",
       "source": "engine/linocut.mjs",
       "comparison": false,
-      "showcase": "A press transfers a carved heron, a low sun and tidal channels into a two-ink relief print.",
+      "showcase": "Watch a reversed heron block become a black impression before a second pass adds a vermilion sun.",
       "formats": [
         "16:9",
         "9:16"
@@ -217,7 +217,7 @@ export default [
     },
     "preview": {
       "title": "Saturday at the Market",
-      "description": "A two-ink flower-market poster comes off the press with a shifted pink pass. Compare its registration marks with the corrected proof before the final print goes up in the square.",
+      "description": "A flower poster comes off the press in two inks. Watch the pink registration mark slide into place before the print goes up in the square.",
       "duration": 13,
       "audio": false,
       "formats": {
@@ -381,13 +381,13 @@ export default [
     "edition": "Free starter",
     "reference": "Paper Cut-out",
     "demo": {
-      "title": "The Seed",
+      "title": "The Paper Bridge",
       "duration": 10,
-      "posterTime": 8.4,
+      "posterTime": 8.6,
       "renderer": "Canvas 2D",
-      "source": "engine/story-2d.mjs",
+      "source": "engine/bridge.mjs",
       "comparison": true,
-      "showcase": "Walk a layered paper valley as a stream winds past snowcaps and butterflies cross the sun.",
+      "showcase": "A builder fits the missing plank in a paper bridge. A puppy tests the repair.",
       "formats": [
         "16:9",
         "9:16"
@@ -409,7 +409,7 @@ export default [
     },
     "preview": {
       "title": "The Lantern Door",
-      "description": "A rod-controlled bird lifts a latch on a backlit cloth screen, opening a carved doorway and freeing the glowing lantern inside.",
+      "description": "A jointed bird lifts the latch on a shadow stage. Sparks follow the lantern out through the carved door.",
       "duration": 13,
       "audio": false,
       "formats": {
@@ -478,13 +478,13 @@ export default [
     "edition": "Free starter",
     "reference": "Claymation",
     "demo": {
-      "title": "The Seed",
+      "title": "The First Apple",
       "duration": 10,
-      "posterTime": 8.3,
+      "posterTime": 9.5,
       "renderer": "Three.js with Canvas software projection fallback",
       "source": "engine/scenes-3d.mjs",
       "comparison": true,
-      "showcase": "Discover a miniature garden with wildflowers, a crawling snail and stepped butterfly wings.",
+      "showcase": "A tiny gardener plants an apple tree. A falling apple gives the resident snail a surprise.",
       "formats": [
         "16:9",
         "9:16"
@@ -645,13 +645,13 @@ export default [
     "edition": "Free starter",
     "reference": "Cinematic 3D",
     "demo": {
-      "title": "The Seed",
+      "title": "The Lantern Tree",
       "duration": 10,
-      "posterTime": 8.7,
+      "posterTime": 9.3,
       "renderer": "Three.js with Canvas software projection fallback",
       "source": "engine/scenes-3d.mjs",
       "comparison": true,
-      "showcase": "Follow a gardener through dusk mist, mountain silhouettes and fireflies across three camera setups.",
+      "showcase": "Follow a glowing seed from a gardener’s palm to a tree full of lights at dusk.",
       "formats": [
         "16:9",
         "9:16"
@@ -786,7 +786,7 @@ export default [
     },
     "preview": {
       "title": "Prism Lock",
-      "description": "Two turns of a brass kaleidoscope tumble the coloured glass. Watch a cross break into a ring and click into an eight-point compass rose.",
+      "description": "Glass wedges light up in sequence. Two turns tumble the reflections until the compass needles lock.",
       "duration": 12,
       "audio": false,
       "formats": {
@@ -834,7 +834,7 @@ export default [
       "renderer": "Canvas 2D",
       "source": "engine/glass.mjs",
       "comparison": false,
-      "showcase": "Watch daylight cross a kingfisher, a cut-glass sun and riverside reeds, then spill into the room.",
+      "showcase": "Pull back from a kingfisher’s glass feathers as sunlight spills through the window onto the floor.",
       "formats": [
         "16:9",
         "9:16"
@@ -3199,7 +3199,7 @@ export default [
     },
     "preview": {
       "title": "Last Light",
-      "description": "A lighthouse rises from a field of pins. Its beam sweeps the bay as a sailboat crosses textured water.",
+      "description": "A sail rocks under passing gulls. A lighthouse beam sweeps the pin relief until it finds the boat.",
       "duration": 12,
       "audio": false,
       "formats": {
@@ -3227,7 +3227,7 @@ export default [
     },
     "preview": {
       "title": "Beneath the Surface",
-      "description": "An etched diver descends through kelp, meets a school of fish, and rises into a column of light.",
+      "description": "A scratched diver sinks into the kelp. Fish part around the swimmer as a widening ripple marks the way up.",
       "duration": 12,
       "audio": false,
       "formats": {

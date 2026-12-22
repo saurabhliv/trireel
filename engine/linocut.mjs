@@ -45,29 +45,41 @@ function impression(c,paper,blue,warm){
 export function linocut(c,{w,h,t}){
   c.fillStyle="#6e6957";c.fillRect(0,0,w,h);
   texture(c,{w,h},"#251e18",.47,3);
-  const scale=Math.min(w/648,h/505),x=(w-570*scale)/2,y=(h-410*scale)/2;
+  const scale=Math.min(w/648,h/505)*(1+.36*(1-beat(t,.45,2.2))),x=(w-570*scale)/2,y=(h-410*scale)/2;
   c.translate(x,y);c.scale(scale,scale);
   ellipse(c,288,404,306,32,"#33312762");
-  const press=beat(t,2.2,4.0), lift=beat(t,4.45,7.15);
+  const press=beat(t,2.2,3.25), lift=beat(t,6.85,8.83);
   if(t<6.75){
     rect(c,-16,-15,602,441,"#574b37",8);
     rect(c,-8,-7,587,430,"#9b8061",3);
     c.save();c.translate(570,0);c.scale(-1,1);
     impression(c,"#aa8c66","#392f2b","#66503b");c.restore();
   }
-  const incoming=mix(-490,0,press);
+  const incoming=mix(-h/scale-440,0,press);
   const offsetY=incoming+Math.sin(lift*Math.PI)*-31;
   c.save();c.translate(0,offsetY);
   rect(c,-11,-10,592,435,"#302b255d",4);
   rect(c,-9,-10,588,430,linen,2);
+  // The first pass deposits the dark relief. Register the warm plate afterwards.
+  const pass=beat(t,3.15,6.45);
+  if(pass){
+    c.save();
+    c.beginPath();c.rect(0,0,570,410*pass);c.clip();
+    impression(c,linen,ink,linen);
+    c.restore();
+  }
   if(lift){
     c.save();
     c.beginPath();c.rect(0,0,570,410*lift);c.clip();
     impression(c,linen,ink,red);
     c.restore();
   }
+  if(lift>0&&lift<1){
+    rect(c,-5,410*lift,580,6,red);
+    rect(c,-12,410*lift+6,594,11,"#7c432b",4);
+  }
   if(t>=2.08&&t<6.92){
-    const rollerY=mix(-56,476,beat(t,2.7,6.85));
+    const rollerY=mix(-28,446,beat(t,3.15,6.45));
     rect(c,-17,rollerY,607,34,"#30281e",12);
     rect(c,-18,rollerY-3,601,25,"#776747",7);
     rect(c,-35,rollerY+7,26,13,"#bd9755",4);

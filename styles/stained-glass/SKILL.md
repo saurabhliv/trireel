@@ -5,7 +5,7 @@ description: Create a stained glass animated film using this TriReel style and d
 
 # Stained glass
 
-Watch daylight cross a kingfisher, a cut-glass sun and riverside reeds, then spill into the room.
+Pull back from a kingfisher’s glass feathers as sunlight spills through the window onto the floor.
 
 Build the bird, sun, reeds and background as separate glass panes. Keep their lead boundaries fixed and move the backlight behind them.
 

@@ -5,7 +5,7 @@
   "renderer": "Canvas 2D",
   "source": "engine/linocut.mjs",
   "comparison": false,
-  "showcase": "A press transfers a carved heron, a low sun and tidal channels into a two-ink relief print.",
+  "showcase": "Watch a reversed heron block become a black impression before a second pass adds a vermilion sun.",
   "formats": [
     "16:9",
     "9:16"

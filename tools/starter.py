@@ -11,11 +11,11 @@ DEMOS = {
     "linocut-print": ("The Heron Press", 8.8, "linocut.mjs", "Carve tapered gaps through flat ink shapes. Show the reversed block before revealing the two-ink impression on paper."),
     "optical-toy-zoetrope": ("Night Wings", 7.3, "zoetrope.mjs", "Arrange twelve distinct moth poses on a rotating strip. Derive the magnified view from the slit sampling index on the same drum."),
     "stained-glass": ("The Kingfisher Window", 7.4, "glass.mjs", "Build the bird, sun, reeds and background as separate glass panes. Keep their lead boundaries fixed and move the backlight behind them."),
-    "paper-cut-out-puppets": ("The Seed", 8.4, "story-2d.mjs", "Layer warm paper hills and align articulated cutout limbs. Preserve hard edges and offset shadows."),
+    "paper-cut-out-puppets": ("The Paper Bridge", 8.6, "bridge.mjs", "Keep the plank pinned to the puppet’s grip until it aligns with the missing slat. Let the puppy cross only after release."),
     "chalkboard-drawing": ("The Seed", 8.5, "story-2d.mjs", "Use four sparse offset chalk strokes per contour. Leave room for falling dust at the planting beat."),
     "warli-inspired-storytelling": ("The Seed", 8.9, "story-2d.mjs", "Use ivory figures with opposing triangular torsos on an earthen field. Let the neighbours join on the final beat."),
-    "clay-stop-motion": ("The Seed", 8.3, "scenes-3d.mjs", "Stage matte, squat forms on a textured miniature set and hold each pose on an 11 Hz timeline."),
-    "cinematic-3d-narrative": ("The Seed", 8.7, "scenes-3d.mjs", "Move from the approach to a closer planting shot, then pull back for the tree reveal."),
+    "clay-stop-motion": ("The First Apple", 9.5, "scenes-3d.mjs", "Stage matte, squat forms on a textured miniature set and hold each pose on an 11 Hz timeline."),
+    "cinematic-3d-narrative": ("The Lantern Tree", 9.3, "scenes-3d.mjs", "Move from the approach to a closer planting shot, then pull back for the tree reveal."),
     "exploded-product": ("Inside the Relay", 5.1, "scenes-3d.mjs", "Use a cool-lit studio, a warm battery layer and four aligned callouts. Orbit, separate, hold and reassemble."),
     "isometric-city": ("The city wakes", 5.0, "scenes-3d.mjs", "Use an orthographic camera, fixed lot positions and a staggered vertical rise. Keep transport on the road."),
     "staggered-headline": ("Make motion matter", 8.9, "motion.mjs", "Stack three large words behind masks. Offset the baseline reveals by 390 ms and settle each overshoot."),
@@ -30,14 +30,14 @@ DEMOS = {
 SHOWCASES = {
     "botanical-phyllotaxis": "A close-up of two interlocking seed spirals pulls back to reveal a sunflower as a bee lands.",
     "watercolor-wash": "A lantern boat crosses a rain-dark mountain lake. The storm breaks, swallows pass overhead and the boat reaches a lit landing.",
-    "linocut-print": "A press transfers a carved heron, a low sun and tidal channels into a two-ink relief print.",
+    "linocut-print": "Watch a reversed heron block become a black impression before a second pass adds a vermilion sun.",
     "optical-toy-zoetrope": "A hand-cranked drum spins a strip of moth drawings. Look through a slit to see the separate poses turn into wingbeats.",
-    "stained-glass": "Watch daylight cross a kingfisher, a cut-glass sun and riverside reeds, then spill into the room.",
-    'paper-cut-out-puppets': 'Walk a layered paper valley as a stream winds past snowcaps and butterflies cross the sun.',
+    "stained-glass": "Pull back from a kingfisher’s glass feathers as sunlight spills through the window onto the floor.",
+    "paper-cut-out-puppets": "A builder fits the missing plank in a paper bridge. A puppy tests the repair.",
     'chalkboard-drawing': 'Follow a gardener through a sketched mountain range, with chalk birds and drifting dust.',
     'warli-inspired-storytelling': 'Watch a village gather around a growing tree under a radiant sun, with line-drawn huts and dancing figures.',
-    'clay-stop-motion': 'Discover a miniature garden with wildflowers, a crawling snail and stepped butterfly wings.',
-    'cinematic-3d-narrative': 'Follow a gardener through dusk mist, mountain silhouettes and fireflies across three camera setups.',
+    "clay-stop-motion": "A tiny gardener plants an apple tree. A falling apple gives the resident snail a surprise.",
+    "cinematic-3d-narrative": "Follow a glowing seed from a gardener’s palm to a tree full of lights at dusk.",
     'exploded-product': 'Inspect the recorder’s battery cells, circuit board and display as it separates, reassembles and powers on.',
     'isometric-city': 'Watch a tram pass lit towers, a pocket park and a rooftop solar array.',
     'staggered-headline': 'Three words snap into place, leave coloured echoes and settle above a sweeping underline.',
@@ -57,7 +57,7 @@ TECHNIQUE_NOTES = {
         "Seeded granulation, irregular ridge contours and translucent gradients approximate wet pigment and drying edges. The landscape and all scene geometry are original."
     ),
     "linocut-print": (
-        "0 to 2 s, expose the reversed plate. 2 to 7 s, lower the sheet and roll the press. 7 to 10 s, hold on the print for inspection.",
+        "0 to 2 s, expose the reversed plate. 2 to 6.5 s, lower the sheet and roll black ink. Add the red pass through 8.83 s and hold.",
         "[Linoleum cut, Museum of Modern Art](https://www.moma.org/collection/terms/linoleum-cut). "
         "The plate, paper and ink geometry are original."
     ),
@@ -117,6 +117,12 @@ def bootstrap():
             timeline, reference = TECHNIQUE_NOTES[id]
             reviewed = "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
             origin = f"Material or mechanism reference: {reference} Reviewed {reviewed}."
+        if id == "paper-cut-out-puppets":
+            timeline = "Carry the slat to the gap by 4 s, seat and release it by 5.8 s, then cross from 6 to 9.3 s and hold."
+        if id == "clay-stop-motion":
+            timeline = "Approach and plant by 5.5 s. Grow the tree and fruit. Drop the apple at 8.6 s and settle after one bounce."
+        if id == "cinematic-3d-narrative":
+            timeline = "Track the seed to 4 s, cut close for the handoff to soil, pull back at 6 s and light the canopy from 7.25 s."
         folder = ROOT / "styles" / id
         (folder / "scene").mkdir(parents=True, exist_ok=True)
         (folder / "scene" / "index.html").write_text(SCENE.format(title=escape(title), demo=escape(demo), id=id))

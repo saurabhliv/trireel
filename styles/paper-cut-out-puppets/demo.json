@@ -1,11 +1,11 @@
 {
-  "title": "The Seed",
+  "title": "The Paper Bridge",
   "duration": 10,
-  "posterTime": 8.4,
+  "posterTime": 8.6,
   "renderer": "Canvas 2D",
-  "source": "engine/story-2d.mjs",
+  "source": "engine/bridge.mjs",
   "comparison": true,
-  "showcase": "Walk a layered paper valley as a stream winds past snowcaps and butterflies cross the sun.",
+  "showcase": "A builder fits the missing plank in a paper bridge. A puppy tests the repair.",
   "formats": [
     "16:9",
     "9:16"

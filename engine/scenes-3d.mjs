@@ -67,7 +67,8 @@ export function exploded(c,f){
   rect(c,x,h*.892,(w-2*x)*t/10,2,"#8eeabc");
 }
 
-function gardener(d,clay){
+function gardener(d,clay,t){
+  const blink=.093-.079*Math.pow(Math.max(0,Math.cos(t*3.2-2)),45);
   const x=d.x/110,b=d.plant*(1-d.grow),y=-b*.16,coat=clay?"#e88361":"#678597";
   const skin=clay?"#f4bf91":"#f2c095";
   return [
@@ -78,9 +79,12 @@ function gardener(d,clay){
     ball(x+.51+b*.10,.63-b*.34,.21,.45,.32,.33,coat),
     ball(x+b*.18,1.15+y,.06,.77,.66,.65,skin),
     ball(x+b*.18,1.42+y,.047,.91,.24,.78,"#b75e50"),
-    ball(x+b*.18-.14,1.18+y,.364,.071,.093,.045,"#272333"),
-    ball(x+b*.18+.14,1.18+y,.364,.071,.093,.045,"#272333"),
-    ...(d.seed?[ball(x+.7,.66-b*.31,.26,.17,.16,.17,"#f5d571")]:[])
+    ball(x+b*.18-.14,1.18+y,.364,.071,blink,.045,"#272333"),
+    ball(x+b*.18+.14,1.18+y,.364,.071,blink,.045,"#272333"),
+    ball(x+b*.18,1.55+y,.047,.22,.17,.22,"#e7a869"),
+    ball(x+b*.18,1.075+y,.365,.11,.052,.04,"#954c49"),
+    ball(x+.7+.08*b,.66-b*.31,.26,.19,.19,.19,skin),
+    ...[.51,.69].map(h=>ball(x,h+y,.32,.066,.066,.045,"#edc785"))
   ];
 }
 const rand=random(557);
@@ -107,7 +111,25 @@ export function garden(c,f,clay=false){
   meadow.filter(([x,z])=>Math.abs(x)>=2.5||Math.abs(z)>=.9).forEach(([x,z,r])=>{
     objects.push(ball(x,-.02,z,.22+r*.53,.14+r*.34,.2+r*.39,clay?"#627b69":r>.6?"#8a657c":"#6f6685"));
   });
-  objects.push(ball(.45,.046,.1,.68,.14,.48,clay?"#a37963":"#735467"),...gardener(d,clay));
+  objects.push(ball(.45,.046,.1,.68,.14,.48,clay?"#a37963":"#735467"),...gardener(d,clay,t));
+  const release=beat(t,4.76,5.52),light=[];
+  const seed=[mix(d.x/110+.8,.45,release),mix(.69-.24*d.plant,.105,release)+.13*Math.sin(Math.PI*release),mix(.32,.1,release)];
+  if(t<5.85){
+    const r=.155*(1-beat(t,5.52,5.85));
+    objects.push(ball(...seed,r,r*1.18,r,"#ffdc74"));
+    light.push([seed,r*3]);
+  }
+  [[.01,1.21,.47],[.64,1.67,.58],[.29,1.46,.45],[.91,1.28,.61],[.41,1.08,.34]].forEach(([x,y,z],i)=>{
+    const u=beat(t,7.25+i*.22,7.78+i*.22);
+    if(!u)return;
+    const fall=clay&&i===3?Math.min(1,Math.max(0,(t-8.6)/.58)):0;
+    const bounce=clay&&i===3?.19*Math.sin(Math.PI*beat(t,9.18,9.64)):0;
+    const pos=[x-.24*fall,y*g-(y-.15)*fall*fall+bounce,z+.65*fall];
+    const r=u*(clay?.21:.13);
+    objects.push(ball(...pos,r,r*1.07,r,clay?"#d94032":"#ffe787"));
+    if(clay)objects.push(ball(pos[0]+r*.18,pos[1]+r*.54,pos[2],r*.48,r*.2,r*.33,"#486338"));
+    else light.push([pos,.44*u]);
+  });
   if(g>0){
     objects.push(ball(.43,.77*g,.02,.17*g,1.54*g,.18*g,clay?"#815547":"#513b39"));
     const leaves=clay?["#777840","#9d9a55","#afab62"]:["#675d79","#827286","#ad8992"];
@@ -122,7 +144,10 @@ export function garden(c,f,clay=false){
       objects.push(ball(x+flex,reach,z,.22,.09,.17,x<0?"#c67a78":"#d8ad67"));
       objects.push(ball(x+flex,reach+.036,z,.072,.06,.07,"#e6cf88"));
     }
-    const snailX=1.75-.08*t;
+    const snailX=1.75-.08*t+.08*beat(t,9.1,9.5);
+    for(const off of [-.06,.06]){
+      objects.push(ball(snailX-.125,.15,1.3+off,.024,.15,.024,"#bf9863"),ball(snailX-.125,.225,1.3+off,.047,.047,.047,"#392c32"));
+    }
     objects.push(ball(snailX,.06,1.3,.29,.10,.16,"#bf9863"),ball(snailX+.03,.143,1.3,.18,.18,.14,"#b87563"));
   }else{
     for(const [x,z] of [[-3.25,1.4],[-2.9,.8],[2.35,1.77],[2.7,1.31],[2.9,1.64]]){
@@ -132,9 +157,9 @@ export function garden(c,f,clay=false){
   }
   const eye=clay?[.5,2.75,6.6]:t<4?[mix(-2,-.1,t/4),2.48,6.5]:t<6?[1.35,2.1,4.95]:
     [mix(.75,-.35,beat(t,6,10)),2.32,6.3];
-  const project=world(c,f,objects,{eye,target:[0,.85,0],zoom:f.w<f.h?1.44:1.34,center:.55});
+  const project=world(c,f,objects,{eye,target:[(d.x/110+.38)*(1-beat(t,2,4.55)),.85,0],zoom:f.w<f.h?1.76:1.68,center:.55});
   if(clay){
-    const [x,y]=project([d.x,.53,.34]);
+    const [x,y]=project([d.x/110,.53-.16*d.plant*(1-g),.34]);
     c.strokeStyle="#693c3840"; c.lineWidth=1;
     for(let i=0;i<5;i++){
       c.beginPath(); c.ellipse(x,y,5+i*2,3+i*2,-.3,.17,3.9); c.stroke();
@@ -142,6 +167,12 @@ export function garden(c,f,clay=false){
     butterflyFlight(c,{...f,t},{start:1,end:10,from:[-.07,.60],to:[1.03,.26],palette:["#eed09a","#c87b66","#6e4d49"],size:.98});
     texture(c,f,"#2b2436",.17,2);
   }else{
+    for(const [point,power] of light){
+      const [x,y]=project(point),r=size*power*.23;
+      const halo=c.createRadialGradient(x,y,0,x,y,r);
+      halo.addColorStop(0,"#fff7bcda");halo.addColorStop(.26,"#ffb6438a");halo.addColorStop(1,"#ff964500");
+      circle(c,x,y,r,halo);
+    }
     for(let i=0;i<27;i++){
       c.globalAlpha=.2+.38*(.5+.5*Math.sin(t*3+i));
       circle(c,f.w*(.08+((i*.618+t*.012)%1)*.84),f.h*(.14+((i*.293+t*.019)%1)*.65),i%3===0?2:1,"#ffd8b1");

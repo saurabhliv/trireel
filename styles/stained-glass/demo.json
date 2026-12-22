@@ -5,7 +5,7 @@
   "renderer": "Canvas 2D",
   "source": "engine/glass.mjs",
   "comparison": false,
-  "showcase": "Watch daylight cross a kingfisher, a cut-glass sun and riverside reeds, then spill into the room.",
+  "showcase": "Pull back from a kingfisher\u2019s glass feathers as sunlight spills through the window onto the floor.",
   "formats": [
     "16:9",
     "9:16"

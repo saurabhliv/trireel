@@ -70,21 +70,38 @@ const sun=Array.from({length:19},(_,i)=>[-.39+Math.cos(i*tau/19)*.173,-.255+Math
 
 export function stainedGlass(ctx,{w,h,t:seconds}){
  const t=seconds*1.2;
- const tall=w<h, scale=Math.min(w*.37,h*.224), cx=w*.5, cy=h*(tall?.375:.322);
+ const tall=w<h;
+ const pull=smooth(t,1.2,6.2);
+ const scale=lerp(Math.min(w*.46,h*.63),Math.min(w*.394,h*.231),pull);
+ const cx=w*.5, cy=lerp(h*.5-scale*.48,h*(tall?.37:.296),pull);
  const awake=smooth(t,0,9.6), sx=lerp(-.82,.69,smooth(t,1.05,10.9));
- const illumination=(x,y)=>clip(.19+.43*awake+.59*Math.exp(-((x-sx)**2*3+(y-.54)**2*.55)));
+ const illumination=(x,y)=>clip(.34+.37*awake+.59*Math.exp(-((x-sx)**2*3+(y-.54)**2*.55)));
  const room=ctx.createLinearGradient(0,0,w,h);
  room.addColorStop(0,"#241d22");room.addColorStop(.54,"#201924");room.addColorStop(1,"#120e16");
  ctx.fillStyle=room;ctx.fillRect(0,0,w,h);
  const aura=ctx.createRadialGradient(cx+sx*scale,cy,scale*.12,cx+sx*scale,cy,scale*2.18);
  aura.addColorStop(0,"rgba(224,156,94,"+(.12+.18*awake)+")");aura.addColorStop(1,"#22203900");
  ctx.fillStyle=aura;ctx.fillRect(0,0,w,h);
+ // The kingfisher reappears in the pool of colour below the lead frame.
+ const spill=smooth(t,6.3,10.7);
+ for(const pane of subject){
+  const projected=pane.p.map(([x,y])=>[cx+(x+sx*.36)*scale*1.24,h*.82+(y-.35)*scale*.49]);
+  platePath(ctx,projected);
+  ctx.fillStyle="rgba("+palette[pane.c].join(",")+","+spill*.75+")";
+  ctx.fill();
+ }
  for(let i=0;i<16;i++){
   const x=w*(.18+i*.043), y=h*(.81+noise(i+124)*.19);
   const g=ctx.createLinearGradient(cx+sx*scale,h*.74,x,y);
   g.addColorStop(0,"#fff3c400");g.addColorStop(.64,["#9087bf63","#e0af7057","#38b5e452","#de826451"][i%4]);g.addColorStop(1,"#d7ade009");
   platePath(ctx,[[cx+sx*scale+scale*(i%3-1)*.15,h*.72],[x-22,y],[x+61,y],[cx+sx*scale+scale*(i%3)*.17,h*.75]]);
   ctx.fillStyle=g;ctx.globalAlpha=.28+.69*awake;ctx.fill();ctx.globalAlpha=1;
+ }
+ for(let j=0;j<55;j++){
+   const u=noise(j*12);
+   const v=(noise(j*37)+1-t*.024)%1;
+   ctx.fillStyle="rgba(255,220,159,"+(.15+awake*.6)+")";
+   ctx.beginPath();ctx.arc(w*u,h*v,1+noise(j)*1.3,0,tau);ctx.fill();
  }
  ctx.save();ctx.translate(cx,cy);ctx.scale(scale,scale);
  windowShape(ctx);ctx.shadowColor="#050408";ctx.shadowBlur=22;ctx.fillStyle="#0c0a10";ctx.fill();ctx.shadowBlur=0;

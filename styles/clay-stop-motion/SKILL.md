@@ -5,14 +5,14 @@ description: Create a clay stop-motion animated film using this TriReel style an
 
 # Clay stop-motion
 
-Discover a miniature garden with wildflowers, a crawling snail and stepped butterfly wings.
+A tiny gardener plants an apple tree. A falling apple gives the resident snail a surprise.
 
 Stage matte, squat forms on a textured miniature set and hold each pose on an 11 Hz timeline.
 
 ## Scene recipe
 
 1. Start from [the demo](scene/index.html) and edit [the renderer](../../engine/scenes-3d.mjs).
-2. 0–4.6 s approach; 4.6–5.7 s planting; 5.7–8.25 s growth; 8.25–10 s hold.
+2. Approach and plant by 5.5 s. Grow the tree and fruit. Drop the apple at 8.6 s and settle after one bounce.
 3. Accept seconds as the timeline input. Keep all poses seekable and resolve randomness from a fixed seed.
 4. Reframe for 16:9 and 9:16. Use the title-safe and action-safe areas of each output.
 5. Run `./render.sh clay-stop-motion --aspect 9:16` and inspect the opening, midpoint, and final hold. The demo is 10 seconds.

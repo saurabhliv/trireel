@@ -11,7 +11,7 @@
     },
     "preview": {
       "title": "Last Light",
-      "description": "A lighthouse rises from a field of pins. Its beam sweeps the bay as a sailboat crosses textured water.",
+      "description": "A sail rocks under passing gulls. A lighthouse beam sweeps the pin relief until it finds the boat.",
       "stem": "last-light",
       "duration": 12,
       "audio": false
@@ -29,7 +29,7 @@
     },
     "preview": {
       "title": "Beneath the Surface",
-      "description": "An etched diver descends through kelp, meets a school of fish, and rises into a column of light.",
+      "description": "A scratched diver sinks into the kelp. Fish part around the swimmer as a widening ripple marks the way up.",
       "stem": "beneath-the-surface",
       "duration": 12,
       "audio": false
@@ -62,7 +62,7 @@
     },
     "preview": {
       "title": "Saturday at the Market",
-      "description": "A two-ink flower-market poster comes off the press with a shifted pink pass. Compare its registration marks with the corrected proof before the final print goes up in the square.",
+      "description": "A flower poster comes off the press in two inks. Watch the pink registration mark slide into place before the print goes up in the square.",
       "stem": "saturday-at-the-market",
       "duration": 13,
       "audio": false
@@ -77,7 +77,7 @@
     },
     "preview": {
       "title": "The Lantern Door",
-      "description": "A rod-controlled bird lifts a latch on a backlit cloth screen, opening a carved doorway and freeing the glowing lantern inside.",
+      "description": "A jointed bird lifts the latch on a shadow stage. Sparks follow the lantern out through the carved door.",
       "stem": "the-lantern-door",
       "duration": 13,
       "audio": false
@@ -92,7 +92,7 @@
     },
     "preview": {
       "title": "Prism Lock",
-      "description": "Two turns of a brass kaleidoscope tumble the coloured glass. Watch a cross break into a ring and click into an eight-point compass rose.",
+      "description": "Glass wedges light up in sequence. Two turns tumble the reflections until the compass needles lock.",
       "stem": "prism-lock",
       "duration": 12,
       "audio": false

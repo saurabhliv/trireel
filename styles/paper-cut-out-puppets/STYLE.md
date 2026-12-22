@@ -2,4 +2,4 @@
 
 [Style and scene recipe](SKILL.md) · [Demo](scene/index.html)
 
-Layer warm paper hills and align articulated cutout limbs. Preserve hard edges and offset shadows.
+Keep the plank pinned to the puppet’s grip until it aligns with the missing slat. Let the puppy cross only after release.

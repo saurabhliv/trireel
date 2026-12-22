@@ -1,11 +1,11 @@
 {
-  "title": "The Seed",
+  "title": "The Lantern Tree",
   "duration": 10,
-  "posterTime": 8.7,
+  "posterTime": 9.3,
   "renderer": "Three.js with Canvas software projection fallback",
   "source": "engine/scenes-3d.mjs",
   "comparison": true,
-  "showcase": "Follow a gardener through dusk mist, mountain silhouettes and fireflies across three camera setups.",
+  "showcase": "Follow a glowing seed from a gardener\u2019s palm to a tree full of lights at dusk.",
   "formats": [
     "16:9",
     "9:16"

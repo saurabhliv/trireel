@@ -111,7 +111,7 @@ const comparison=proofOrder.map(id=>{
 let compareTime=8.4, origin=0, compareHandle=0;
 function compareSeek(t){
   compareTime=t;
-  comparison.forEach(({id,canvas})=>paint(canvas,id,t));
+  comparison.forEach(({id,canvas})=>paint(canvas,id,t,{inputs:{comparison:true}}));
   q("compare-time").value=t;
   q("compare-output").value=t.toFixed(2)+" s";
 }
