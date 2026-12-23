@@ -21,7 +21,7 @@ TriReel is a library for code-rendered video and procedural 2D and 3D animation.
 
 - **Bring your model.** Use GPT, Claude, Gemini, or a local coding model. Give it the [TriReel film skill](skills/make-film/SKILL.md) and a style recipe to start.
 - **Make targeted revisions.** Keep the same scene and assets while changing a shot, a pose, or the duration of a beat. Render the result in landscape or portrait.
-- **Start from a working example.** The public library includes 20 editable starter styles and six collection previews. The starter source is Apache-2.0 with a [credit request for finished films](docs/editions.md).
+- **Start from a working example.** The public library includes 21 editable starter styles and six collection previews. The starter source is Apache-2.0 with a [credit request for finished films](docs/editions.md).
 
 [Open the offline gallery](preview.html)
 
@@ -34,6 +34,7 @@ TriReel is a library for code-rendered video and procedural 2D and 3D animation.
 | The Seed | [Paper cut-out puppets](styles/paper-cut-out-puppets/scene/index.html), [Chalkboard drawing](styles/chalkboard-drawing/scene/index.html), [Warli-inspired storytelling](styles/warli-inspired-storytelling/scene/index.html), [Clay stop-motion](styles/clay-stop-motion/scene/index.html), [Cinematic 3D narrative](styles/cinematic-3d-narrative/scene/index.html) |
 | Technical films | [Exploded product](styles/exploded-product/scene/index.html), [Blueprint plan](styles/blueprint-plan/scene/index.html), [Isometric city](styles/isometric-city/scene/index.html), [Hub and spokes](styles/hub-and-spokes/scene/index.html) |
 | Type and information | [Staggered headline](styles/staggered-headline/scene/index.html), [Caption highlight](styles/caption-highlight/scene/index.html), [Ranked bars](styles/ranked-bars/scene/index.html) |
+| Textiles | [Jacquard weaving](styles/jacquard-weaving/scene/index.html) |
 | Paint and print | [Stained glass](styles/stained-glass/scene/index.html), [Watercolor wash](styles/watercolor-wash/scene/index.html), [Linocut print](styles/linocut-print/scene/index.html) |
 | Optical toy | [Optical toy zoetrope](styles/optical-toy-zoetrope/scene/index.html) |
 | Motion studies | [Spirograph](styles/spirograph/scene/index.html), [Comet trails](styles/comet-trails/scene/index.html), [Iris aperture](styles/iris-aperture/scene/index.html) |

@@ -305,7 +305,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Voronoi cell growth | Seed and expand neighboring cells until their boundaries meet in a moving mosaic. | Full collection |
 | Truchet tiles | Rotate repeatable arc tiles to form long connected paths from a finite set of pieces. | Full collection |
 | Islamic geometric pattern-inspired construction | Draw a geometric guide lattice and reveal original interlocking star-and-polygon shapes. | Full collection |
-| Jacquard weaving | Interlace moving warp and weft strands according to an editable pattern matrix. | Full collection |
+| Jacquard weaving | Interlace moving warp and weft strands according to an editable pattern matrix. | Free starter |
 | Basket weave assembly | Bend wide strips over and under existing strands with visible physical spacing. | Full collection |
 | Knitted loop construction | Connect loops row by row while showing the running yarn and changing fabric tension. | Full collection |
 | Pleat and gather | Fold a patterned textile along marked crease guides as anchor spacing compresses. | Full collection |

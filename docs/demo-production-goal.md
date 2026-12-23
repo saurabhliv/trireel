@@ -15,7 +15,7 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 |---|---|
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
-| Editable free styles | 20 |
+| Editable starter packages in source | 21 |
 | Public paid previews | 6 |
 | Matching private packages | 6 |
 | Review inventory | 13 cuts, including a new Blueprint plan cut |
@@ -28,3 +28,18 @@ The initial catalog contains 307 style records. Expand the catalog as technique 
 - The Golden Hour uses a golden-angle seed distribution and a square-root radius. Spirograph draws a continuous rolling-circle curve. The sunflower grows discrete florets before a bee lands. [Phyllotaxis reference](https://mathworld.wolfram.com/Phyllotaxis.html)
 - Prism Lock reflects one moving wedge across eight sectors. Stained glass uses fixed panes with changing illumination. The cross, ring and compass rose are distinct holds. [Kaleidoscope reference](https://www.physics.wisc.edu/ingersollmuseum/exhibits/opticscolor/kaleidoscope/)
 - Both films were rendered at 24 fps in 960 × 540 and 540 × 960. Six sampled times were rechecked in reverse order per format. The phone review caught a font fallback in the local export. Both sunflower cuts were rendered again with a compatible font.
+
+## 23 December 2026 | Jacquard weaving, Night Watch
+
+**Observed in the references.** The [Science Museum Group hand loom](https://collection.sciencemuseumgroup.org.uk/objects/co8405056/jacquard-hand-loom) advances cards with weft passes. The [Smithsonian punch card history](https://americanhistory.si.edu/collections/object-groups/punch-cards) describes one row per card and selection of raised threads. Both consulted 23 December. The gallery's nearest comparison is Linocut print, which transfers the image in a press pass. Here each pick changes which threads are visible. The editable control is the lift matrix. Basket weave assembly would instead bend wide individual strips.
+
+**Production assumptions.** A shared seedling subject could compare growth with the starter films, but the thin stem leaves many rows alike. The owl gives an early pair of eyes and a second readable event when the perch meets the feet. Use amber silk against indigo for phone contrast. The 51 by 55 grid, time compression and highlights are illustration choices. This is not a loom-ready draft.
+
+**Export observations.** Decoded 240 frames per cut at 24 fps, 960 × 540 and 540 × 960. At 320 × 180 and 180 × 320 the opening shuttle leads into the first eye. Both eyes read by 2.6 s. Rows join the claws to the branch around 6.8 s. The sheen passes and the whole owl holds through 10 s clear of the credit. The fast middle passes are easier to follow as accumulating rows than as individual shuttle movements. Nine reverse seeks per shape matched, with nine distinct samples each. Capture throughput was 1.47 fps landscape and 1.53 fps portrait in a concurrent run.
+
+| Cut | Hook | Art direction | Hierarchy | Motion | Edit | Payoff | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Landscape | 2 | 2 | 2 | 1 | 2 | 2 | 11/12 |
+| Portrait | 2 | 2 | 2 | 1 | 2 | 2 | 11/12 |
+
+Count only after checking the public gallery and the [standalone player](https://saurabhliv.github.io/trireel/styles/jacquard-weaving/scene/) in both formats.

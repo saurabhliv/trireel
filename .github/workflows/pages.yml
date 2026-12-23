@@ -33,12 +33,12 @@ jobs:
       - run: npm run verify:browser
       - run: python3 tools/build_pages.py _site
       - uses: actions/upload-pages-artifact@v4
-        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && !github.event.repository.private
+        if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[publish gallery] '))) && github.ref == 'refs/heads/main' && !github.event.repository.private
         with:
           path: _site
 
   deploy:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && !github.event.repository.private
+    if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && startsWith(github.event.head_commit.message, '[publish gallery] '))) && github.ref == 'refs/heads/main' && !github.event.repository.private
     needs: verify
     runs-on: ubuntu-24.04
     permissions:

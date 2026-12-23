@@ -6,6 +6,7 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "jacquard-weaving": ("Night Watch", 9.3, "jacquard.mjs", "Edit the binary card(x, y) motif and the indigo warp and gold weft palette. A raised warp hides the weft. Match the shuttle direction to row parity. Leave the eyes in frame as the view widens."),
     "botanical-phyllotaxis": ("The Golden Hour", 9.2, "sunflower.mjs", "Set the divergence with goldenAngle and the spacing with the square-root radius. Keep the incoming bee clear of the disc until the petals open."),
     "watercolor-wash": ("After the Rain", 9.3, "watercolor.mjs", "Build layered, granulated washes on warm paper. Let the rain clear into an amber wash and carry the boat’s lantern across the frame to the landing."),
     "linocut-print": ("The Heron Press", 8.8, "linocut.mjs", "Carve tapered gaps through flat ink shapes. Show the reversed block before revealing the two-ink impression on paper."),
@@ -28,6 +29,7 @@ DEMOS = {
     "iris-aperture": ("Night to day", 7.8, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "jacquard-weaving": "A shuttle threads gold through indigo. Two eyes emerge, then an owl grips a woven branch.",
     "botanical-phyllotaxis": "A close-up of two interlocking seed spirals pulls back to reveal a sunflower as a bee lands.",
     "watercolor-wash": "A lantern boat crosses a rain-dark mountain lake. The storm breaks, swallows pass overhead and the boat reaches a lit landing.",
     "linocut-print": "Watch a reversed heron block become a black impression before a second pass adds a vermilion sun.",
@@ -50,6 +52,10 @@ SHOWCASES = {
     'iris-aperture': 'A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.',
 }
 TECHNIQUE_NOTES = {
+    "jacquard-weaving": (
+        "Track the shuttle through the eye until 2 s. Widen over the plumage, seat the claws on their branch by 7 s and finish the hem by 8 s. Let the silk catch the light, then hold.",
+        "[Jacquard Hand Loom, Science Museum Group](https://collection.sciencemuseumgroup.org.uk/objects/co8405056/jacquard-hand-loom). Original procedural owl, loom, shuttle and yarn. Seed 2312. The lift grid illustrates the motif, without the binding structure of a production textile."
+    ),
     "botanical-phyllotaxis": ("Grow 377 florets through 5 s, pull back through 6.8 s and land the bee at 8.5 s.", "[Phyllotaxis, Wolfram MathWorld](https://mathworld.wolfram.com/Phyllotaxis.html). Original procedural art with seed 734."),
     "watercolor-wash": (
         "0 to 3 s, establish the crossing through rain. 3 to 7 s, open a warm wash in the sky and carry its reflection onto the lake. 7 to 10 s, settle the boat beside the landing light.",
@@ -115,7 +121,7 @@ def bootstrap():
                         "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
         if id in TECHNIQUE_NOTES:
             timeline, reference = TECHNIQUE_NOTES[id]
-            reviewed = "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
+            reviewed = "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
             origin = f"Material or mechanism reference: {reference} Reviewed {reviewed}."
         if id == "paper-cut-out-puppets":
             timeline = "Carry the slat to the gap by 4 s, seat and release it by 5.8 s, then cross from 6 to 9.3 s and hold."

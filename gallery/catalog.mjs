@@ -1537,8 +1537,22 @@ export default [
     "family": "Procedural patterns and textiles",
     "dimension": "Hybrid",
     "motion": "Interlace moving warp and weft strands according to an editable pattern matrix.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Night Watch",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/jacquard.mjs",
+      "comparison": false,
+      "showcase": "A shuttle threads gold through indigo. Two eyes emerge, then an owl grips a woven branch.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "basket-weave-assembly",
