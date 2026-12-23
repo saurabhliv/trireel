@@ -30,13 +30,13 @@ await browserSession(async (browser,base)=>{
   assert.equal(await hero.locator('source[data-src]').count(),2);
   await modelTab.click();
   assert.equal(await modelTab.getAttribute("aria-selected"),"true");
-  assert.match(await hero.getByRole("tabpanel").locator("source").getAttribute("src"),/signal-garden-16x9\.mp4$/);
+  assert.match(await hero.getByRole("tabpanel").locator("source").getAttribute("src"),/night-watch\.mp4$/);
   await modelTab.press("ArrowRight");
   assert.equal(await stylesTab.getAttribute("aria-selected"),"true");
-  assert.match(await hero.getByRole("tabpanel").locator("source").getAttribute("src"),/last-light-16x9\.mp4$/);
+  assert.match(await hero.getByRole("tabpanel").locator("source").getAttribute("src"),/after-the-rain\.mp4$/);
   await stylesTab.press("Home");
   assert.equal(await editTab.getAttribute("aria-selected"),"true");
-  assert.match(await hero.getByRole("tabpanel").locator("source").getAttribute("src"),/after-the-rain\.mp4$/);
+  assert.match(await hero.getByRole("tabpanel").locator("source").getAttribute("src"),/signal-garden-16x9\.mp4$/);
 
   const signupLink=gallery.getByRole("link",{name:"Get collection updates"});
   const signupUrl=await signupLink.getAttribute("href");
