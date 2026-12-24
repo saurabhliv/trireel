@@ -15,11 +15,9 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 |---|---|
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
-| Editable starter packages in source | 21 |
+| Editable starter packages in source | 22 |
 | Public paid previews | 6 |
 | Matching private packages | 6 |
-| Review inventory | 13 cuts, including a new Blueprint plan cut |
-| First two films in this release | *Saturday at the Market* for Risograph registration and *The Lantern Door* for Shadow puppet theatre |
 
 The initial catalog contains 307 style records. Expand the catalog as technique research supports additional distinct styles. Every block of 25 public previews gets an overlap audit for mechanics, framing and provenance. The public gallery inventory is the release tally.
 
@@ -43,3 +41,20 @@ The initial catalog contains 307 style records. Expand the catalog as technique 
 | Portrait | 2 | 2 | 2 | 1 | 2 | 2 | 11/12 |
 
 Count only after checking the public gallery and the [standalone player](https://saurabhliv.github.io/trireel/styles/jacquard-weaving/scene/) in both formats.
+
+## 24 December 2026 | Gear train, Wind Up the Dawn
+
+**Reference observations.** Carnegie Mellon's [Design Example: Gears](https://courses.ideate.cmu.edu/16-223/f2026/text/mechanism/gears.html) and [Mechanisms and Simple Machines](https://www.scs.cmu.edu/~rapidproto/mechanisms/chpt2.html), consulted 24 December, explain compatible pitch, reduced speed with a larger follower and reversal at each external mesh. The idler changes direction without changing the net reduction. Spirograph is the closest released geometric comparison. Its rolling circle leaves a trace. Here the centres stay fixed and the final shaft drives the sky. The zoetrope samples poses through slots. It has no transfer between shafts.
+
+**Production assumptions.** A crank raising the shared seedling could repeat the planting story, but would require an extra linkage to explain the lift. A clock can turn the sky directly. The red handle marks the input, copper marks the reversed idler and stationary peaks make the sky's movement visible. A 16-tooth driver turns 1.25 times, a 24-tooth idler turns 5/6 of a revolution in reverse and a 40-tooth follower makes a half turn. The extruded teeth use simplified flanks. This is an illustration, unsuitable for fabrication.
+
+**Render settings.** Both cuts use seed 2412, a ten-second absolute timeline and original geometry. The starter export adds the requested credit.
+
+**Export observations.** Decoded 240 frames per cut at 24 fps, 960 × 540 and 540 × 960. Canvas PNG capture into FFmpeg measured 3.21 and 3.40 fps respectively. Nine reverse seeks matched per cut. At 320 × 180 the crank leads from the left. At 180 × 320 it leads from below. The crescent slips behind the left peak around 3 s. The sun clears the right ridge around 5 s. The push towards the sky briefly loses the driver, costing a point for the edit. The complete train returns by 8.1 s. The gears stop and the lake glints clear of the credit through 10 s.
+
+| Cut | Hook | Art direction | Hierarchy | Motion | Edit | Payoff | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Landscape | 2 | 2 | 2 | 2 | 1 | 2 | 11/12 |
+| Portrait | 2 | 2 | 2 | 2 | 1 | 2 | 11/12 |
+
+[Play Wind Up the Dawn](https://saurabhliv.github.io/trireel/styles/gear-train/scene/) · [Recipe](../styles/gear-train/SKILL.md)

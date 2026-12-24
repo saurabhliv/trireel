@@ -288,7 +288,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 
 | Entry | Distinct technique | Proposed edition |
 |---|---|---|
-| Gear train | Synchronize meshed gears using tooth counts to transfer speed and reverse directions. | Full collection |
+| Gear train | Synchronize meshed gears using tooth counts to transfer speed and reverse directions. | Free starter |
 | Geneva drive | Turn continuous input into intermittent indexed output with visible dwell periods. | Full collection |
 | Cam and follower | Convert a rotating custom profile into the linear motion of a tracked contact point. | Full collection |
 | Four-bar linkage | Constrain connected bars to fixed lengths while the coupler traces its output path. | Full collection |

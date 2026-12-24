@@ -21,7 +21,7 @@ TriReel is a library for code-rendered video and procedural 2D and 3D animation.
 
 - **Bring your model.** Use GPT, Claude, Gemini, or a local coding model. Give it the [TriReel film skill](skills/make-film/SKILL.md) and a style recipe to start.
 - **Make targeted revisions.** Keep the same scene and assets while changing a shot, a pose, or the duration of a beat. Render the result in landscape or portrait.
-- **Start from a working example.** The public library includes 21 editable starter styles and six collection previews. The starter source is Apache-2.0 with a [credit request for finished films](docs/editions.md).
+- **Start from a working example.** The public library includes 22 editable starter styles and six collection previews. The starter source is Apache-2.0 with a [credit request for finished films](docs/editions.md).
 
 [Open the offline gallery](preview.html)
 

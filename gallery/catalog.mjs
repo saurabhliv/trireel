@@ -1429,8 +1429,22 @@ export default [
     "family": "Mechanisms and assembly",
     "dimension": "3D",
     "motion": "Synchronize meshed gears using tooth counts to transfer speed and reverse directions.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Wind Up the Dawn",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/daybreak.mjs",
+      "comparison": false,
+      "showcase": "A ruby crank drives three brass wheels. A crescent sets and a gold sun rises above an enamel mountain range.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "geneva-drive",

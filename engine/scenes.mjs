@@ -1,3 +1,4 @@
+import {daybreak} from "./daybreak.mjs";
 import {jacquard} from "./jacquard.mjs";
 import {sunflower} from "./sunflower.mjs";
 import {paperBridge} from "./bridge.mjs";
@@ -11,6 +12,7 @@ import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
 
 export const scenes = {
+  "gear-train":daybreak,
   "jacquard-weaving":jacquard,
   "botanical-phyllotaxis":sunflower,
   "paper-cut-out-puppets":(c,f)=>(f.inputs.comparison?paper:paperBridge)(c,f),
