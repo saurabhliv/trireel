@@ -277,7 +277,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 |---|---|---|
 | Molecular docking illustration | Position original molecular shapes and show how two surfaces approach and align. | Full collection |
 | Cell membrane cross-section | Model a layered membrane and animate transport through an appropriate opening. | Full collection |
-| Planetary terminator | Sweep a day-night boundary across a rotating sphere with atmospheric edge lighting. | Full collection |
+| Planetary terminator | Sweep a day-night boundary across a rotating sphere with atmospheric edge lighting. | Free starter |
 | Binary star barycenter | Animate two stellar bodies around a shared center of mass with editable relative masses. | Full collection |
 | Accretion disk visualization | Drive visible material around a center with radius-dependent orbital speed. | Full collection |
 | Iceberg cross-section | Tilt and cut a modeled iceberg to compare its visible top with submerged structure. | Full collection |

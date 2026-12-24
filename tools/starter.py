@@ -6,6 +6,7 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "planetary-terminator": ("Morning on Pelagos", 8.9, "pelagos.mjs", "Change the island field, spin and light direction together. Project the city with the same longitude as the terrain and dim its lights with the local solar elevation."),
     "gear-train": ("Wind Up the Dawn", 9.3, "daybreak.mjs", "Change the three even tooth counts together with the dial radius and camera limits. Keep one module across the train. Key the sky to the output shaft and pin the mountains to the case."),
     "jacquard-weaving": ("Night Watch", 9.3, "jacquard.mjs", "Edit the binary card(x, y) motif and the indigo warp and gold weft palette. A raised warp hides the weft. Match the shuttle direction to row parity. Leave the eyes in frame as the view widens."),
     "botanical-phyllotaxis": ("The Golden Hour", 9.2, "sunflower.mjs", "Set the divergence with goldenAngle and the spacing with the square-root radius. Keep the incoming bee clear of the disc until the petals open."),
@@ -30,6 +31,7 @@ DEMOS = {
     "iris-aperture": ("Night to day", 7.8, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "planetary-terminator": "A necklace of harbour lights turns into morning. The lamps go dark as the sun reveals a turquoise archipelago.",
     "gear-train": "A ruby crank drives three brass wheels. A crescent sets and a gold sun rises above an enamel mountain range.",
     "jacquard-weaving": "A shuttle threads gold through indigo. Two eyes emerge, then an owl grips a woven branch.",
     "botanical-phyllotaxis": "A close-up of two interlocking seed spirals pulls back to reveal a sunflower as a bee lands.",
@@ -54,6 +56,10 @@ SHOWCASES = {
     'iris-aperture': 'A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.',
 }
 TECHNIQUE_NOTES = {
+    "planetary-terminator": (
+        "Open close on the glowing bay. Pull back by 4 seconds to reveal the globe. Carry the harbour through twilight, dim the lamps and settle on the coastline by 8.5 seconds.",
+        "[Earth at Twilight, NASA](https://science.nasa.gov/resource/tidally-locked-planets-earth-at-twilight/). Fictional globe, coast and light map generated from original maths, seed 241224. Artistic projection with compressed time."
+    ),
     "gear-train": (
         "Follow the crank through its first stroke to 2 s. Pull back over the idler by 4 s. Follow sunrise to 7.9 s, then hold the dial and the complete gear train.",
         "[Design Example: Gears, Carnegie Mellon](https://courses.ideate.cmu.edu/16-223/f2026/text/mechanism/gears.html). Original extruded gear profiles, sky and peaks, seed 2412. Orthographic Canvas projection with simplified tooth flanks for illustration."
@@ -127,7 +133,7 @@ def bootstrap():
                         "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
         if id in TECHNIQUE_NOTES:
             timeline, reference = TECHNIQUE_NOTES[id]
-            reviewed = "24 December 2026" if id == "gear-train" else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
+            reviewed = "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
             origin = f"Material or mechanism reference: {reference} Reviewed {reviewed}."
         if id == "paper-cut-out-puppets":
             timeline = "Carry the slat to the gap by 4 s, seat and release it by 5.8 s, then cross from 6 to 9.3 s and hold."

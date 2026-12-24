@@ -15,7 +15,7 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 |---|---|
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
-| Editable starter packages in source | 22 |
+| Editable starter packages in source | 23 |
 | Public paid previews | 6 |
 | Matching private packages | 6 |
 
@@ -58,3 +58,16 @@ Count only after checking the public gallery and the [standalone player](https:/
 | Portrait | 2 | 2 | 2 | 2 | 1 | 2 | 11/12 |
 
 [Play Wind Up the Dawn](https://saurabhliv.github.io/trireel/styles/gear-train/scene/) · [Recipe](../styles/gear-train/SKILL.md)
+
+## 24 December 2026 | Planetary terminator, Morning on Pelagos
+
+**Observations.** [NASA, Earth at Twilight](https://science.nasa.gov/resource/tidally-locked-planets-earth-at-twilight/), accessed 24 December, shows a diffuse twilight boundary. The research slate proposes a settlement entering daylight. Its source analysis highlights the readable silhouette in Watercolor Story and the camera reveal in the crosswalk example. Gear train also stages dawn, using wheels and a fixed mask. Here the projected surface normal determines light at every point on the rotating globe.
+
+**Production assumptions.** Two observatories would show the timing difference at two sites, but would be small in portrait. One luminous harbour lets the audience follow a continuous arc of lights into a matching bay. The coastline, clouds and lighting are illustrative. The moving light direction compresses the passage of time.
+
+**Decoded review.** The isolated arc opens the film. The pullback reveals the planet by 4.5 seconds. From 4 to 6 seconds the lights fade as the orange boundary crosses the bay. The coastline settles at 8.55 seconds and holds. Cloud streaks compete with the smaller islands in the wide view. The portrait reveal gives less advance warning of the approaching light. A native font substitution initially enlarged the end credit. Rerendered with bold Arial in the local test harness. Both 24 fps exports decoded through 240 frames. Reviewed at 320 × 180 and 180 × 320. Ten reverse seeks per shape matched. Native Canvas and FFmpeg achieved 17.55 fps landscape and 18.61 fps portrait including encoding.
+
+| Cut | Hook | Art direction | Hierarchy | Motion | Edit | Payoff | Total |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Landscape | 2 | 2 | 1 | 2 | 2 | 2 | 11/12 |
+| Portrait | 2 | 2 | 2 | 2 | 1 | 2 | 11/12 |

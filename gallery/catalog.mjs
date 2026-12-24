@@ -1361,8 +1361,22 @@ export default [
     "family": "Science, nature and space",
     "dimension": "3D",
     "motion": "Sweep a day-night boundary across a rotating sphere with atmospheric edge lighting.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Morning on Pelagos",
+      "duration": 10,
+      "posterTime": 8.9,
+      "renderer": "Canvas 2D",
+      "source": "engine/pelagos.mjs",
+      "comparison": false,
+      "showcase": "A necklace of harbour lights turns into morning. The lamps go dark as the sun reveals a turquoise archipelago.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "binary-star-barycenter",

@@ -1,3 +1,4 @@
+import {pelagos} from "./pelagos.mjs";
 import {daybreak} from "./daybreak.mjs";
 import {jacquard} from "./jacquard.mjs";
 import {sunflower} from "./sunflower.mjs";
@@ -12,6 +13,7 @@ import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
 
 export const scenes = {
+  "planetary-terminator":pelagos,
   "gear-train":daybreak,
   "jacquard-weaving":jacquard,
   "botanical-phyllotaxis":sunflower,
