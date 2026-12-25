@@ -15,7 +15,7 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 |---|---|
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
-| Editable starter packages in source | 23 |
+| Editable starter packages in source | 26 |
 | Public paid previews | 6 |
 | Matching private packages | 6 |
 
@@ -71,3 +71,33 @@ Count only after checking the public gallery and the [standalone player](https:/
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Landscape | 2 | 2 | 1 | 2 | 2 | 2 | 11/12 |
 | Portrait | 2 | 2 | 2 | 2 | 1 | 2 | 11/12 |
+
+## 25 December 2026 | Starter review
+
+India dates. On 24 December, gear-train and planetary-terminator brought the catalog to 23 starters and six paid previews. Two new free, zero paid, eight short of ten. Count each ID once after public playback. Today's target stays ten. The full research HTML was unavailable in both branches and the local project. This pass uses the mapped references, roadmap, prior production reviews and individual sources linked in the recipes.
+
+Scores below run in hook, art direction, hierarchy, motion, edit and payoff order. L and P denote landscape and portrait. Native Canvas with bold Arial for the credit, FFmpeg H.264, 240 frames per film per shape at 24 fps, 960 × 540 and 540 × 960. Ten reverse seeks per cut. Reviewed decoded frames at 320 × 180 and 180 × 320. Rates are local capture plus encoding in frames per second, excluding decode and review.
+
+### [The Mended Tide](../styles/kintsugi-inspired-ceramic-repair/SKILL.md)
+
+Reference observation: ASEF describes lacquer repair and gold powder. Stained glass holds the panes fixed. This recipe moves pieces against shared fracture edges before highlighting the repair.
+
+Direction: the shared sunrise works better on a broken plate than an unpatterned vase because both the sun and the repeating waves register across cuts. The moving gold is a visual shortcut.
+
+Decoded: four gaps close in succession. The sun aligns before the gold reaches it. The crossing over the waves is less clear than the crossing over red. The glint clears before the still plate and credit. L/P 2 2 1 2 2 2 (11). Rates 40.00 / 41.15.
+
+### [Six Degrees of Winter](../styles/ice-crystal-growth/SKILL.md)
+
+Reference observation: SnowCrystals shows a faceted prism developing into a stellar dendrite. Unlike phyllotaxis, local growth along each arm unlocks branches on that arm.
+
+Direction: a frost-covered tree could share the planting premise. One isolated flake exposes the timing on six axes. Symmetric forks simplify the physics.
+
+Decoded: a short pause on the small centre delays the first split. The second generation fills gaps between the arms before the glints travel around the tips. Increased mid-shot clearance after the first landscape pass and rerendered both. L/P 1 2 2 2 2 2 (11). Rates 78.74 / 84.26.
+
+### [Two Suns, One Centre](../styles/binary-star-barycenter/SKILL.md)
+
+Reference observation: NASA describes two stars orbiting their common centre of mass. Pelagos shades one rotating sphere. The editable masses here set unequal distances to a single stationary pivot.
+
+Direction: a shared harbour with two suns would hide the orbit sizes. Begin at conjunction and lift the camera. Use the connecting line to make the imbalance visible.
+
+Decoded: the cool disc clears the warm limb. The central diamond emerges between them and both trails close on the same beat. The faint graduations recede on phones. Portrait has less breathing room during separation. L 2 2 1 2 2 2 (11), P 2 2 1 2 1 2 (10). Rates 101.75 / 118.05.

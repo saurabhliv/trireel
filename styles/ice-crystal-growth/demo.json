@@ -1,0 +1,14 @@
+{
+  "title": "Six Degrees of Winter",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/ice-crystal-growth.mjs",
+  "comparison": false,
+  "showcase": "A hexagonal seed grows six spears. Side branches split again and the tips catch the last light.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

@@ -866,8 +866,22 @@ export default [
     "family": "Glass, stone and sculptural surfaces",
     "dimension": "Hybrid",
     "motion": "Join procedural ceramic fragments and grow gold-colored seams along the aligned break lines.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Mended Tide",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/kintsugi-inspired-ceramic-repair.mjs",
+      "comparison": false,
+      "showcase": "Four porcelain shards close around a broken wave. Gold flows down the joins and a reflection crosses the repaired plate.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "obsidian-facets",
@@ -1262,8 +1276,22 @@ export default [
     "family": "Atmospheric effects",
     "dimension": "Hybrid",
     "motion": "Extend branching crystals along repeatable local growth rules as frost spreads.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Six Degrees of Winter",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/ice-crystal-growth.mjs",
+      "comparison": false,
+      "showcase": "A hexagonal seed grows six spears. Side branches split again and the tips catch the last light.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "architectural-massing",
@@ -1384,8 +1412,22 @@ export default [
     "family": "Science, nature and space",
     "dimension": "3D",
     "motion": "Animate two stellar bodies around a shared center of mass with editable relative masses.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Two Suns, One Centre",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/binary-star-barycenter.mjs",
+      "comparison": false,
+      "showcase": "A blue companion slips out from behind an amber star. Two unequal paths close around one fixed point.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "accretion-disk-visualization",

@@ -1,3 +1,6 @@
+import {binarystarbarycenter} from "./binary-star-barycenter.mjs";
+import {icecrystalgrowth} from "./ice-crystal-growth.mjs";
+import {kintsugiinspiredceramicrepair} from "./kintsugi-inspired-ceramic-repair.mjs";
 import {pelagos} from "./pelagos.mjs";
 import {daybreak} from "./daybreak.mjs";
 import {jacquard} from "./jacquard.mjs";
@@ -13,6 +16,9 @@ import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
 
 export const scenes = {
+  "binary-star-barycenter":binarystarbarycenter,
+  "ice-crystal-growth":icecrystalgrowth,
+  "kintsugi-inspired-ceramic-repair":kintsugiinspiredceramicrepair,
   "planetary-terminator":pelagos,
   "gear-train":daybreak,
   "jacquard-weaving":jacquard,

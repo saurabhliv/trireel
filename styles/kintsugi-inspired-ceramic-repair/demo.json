@@ -1,0 +1,14 @@
+{
+  "title": "The Mended Tide",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/kintsugi-inspired-ceramic-repair.mjs",
+  "comparison": false,
+  "showcase": "Four porcelain shards close around a broken wave. Gold flows down the joins and a reflection crosses the repaired plate.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

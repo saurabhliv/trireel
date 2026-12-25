@@ -187,7 +187,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Stained glass | Construct enclosed panes with dark leading, colored transmission, and traveling light across the assembled image. | Free starter |
 | Marble statue | Sculpt an original form from geometry and use procedural stone veining, grazing light, and a slow orbit. | Full collection |
 | Porcelain glaze | Fire a smooth ceramic shape visually through a changing specular glaze with fine crackle. | Full collection |
-| Kintsugi-inspired ceramic repair | Join procedural ceramic fragments and grow gold-colored seams along the aligned break lines. | Full collection |
+| Kintsugi-inspired ceramic repair | Join procedural ceramic fragments and grow gold-colored seams along the aligned break lines. | Free starter |
 | Obsidian facets | Sweep a hard light across sharp dark facets that appear as a larger form rotates. | Full collection |
 | Brushed metal machining | Make tool passes leave directional striations that change the surface highlight direction. | Full collection |
 | Iridescent foil | Morph a foil surface and shift reflected hue with viewing angle and controlled wrinkles. | Full collection |
@@ -256,7 +256,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Heat haze refraction | Distort background samples upward along a localized, moving temperature field. | Full collection |
 | Procedural flame | Advect and distort a bright tapering plume while sparks rise independently. | Full collection |
 | Underwater caustics | Project moving, intersecting bands of light across an underwater floor and objects. | Full collection |
-| Ice crystal growth | Extend branching crystals along repeatable local growth rules as frost spreads. | Full collection |
+| Ice crystal growth | Extend branching crystals along repeatable local growth rules as frost spreads. | Free starter |
 
 ### Architecture and built environments (3D)
 
@@ -278,7 +278,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Molecular docking illustration | Position original molecular shapes and show how two surfaces approach and align. | Full collection |
 | Cell membrane cross-section | Model a layered membrane and animate transport through an appropriate opening. | Full collection |
 | Planetary terminator | Sweep a day-night boundary across a rotating sphere with atmospheric edge lighting. | Free starter |
-| Binary star barycenter | Animate two stellar bodies around a shared center of mass with editable relative masses. | Full collection |
+| Binary star barycenter | Animate two stellar bodies around a shared center of mass with editable relative masses. | Free starter |
 | Accretion disk visualization | Drive visible material around a center with radius-dependent orbital speed. | Full collection |
 | Iceberg cross-section | Tilt and cut a modeled iceberg to compare its visible top with submerged structure. | Full collection |
 | Botanical phyllotaxis | Grow leaves or seeds over a surface using adjustable divergence angle and spacing. | Free starter |
