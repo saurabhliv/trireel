@@ -1,0 +1,14 @@
+{
+  "title": "The Big Bite",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/halftone-field.mjs",
+  "comparison": false,
+  "showcase": "A field of oversize ink dots resolves into a red apple. A bite snaps out and three seeds tumble away.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

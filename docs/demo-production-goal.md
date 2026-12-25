@@ -15,7 +15,7 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 |---|---|
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
-| Editable starter packages in source | 26 |
+| Editable starter packages in source | 30 |
 | Public paid previews | 6 |
 | Matching private packages | 6 |
 
@@ -101,3 +101,37 @@ Reference observation: NASA describes two stars orbiting their common centre of 
 Direction: a shared harbour with two suns would hide the orbit sizes. Begin at conjunction and lift the camera. Use the connecting line to make the imbalance visible.
 
 Decoded: the cool disc clears the warm limb. The central diamond emerges between them and both trails close on the same beat. The faint graduations recede on phones. Portrait has less breathing room during separation. L 2 2 1 2 2 2 (11), P 2 2 1 2 1 2 (10). Rates 101.75 / 118.05.
+
+**First release check.** [Deployment](https://github.com/saurabhliv/trireel/actions/runs/51726486066) succeeded. Live gallery passed 260 snapshots. Opened all three new cards, observed moving players and repeated nine seeks per format. Three free IDs verified on 25 December. No new paid IDs.
+
+### [Return Signal](../styles/radar-sweep/SKILL.md)
+
+Reference observation: the NWS shows scans at successive antenna elevations. This single-plane illustration uses angular crossings to sample a contact. A hub-and-spokes pulse follows a prebuilt edge.
+
+Direction: a shared harbour makes more sense than a literal weather map at this scale. Three returns let the viewer infer a course without small type. The brackets are fictional display conventions.
+
+Decoded: the first version took over two seconds to register the first hit. Advanced the initial bearing and enlarged the markers. A short track grows across three passes and brackets close before the beam stops. The wait between hits still costs a pacing point. L/P 2 2 2 2 1 2 (11). Rates 149.53 / 156.05.
+
+### [The Loop Foundry](../styles/truchet-tiles/SKILL.md)
+
+Reference observation: MathWorld describes the circular arc modification to Truchet tiles. Unlike the mirrored wedge in Kaleidoscope chamber, local turns change adjacency and connectivity.
+
+Direction: wrapping the pattern around the shared plate would cut off joining edges. A flat enamel board gives the viewer a whole circuit to follow.
+
+Decoded: outer turns ripple toward the middle. Competing loops distracted from the central join. Dimmed the outer tiles and tightened the last push. A bead now completes a clear ring before the rosette appears. Some peripheral turns coincide. L/P 2 2 2 1 2 2 (11). Rates 117.75 / 129.91.
+
+### [The Airsmith](../styles/piston-and-crankshaft/SKILL.md)
+
+Reference observation: the Glenn engine reference places pistons and rotating machinery in an engine assembly. Here the fixed rod constrains a translating wrist. Gear train transfers rotation between shafts.
+
+Direction: a second dawn dial would obscure piston travel. Use a balloon as a visible accumulator. The lift is a fantasy payoff, not a buoyancy demonstration.
+
+Decoded: on the first wide pass the balloon touched the top edge. Moved the sun, shortened the wide ascent and widened the frame. The piston compresses the cyan chamber four times before the basket clears the dock. The small travelling pulse is harder to see against the pipe. L/P 2 2 1 2 2 2 (11). Rates 157.09 / 215.13.
+
+### [The Big Bite](../styles/halftone-field/SKILL.md)
+
+Reference observation: the Met catalogues Kraft's screened face. The grid here varies ink coverage at fixed centres. Risograph registration shifts colour layers against one another.
+
+Direction: use the apple from the planting premise instead of a face. Removing a bite gives the screen a second action at a readable scale.
+
+Decoded: enlarged the opening dots, deepened the originally straight bite and separated the three seeds. The leaf resolves before the dark diagonal finishes. The seeds leave the gap and settle below the fruit. First second is deliberately abstract. L/P 1 2 2 2 2 2 (11). Rates 106.95 / 109.12.

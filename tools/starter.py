@@ -6,6 +6,10 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "halftone-field": ('The Big Bite', 9.3, 'halftone-field.mjs', 'Change the silhouette sampling functions. Keep centres fixed and use dot radius for tone. Sweep exposure diagonally across the grid.'),
+    "piston-and-crankshaft": ('The Airsmith', 9.3, 'piston-and-crankshaft.mjs', 'Set the throw and rod length. Preserve the distance between the eccentric pin and piston wrist. Accumulate air on upward strokes only.'),
+    "truchet-tiles": ('The Loop Foundry', 9.3, 'truchet-tiles.mjs', 'Orient opposite corner arcs in each tile. Keep the four central joins tangent. Route the light on their common circle.'),
+    "radar-sweep": ('Return Signal', 9.3, 'radar-sweep.mjs', 'Set polar bearings and ranges in contacts. Record detections at beam crossing and retain earlier positions at lower intensity.'),
     "binary-star-barycenter": ('Two Suns, One Centre', 9.3, 'binary-star-barycenter.mjs', 'Change the mass pair to redistribute the orbital radii. Keep the central mark fixed. Incline the view for conjunction, then rise above the plane to compare traces.'),
     "ice-crystal-growth": ('Six Degrees of Winter', 9.3, 'ice-crystal-growth.mjs', 'Set the arm length, node spacing and daughter angles together. Trigger each daughter only when the front passes its node. Repeat the sector six times.'),
     "kintsugi-inspired-ceramic-repair": ('The Mended Tide', 9.3, 'kintsugi-inspired-ceramic-repair.mjs', 'Redraw each fracture from the common junction to beyond the rim. Derive neighbouring masks from the same points. Edit the wave bands inside the clipped plate.'),
@@ -34,6 +38,10 @@ DEMOS = {
     "iris-aperture": ("Night to day", 7.8, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "halftone-field": 'A field of oversize ink dots resolves into a red apple. A bite snaps out and three seeds tumble away.',
+    "piston-and-crankshaft": 'A crank pumps a striped balloon full. With the last stroke it lifts free of its dock.',
+    "truchet-tiles": 'A patchwork of curved enamel tiles turns in waves. A bead of light tests the new circuit.',
+    "radar-sweep": 'A scope scans three islands. Two passes pick out a moving return and a third lights a pair of rescue brackets.',
     "binary-star-barycenter": 'A blue companion slips out from behind an amber star. Two unequal paths close around one fixed point.',
     "ice-crystal-growth": 'A hexagonal seed grows six spears. Side branches split again and the tips catch the last light.',
     "kintsugi-inspired-ceramic-repair": 'Four porcelain shards close around a broken wave. Gold flows down the joins and a reflection crosses the repaired plate.',
@@ -62,6 +70,10 @@ SHOWCASES = {
     'iris-aperture': 'A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.',
 }
 TECHNIQUE_NOTES = {
+    "halftone-field": ('Pull back from the dots by 3 s. Finish printing at 5.6 s. Take the bite at 6 s and settle the seeds by 8.3 s.', '[Otto Kraft, through a halftone screen, The Met](https://www.metmuseum.org/art/collection/search/265373). Original fruit screen. Original procedural art, seed 2512.'),
+    "piston-and-crankshaft": ('Pump to 6.4 s, release the balloon and widen to the skyline by 8.7 s. Hold the ascent.', '[Lubrication System, NASA Glenn](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lubrication-system/). Illustrative hand pump, fictional balloon. Original procedural art, seed 2512.'),
+    "truchet-tiles": ('Turn the outer courses first. Lock the central quartet by 5.2 s. Send light around the joined path and hold from 8.3 s.', '[Truchet Tiling, MathWorld](https://mathworld.wolfram.com/TruchetTiling.html). Original arc arrangement. Original procedural art, seed 2512.'),
+    "radar-sweep": ('Scan the archipelago by 2.8 s. Compare a second pass by 5.6 s. Acquire the third echo near 6.4 s and stop the sweep by 8.4 s.', '[Radar scanning, National Weather Service](https://www.weather.gov/media/tbw/workouts/2022jan25_ww_radarSatellite.pdf#page=11). Fictional marine display. Original procedural art, seed 2512.'),
     "binary-star-barycenter": ('Separate the discs by 1.5 s. Lift the view by 4 s. Close both traces together by 8.4 s and hold.', '[Binary stars, NASA](https://imagine.gsfc.nasa.gov/science/objects/binary_stars1.html). Illustrative circular orbits with exaggerated stellar sizes. Original procedural art, seed 2512.'),
     "ice-crystal-growth": ('Open tight on the plate. Follow primary growth to 5.6 s. Finish side branches by 7.6 s. Light the facets and hold by 8.7 s.', '[Branching, SnowCrystals](https://snowcrystals.com/branching/branching.html). Geometric growth model. Original procedural art, seed 2512.'),
     "kintsugi-inspired-ceramic-repair": ('Seat the shards by 4 s. Run gold out to the rim from 4 to 7 s. Pass light over the glaze and hold from 8.6 s.', '[Crafts in Asia, ASEF](https://culture360.asef.org/media/2022/08/ASEF%20Culture360_Crafts%20in%20Asia_Pathways%20to%20Sustainability_FINAL.pdf#page=24). Stylised lacquer repair with compressed steps. Original procedural art, seed 2512.'),
@@ -142,7 +154,7 @@ def bootstrap():
                         "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
         if id in TECHNIQUE_NOTES:
             timeline, reference = TECHNIQUE_NOTES[id]
-            reviewed = "25 December 2026" if id in ('kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
+            reviewed = "25 December 2026" if id in ('radar-sweep','truchet-tiles','piston-and-crankshaft','halftone-field','kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
             origin = f"Material or mechanism reference: {reference} Reviewed {reviewed}."
         if id == "paper-cut-out-puppets":
             timeline = "Carry the slat to the gap by 4 s, seat and release it by 5.8 s, then cross from 6 to 9.3 s and hold."

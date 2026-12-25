@@ -1,3 +1,7 @@
+import {halftonefield} from "./halftone-field.mjs";
+import {pistonandcrankshaft} from "./piston-and-crankshaft.mjs";
+import {truchettiles} from "./truchet-tiles.mjs";
+import {radarsweep} from "./radar-sweep.mjs";
 import {binarystarbarycenter} from "./binary-star-barycenter.mjs";
 import {icecrystalgrowth} from "./ice-crystal-growth.mjs";
 import {kintsugiinspiredceramicrepair} from "./kintsugi-inspired-ceramic-repair.mjs";
@@ -16,6 +20,10 @@ import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
 
 export const scenes = {
+  "halftone-field":halftonefield,
+  "piston-and-crankshaft":pistonandcrankshaft,
+  "truchet-tiles":truchettiles,
+  "radar-sweep":radarsweep,
   "binary-star-barycenter":binarystarbarycenter,
   "ice-crystal-growth":icecrystalgrowth,
   "kintsugi-inspired-ceramic-repair":kintsugiinspiredceramicrepair,

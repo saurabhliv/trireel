@@ -1535,8 +1535,22 @@ export default [
     "family": "Mechanisms and assembly",
     "dimension": "3D",
     "motion": "Map a rotating shaft into the reciprocating motion of linked pistons.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Airsmith",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/piston-and-crankshaft.mjs",
+      "comparison": false,
+      "showcase": "A crank pumps a striped balloon full. With the last stroke it lifts free of its dock.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "robot-arm-pick-and-place",
@@ -1589,8 +1603,22 @@ export default [
     "family": "Procedural patterns and textiles",
     "dimension": "Hybrid",
     "motion": "Rotate repeatable arc tiles to form long connected paths from a finite set of pieces.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Loop Foundry",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/truchet-tiles.mjs",
+      "comparison": false,
+      "showcase": "A patchwork of curved enamel tiles turns in waves. A bead of light tests the new circuit.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "islamic-geometric-pattern-inspired-construction",
@@ -2763,9 +2791,23 @@ export default [
     "family": "Technical drawing",
     "dimension": "Motion graphics",
     "motion": "Rotate a fading sector and illuminate targets nearest the beam.",
-    "edition": "Full collection",
+    "edition": "Free starter",
     "reference": null,
-    "use": "Exploration and sensing"
+    "use": "Exploration and sensing",
+    "demo": {
+      "title": "Return Signal",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/radar-sweep.mjs",
+      "comparison": false,
+      "showcase": "A scope scans three islands. Two passes pick out a moving return and a third lights a pair of rescue brackets.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "cad-dimension-walk",
@@ -3057,9 +3099,23 @@ export default [
     "family": "Retro and texture",
     "dimension": "Motion graphics",
     "motion": "Modulate dot sizes with a traveling band across a print grid.",
-    "edition": "Full collection",
+    "edition": "Free starter",
     "reference": null,
-    "use": "Print-inspired backgrounds"
+    "use": "Print-inspired backgrounds",
+    "demo": {
+      "title": "The Big Bite",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/halftone-field.mjs",
+      "comparison": false,
+      "showcase": "A field of oversize ink dots resolves into a red apple. A bite snaps out and three seeds tumble away.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "dither-gradient",

@@ -1,0 +1,14 @@
+{
+  "title": "Return Signal",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/radar-sweep.mjs",
+  "comparison": false,
+  "showcase": "A scope scans three islands. Two passes pick out a moving return and a third lights a pair of rescue brackets.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

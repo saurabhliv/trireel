@@ -1,0 +1,14 @@
+{
+  "title": "The Loop Foundry",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/truchet-tiles.mjs",
+  "comparison": false,
+  "showcase": "A patchwork of curved enamel tiles turns in waves. A bead of light tests the new circuit.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

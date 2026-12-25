@@ -292,7 +292,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Geneva drive | Turn continuous input into intermittent indexed output with visible dwell periods. | Full collection |
 | Cam and follower | Convert a rotating custom profile into the linear motion of a tracked contact point. | Full collection |
 | Four-bar linkage | Constrain connected bars to fixed lengths while the coupler traces its output path. | Full collection |
-| Piston and crankshaft | Map a rotating shaft into the reciprocating motion of linked pistons. | Full collection |
+| Piston and crankshaft | Map a rotating shaft into the reciprocating motion of linked pistons. | Free starter |
 | Robot arm pick and place | Interpolate joint configurations and keep grasped parts attached through each transfer. | Full collection |
 | Mechanical iris | Rotate overlapping blade pivots to vary an aperture while maintaining blade order. | Full collection |
 | Escapement mechanism | Advance a tooth wheel in timed increments using an oscillating locking lever. | Full collection |
@@ -303,7 +303,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 |---|---|---|
 | L-system border | Extend a branching grammar along an ornamental edge and vary it through controlled rules. | Full collection |
 | Voronoi cell growth | Seed and expand neighboring cells until their boundaries meet in a moving mosaic. | Full collection |
-| Truchet tiles | Rotate repeatable arc tiles to form long connected paths from a finite set of pieces. | Full collection |
+| Truchet tiles | Rotate repeatable arc tiles to form long connected paths from a finite set of pieces. | Free starter |
 | Islamic geometric pattern-inspired construction | Draw a geometric guide lattice and reveal original interlocking star-and-polygon shapes. | Full collection |
 | Jacquard weaving | Interlace moving warp and weft strands according to an editable pattern matrix. | Free starter |
 | Basket weave assembly | Bend wide strips over and under existing strands with visible physical spacing. | Full collection |
@@ -478,7 +478,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Annotated cutaway | Anatomy and components | Slide a clipping plane to reveal nested internal structure. | Full collection |
 | Timeline ruler | Chronology and edits | Track a playhead across a ruler and connect it to event markers. | Full collection |
 | Signal decoder | Digital signal explanations | Sample a step waveform on clock edges and reveal bits in order. | Full collection |
-| Radar sweep | Exploration and sensing | Rotate a fading sector and illuminate targets nearest the beam. | Full collection |
+| Radar sweep | Exploration and sensing | Rotate a fading sector and illuminate targets nearest the beam. | Free starter |
 | CAD dimension walk | Product specifications | Highlight edges and corresponding dimension guides in sequence. | Full collection |
 
 ### Editorial and collage
@@ -526,7 +526,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 |---|---|---|---|
 | Scanline terminal | Retro computing | Scroll a bright sweep and redraw short terminal lines beneath analog scanlines. | Full collection |
 | CRT bloom | Legacy interfaces | Pulse a soft luminous ellipse beneath offset colored text. | Full collection |
-| Halftone field | Print-inspired backgrounds | Modulate dot sizes with a traveling band across a print grid. | Full collection |
+| Halftone field | Print-inspired backgrounds | Modulate dot sizes with a traveling band across a print grid. | Free starter |
 | Dither gradient | Low-bit artwork | Move a stepped gradient through a repeating threshold matrix. | Full collection |
 | VHS tracking slip | Archival treatments | Offset selected horizontal slices during one brief tracking fault. | Full collection |
 | Film leader | Editorial transitions | Count down against a rotating reel sector and fixed registration lines. | Full collection |

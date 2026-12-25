@@ -1,0 +1,14 @@
+{
+  "title": "The Airsmith",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/piston-and-crankshaft.mjs",
+  "comparison": false,
+  "showcase": "A crank pumps a striped balloon full. With the last stroke it lifts free of its dock.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}
