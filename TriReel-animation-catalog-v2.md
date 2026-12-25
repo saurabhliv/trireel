@@ -69,7 +69,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 |---|---|---|
 | Watercolor wash | Carry transparent pigment outward through a wetness map, with pooling at drying edges. | Free starter |
 | Oil painting and impasto | Build opaque color in directional brush passes, then relight procedural ridges as the camera pans. | Full collection |
-| Ink wash painting | Vary darkness and edge bleed along pressure-driven, mostly monochrome strokes on absorbent paper. | Full collection |
+| Ink wash painting | Vary darkness and edge bleed along pressure-driven, mostly monochrome strokes on absorbent paper. | Free starter |
 | Gouache illustration | Block in matte opaque shapes, then drag visibly dry highlights across their edges. | Full collection |
 | Wet-on-wet marbling | Advect floating color around animated comb paths and pull the finished pattern onto paper. | Full collection |
 | Fresco mural | Expose matte pigment in successive plaster patches, with cracks and worn edges tracked to the wall. | Full collection |
@@ -150,7 +150,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Fairytale anime | Animate a gently drawn character against layered painted-looking scenery with restrained acting and drifting atmospheric details. | Full collection |
 | Cel animation | Composite separately colored character cels and fixed backgrounds using held drawings and replacement poses. | Full collection |
 | Rotoscope-inspired linework | Trace projected poses from an original procedural rig into subtly irregular per-frame contours. | Full collection |
-| Pixel-art character acting | Use discrete original pixel poses, stepped shading, and economical keyframe timing. | Full collection |
+| Pixel-art character acting | Use discrete original pixel poses, stepped shading, and economical keyframe timing. | Free starter |
 | Silhouette acting | Convey intent using only poses and clean negative space, with the camera held until the gesture reads. | Full collection |
 | Animated doodle character | Use loose, redrawn contours and exaggerated pose accents to make simple figures feel hand-drawn. | Full collection |
 
@@ -197,7 +197,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 
 | Entry | Distinct technique | Proposed edition |
 |---|---|---|
-| Multiplane scenic parallax | Separate foreground, midground, and background onto independently moving planes. | Full collection |
+| Multiplane scenic parallax | Separate foreground, midground, and background onto independently moving planes. | Free starter |
 | Cross-section storybook | Open a layered illustrated building to follow activity occurring across rooms. | Full collection |
 | Silhouette panorama | Pan across discrete skyline layers with scale cues and a continuously moving horizon. | Full collection |
 | Continuous line-of-action shot | Follow a single continuous screen-space motion that leads the viewer between staged subjects. | Full collection |
@@ -253,7 +253,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Stage fog crawl | Move layered low fog across a floor and thin it around heated or lit regions. | Full collection |
 | Storm front | Advance layered cloud structures, rain curtains, and occasional branching flashes across a landscape. | Full collection |
 | Cloudscape boil | Evolve nested cloud volumes slowly while drifting them past a shared sun direction. | Full collection |
-| Heat haze refraction | Distort background samples upward along a localized, moving temperature field. | Full collection |
+| Heat haze refraction | Distort background samples upward along a localized, moving temperature field. | Free starter |
 | Procedural flame | Advect and distort a bright tapering plume while sparks rise independently. | Full collection |
 | Underwater caustics | Project moving, intersecting bands of light across an underwater floor and objects. | Full collection |
 | Ice crystal growth | Extend branching crystals along repeatable local growth rules as frost spreads. | Free starter |
@@ -289,7 +289,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Entry | Distinct technique | Proposed edition |
 |---|---|---|
 | Gear train | Synchronize meshed gears using tooth counts to transfer speed and reverse directions. | Free starter |
-| Geneva drive | Turn continuous input into intermittent indexed output with visible dwell periods. | Full collection |
+| Geneva drive | Turn continuous input into intermittent indexed output with visible dwell periods. | Free starter |
 | Cam and follower | Convert a rotating custom profile into the linear motion of a tracked contact point. | Full collection |
 | Four-bar linkage | Constrain connected bars to fixed lengths while the coupler traces its output path. | Full collection |
 | Piston and crankshaft | Map a rotating shaft into the reciprocating motion of linked pistons. | Free starter |

@@ -37,8 +37,22 @@ export default [
     "family": "Painted media",
     "dimension": "2D",
     "motion": "Vary darkness and edge bleed along pressure-driven, mostly monochrome strokes on absorbent paper.",
-    "edition": "Full collection",
-    "reference": "Ink Wash"
+    "edition": "Free starter",
+    "reference": "Ink Wash",
+    "demo": {
+      "title": "Winter Bamboo",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/ink-wash-painting.mjs",
+      "comparison": false,
+      "showcase": "A wet brush lays down a winter perch. A sparrow lands and the branch bows.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "gouache-illustration",
@@ -606,8 +620,22 @@ export default [
     "family": "Character design and motion",
     "dimension": "2D",
     "motion": "Use discrete original pixel poses, stepped shading, and economical keyframe timing.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Signal Lost",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/pixel-art-character-acting.mjs",
+      "comparison": false,
+      "showcase": "A night operator taps a dead radio. A reply lights the room and both arms shoot up.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "silhouette-acting",
@@ -925,8 +953,22 @@ export default [
     "family": "Scene composition and camera",
     "dimension": "2D",
     "motion": "Separate foreground, midground, and background onto independently moving planes.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Through the Orchard",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/multiplane-scenic-parallax.mjs",
+      "comparison": false,
+      "showcase": "A red-coated traveller passes through an orchard. A cottage window lights between the trees.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "cross-section-storybook",
@@ -1249,8 +1291,22 @@ export default [
     "family": "Atmospheric effects",
     "dimension": "Hybrid",
     "motion": "Distort background samples upward along a localized, moving temperature field.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Desert Signal",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/heat-haze-refraction.mjs",
+      "comparison": false,
+      "showcase": "A red flag shimmers above a desert highway. A passing shadow stills the air and reveals the finish line.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "procedural-flame",
@@ -1508,8 +1564,22 @@ export default [
     "family": "Mechanisms and assembly",
     "dimension": "3D",
     "motion": "Turn continuous input into intermittent indexed output with visible dwell periods.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Slide Carousel",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/geneva-drive.mjs",
+      "comparison": false,
+      "showcase": "A continuously turning pin advances a four-slot wheel. Each stop brings a new lunar slide into the projector.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "cam-and-follower",

@@ -15,7 +15,7 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 |---|---|
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
-| Editable starter packages in source | 33 |
+| Editable starter packages in source | 38 |
 | Public paid previews | 6 |
 | Matching private packages | 6 |
 
@@ -163,3 +163,51 @@ Decoded: two low streams flare out before the high pairs rise through the arches
 **Second release check.** [Deployment](https://github.com/saurabhliv/trireel/actions/runs/51726939148) succeeded. Live gallery passed 300 snapshots. All four new players advanced and nine reverse seeks matched in each format. Seven new starters verified so far. No paid releases. The next three require the same public checks.
 
 **Capacity notes.** Nine of the ten films in this review went back through export, including one failed geometry check and one clipped payoff. Measured export speed alone cannot establish a higher daily target. Keep ten as the baseline until a full week of results can be reviewed.
+
+**Third release check.** [Deployment](https://github.com/saurabhliv/trireel/actions/runs/51727295033) succeeded. 330 live snapshots, nine repeat seeks per format on each new player and 56 matching production files. Ten new free and zero new paid IDs met the 25 December baseline.
+
+## 25 December 2026 | Stretch review
+
+Recovered the original 21 December local research HTML after the baseline release. Its 489 gallery entries are an inventory. Its viewing notes distinguish sampled frames from creator descriptions. The sampler's crosswalk reveal, the Kyoto layers, the walking filmmaker and the spare marble staging informed the following five selections from the slate. No source artwork was imported. All films are silent. Each linked recipe records the timeline, controls and technique reference. The two cuts share the scores below. Rates are native capture plus encode in landscape and portrait respectively, with the same export settings as above. Ten reverse seeks matched per cut.
+
+### [Winter Bamboo](../styles/ink-wash-painting/SKILL.md)
+
+Observed: the Met's bamboo example conveys wind through leaves. Watercolor wash spreads pigment across the paper. Here the brush width and ink dilution define individual tapered marks.
+
+Direction: a sparrow landing tests the bend of a branch more clearly than repeating a boat crossing. Reserve the vermilion disc for the landing silhouette.
+
+Decoded: removed a stationary beak at the wide edge before entry and extended the legs. The branch flexes on contact and stills. The outer leaves run off the narrow edge but the bird stays clear. 2 2 2 2 1 2 (11). 187.31 / 145.89 fps.
+
+### [Through the Orchard](../styles/multiplane-scenic-parallax/SKILL.md)
+
+Observed: the museum guide separates depth planes. Paper Bridge instead hinges cut pieces. The Kyoto sample uses close foliage to make the layers obvious.
+
+Direction: choose the walking traveller over a stationary street scene so near trees can overtake the subject as the distant cottage approaches.
+
+Decoded: shifted tree spacing after a trunk obscured the lit window. The red coat disappears briefly behind moving trunks and returns at the door. The gait reads more as a glide at the start. 2 2 2 1 2 2 (11). 183.43 / 227.05 fps.
+
+### [Signal Lost](../styles/pixel-art-character-acting/SKILL.md)
+
+Observed: Adobe describes using a restricted palette for tone. Unlike clay stop motion this uses grid-snapped shading and deliberately held limb poses.
+
+Direction: the radio operator can express a reversal with two arm poses. A walking figure would prioritise the gait over the reaction.
+
+Decoded: separated the waiting hand from the taps. The red lamp changes to mint before the jump. The two waiting beats are similar, but the raised arms and meter read together. 2 2 2 2 1 2 (11). 511.33 / 553.13 fps.
+
+### [Desert Signal](../styles/heat-haze-refraction/SKILL.md)
+
+Observed: Atmospheric Optics describes hot-road mirages. The illustration samples displaced strips of the distant scene. The grating dial instead superposes physical line patterns.
+
+Direction: keep a rigid striped post close to camera. A harbour alternative would make the shimmer look like ordinary waves. The rate of cooling is exaggerated.
+
+Decoded: extended road and post to the portrait edge. The flag and checks bend while the post stays straight. Shade travels up the road before the checks settle. The middle ripple cycles repeat. 2 2 2 2 1 2 (11). 150.08 / 193.81 fps.
+
+### [The Slide Carousel](../styles/geneva-drive/SKILL.md)
+
+Observed: NPTEL describes a rotating pin entering successive slots. Gear train transfers motion continuously. Here the marked follower rests between quarter turns.
+
+Direction: replace a continuous dawn dial with separate moon slides so a paused output has a visible purpose. The drawing omits the locking cam and simplifies the projector.
+
+Decoded: the pin drives three steps, the shutter covers each change and the full moon stays visible while the pin travels on. The small slide marker needs more attention than the moon. 2 2 1 2 2 2 (11). 301.60 / 355.21 fps.
+
+Four of these five required a second export. Local browser launch was blocked by macOS process permissions. Require the workflow browser gate and live checks before adding the five IDs. Keep the daily baseline at ten.

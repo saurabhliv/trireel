@@ -1,3 +1,8 @@
+import {genevadrive} from "./geneva-drive.mjs";
+import {heathazerefraction} from "./heat-haze-refraction.mjs";
+import {pixelartcharacteracting} from "./pixel-art-character-acting.mjs";
+import {multiplanescenicparallax} from "./multiplane-scenic-parallax.mjs";
+import {inkwashpainting} from "./ink-wash-painting.mjs";
 import {fountainspray} from "./fountain-spray.mjs";
 import {moirgrating} from "./moir-grating.mjs";
 import {voronoicellgrowth} from "./voronoi-cell-growth.mjs";
@@ -23,6 +28,11 @@ import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
 
 export const scenes = {
+  "geneva-drive":genevadrive,
+  "heat-haze-refraction":heathazerefraction,
+  "pixel-art-character-acting":pixelartcharacteracting,
+  "multiplane-scenic-parallax":multiplanescenicparallax,
+  "ink-wash-painting":inkwashpainting,
   "fountain-spray":fountainspray,
   "moir-grating":moirgrating,
   "voronoi-cell-growth":voronoicellgrowth,

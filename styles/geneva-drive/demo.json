@@ -1,0 +1,14 @@
+{
+  "title": "The Slide Carousel",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/geneva-drive.mjs",
+  "comparison": false,
+  "showcase": "A continuously turning pin advances a four-slot wheel. Each stop brings a new lunar slide into the projector.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

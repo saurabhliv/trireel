@@ -1,0 +1,14 @@
+{
+  "title": "Signal Lost",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/pixel-art-character-acting.mjs",
+  "comparison": false,
+  "showcase": "A night operator taps a dead radio. A reply lights the room and both arms shoot up.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

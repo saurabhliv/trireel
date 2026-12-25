@@ -6,6 +6,11 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "geneva-drive": ('The Slide Carousel', 9.3, 'geneva-drive.mjs', 'Keep pin radius equal to centre spacing times sine of 45 degrees. Only transfer angle during engagement.'),
+    "heat-haze-refraction": ('Desert Signal', 9.3, 'heat-haze-refraction.mjs', 'Set the displacement amplitude by height. Keep the roadside marker outside the distorted layer.'),
+    "pixel-art-character-acting": ('Signal Lost', 9.3, 'pixel-art-character-acting.mjs', 'Work on the integer grid. Change arm endpoints on held exposures and time the eyes to the receiver lamp.'),
+    "multiplane-scenic-parallax": ('Through the Orchard', 9.3, 'multiplane-scenic-parallax.mjs', 'Set a different travel distance for each layer. Time the foreground crossing before the traveller reaches the door.'),
+    "ink-wash-painting": ('Winter Bamboo', 9.3, 'ink-wash-painting.mjs', 'Vary pressure with the width envelope and dilute the outer strokes. Keep the feet on the moving perch.'),
     "fountain-spray": ('Courtyard Encore', 9.3, 'fountain-spray.mjs', 'Derive each droplet from launch time, horizontal velocity and vertical acceleration. Stagger paired launches and align impacts with the pool.'),
     "moir-grating": ('The Tide Dial', 9.3, 'moir-grating.mjs', 'Set the equal line pitches, rotate the upper disc and control the relative offset. Keep the phone sample pitch above two pixels.'),
     "voronoi-cell-growth": ('The Pomegranate Vault', 9.3, 'voronoi-cell-growth.mjs', 'Move the seed sites inside the fruit circle. Intersect every cell with its neighbours’ nearer half-planes. Keep growth fronts centred on each site.'),
@@ -41,6 +46,11 @@ DEMOS = {
     "iris-aperture": ("Night to day", 7.8, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "geneva-drive": 'A continuously turning pin advances a four-slot wheel. Each stop brings a new lunar slide into the projector.',
+    "heat-haze-refraction": 'A red flag shimmers above a desert highway. A passing shadow stills the air and reveals the finish line.',
+    "pixel-art-character-acting": 'A night operator taps a dead radio. A reply lights the room and both arms shoot up.',
+    "multiplane-scenic-parallax": 'A red-coated traveller passes through an orchard. A cottage window lights between the trees.',
+    "ink-wash-painting": 'A wet brush lays down a winter perch. A sparrow lands and the branch bows.',
     "fountain-spray": 'A single courtyard nozzle sends paired arcs over a tiled pool. A golden centre jet crowns the fan.',
     "moir-grating": 'Two finely ruled screens slip across one another. Broad bands sweep the dial and narrow to a single bright channel.',
     "voronoi-cell-growth": 'Ruby seeds swell inside a split rind. Facets form wherever neighbouring jewels meet.',
@@ -76,6 +86,11 @@ SHOWCASES = {
     'iris-aperture': 'A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.',
 }
 TECHNIQUE_NOTES = {
+    "geneva-drive": ('Show three pin passes and the pauses between them. Hold the full moon from 8.5 s.', '[Indexing mechanisms, NPTEL](https://archive.nptel.ac.in/content/storage2/courses/112103174/module4/lec5/2.html). Original procedural illustration, seed 251225.'),
+    "heat-haze-refraction": ('Show the wavering flag to 5 s. Sweep shade across the asphalt and resolve the checks by 8 s.', '[Death Valley Mirage, Atmospheric Optics](https://www.atoptics.co.uk/blog/death-valley-mirage-opod/). Original procedural illustration, seed 251225.'),
+    "pixel-art-character-acting": ('Wait for a signal to 2 s. Tap twice, pause, then react to the restored signal at 6 s. Hold the cheer by 8.5 s.', '[Pixel art colour palette and shading, Adobe](https://www.adobe.com/uk/products/firefly/discover/pixel-art-colour-palette.html). Original procedural illustration, seed 251225.'),
+    "multiplane-scenic-parallax": ('Track through the orchard to 7.7 s. Light the house and hold the arrival by 8.6 s.', '[Multiplane guide, Walt Disney Family Museum](https://www.waltdisney.org/sites/default/files/MultiplaneGuideCurriculumPacket_Final.pdf#page=4). Original procedural illustration, seed 251225.'),
+    "ink-wash-painting": ('Paint the stalks and leaves by 5 s. Land at 6.6 s and settle the branch by 8.6 s.', '[Bamboo in the Wind, Metropolitan Museum](https://www.metmuseum.org/art/collection/search/78108). Original procedural illustration, seed 251225.'),
     "fountain-spray": ('Open on the first pair. Expand the fan in stages to 5 s. Lift a brighter centre jet, then sustain the full display from 8 s.', '[Projectile Velocity Components, The Physics Classroom](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Vectors-and-Projectiles/Projectile-Velocity-Components/Lecture-Notes/LessonNotes.pdf?lang=en-US). Stylised ballistic jets. Original procedural art, seed 2512.'),
     "moir-grating": ('Swing the upper grating across the fixed layer to 4 s. Approach alignment slowly and lock the dial at 8.4 s.', '[Moiré Patterns Table, Exploratorium](https://annex.exploratorium.edu/xref/exhibits/moire_patterns_table.html). Original ruled discs. Original procedural art, seed 2512.'),
     "voronoi-cell-growth": ('Open on scattered seeds, grow until neighbours meet at 2 to 6 s, pass a glint across the packed cells and settle by 8.6 s.', '[Voronoi Diagram, MathWorld](https://mathworld.wolfram.com/VoronoiDiagram.html). Artistic fruit section. Original procedural art, seed 2512.'),
@@ -163,7 +178,7 @@ def bootstrap():
                         "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
         if id in TECHNIQUE_NOTES:
             timeline, reference = TECHNIQUE_NOTES[id]
-            reviewed = "25 December 2026" if id in ('voronoi-cell-growth', 'moir-grating', 'fountain-spray', 'radar-sweep','truchet-tiles','piston-and-crankshaft','halftone-field','kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
+            reviewed = "25 December 2026" if id in ('ink-wash-painting', 'multiplane-scenic-parallax', 'pixel-art-character-acting', 'heat-haze-refraction', 'geneva-drive', 'voronoi-cell-growth', 'moir-grating', 'fountain-spray', 'radar-sweep','truchet-tiles','piston-and-crankshaft','halftone-field','kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
             origin = f"Material or mechanism reference: {reference} Reviewed {reviewed}."
         if id == "paper-cut-out-puppets":
             timeline = "Carry the slat to the gap by 4 s, seat and release it by 5.8 s, then cross from 6 to 9.3 s and hold."

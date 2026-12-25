@@ -1,0 +1,14 @@
+{
+  "title": "Through the Orchard",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/multiplane-scenic-parallax.mjs",
+  "comparison": false,
+  "showcase": "A red-coated traveller passes through an orchard. A cottage window lights between the trees.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}
