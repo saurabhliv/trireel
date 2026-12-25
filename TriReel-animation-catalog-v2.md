@@ -302,7 +302,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Entry | Distinct technique | Proposed edition |
 |---|---|---|
 | L-system border | Extend a branching grammar along an ornamental edge and vary it through controlled rules. | Full collection |
-| Voronoi cell growth | Seed and expand neighboring cells until their boundaries meet in a moving mosaic. | Full collection |
+| Voronoi cell growth | Seed and expand neighboring cells until their boundaries meet in a moving mosaic. | Free starter |
 | Truchet tiles | Rotate repeatable arc tiles to form long connected paths from a finite set of pieces. | Free starter |
 | Islamic geometric pattern-inspired construction | Draw a geometric guide lattice and reveal original interlocking star-and-polygon shapes. | Full collection |
 | Jacquard weaving | Interlace moving warp and weft strands according to an editable pattern matrix. | Free starter |
@@ -422,7 +422,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 |---|---|---|---|
 | Orbital clock | Motion loops and rhythms | Orbit differently sized points on concentric tracks at distinct angular rates. | Full collection |
 | Spirograph | Generative draws and title backgrounds | Draw a rolling-circle curve using two counter-rotating vectors. | Free starter |
-| Moiré grating | Optical interference | Rotate one spatial grating above a stationary grating. | Full collection |
+| Moiré grating | Optical interference | Rotate one spatial grating above a stationary grating. | Free starter |
 | Breathing polygons | Abstract cycles | Change the radius and angle of multiple nested regular polygons. | Full collection |
 | Lissajous trace | Signals and harmonics | Trace orthogonal sine waves with unequal frequencies. | Full collection |
 | Shape tessellation | Systems and repeating motifs | Rotate cells independently on a regular tile grid. | Full collection |
@@ -434,7 +434,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Style | Best used for | Distinct motion | Proposed edition |
 |---|---|---|---|
 | Comet trails | Speed and motion accents | Move fixed-seed particles along wrapped paths with tapered tails. | Free starter |
-| Fountain spray | Energy and celebration | Recycle ballistic arcs through a common floor origin. | Full collection |
+| Fountain spray | Energy and celebration | Recycle ballistic arcs through a common floor origin. | Free starter |
 | Confetti tumbler | Milestones and releases | Drop spinning flat pieces with a slow sideways drift. | Full collection |
 | Magnetic gathering | Logos and convergence | Pull a dispersed cloud into a clearly bounded target ring. | Full collection |
 | Firefly field | Soft backgrounds and nature | Drift small lights with independent oscillations and blinking phases. | Full collection |

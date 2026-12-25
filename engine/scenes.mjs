@@ -1,3 +1,6 @@
+import {fountainspray} from "./fountain-spray.mjs";
+import {moirgrating} from "./moir-grating.mjs";
+import {voronoicellgrowth} from "./voronoi-cell-growth.mjs";
 import {halftonefield} from "./halftone-field.mjs";
 import {pistonandcrankshaft} from "./piston-and-crankshaft.mjs";
 import {truchettiles} from "./truchet-tiles.mjs";
@@ -20,6 +23,9 @@ import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
 
 export const scenes = {
+  "fountain-spray":fountainspray,
+  "moir-grating":moirgrating,
+  "voronoi-cell-growth":voronoicellgrowth,
   "halftone-field":halftonefield,
   "piston-and-crankshaft":pistonandcrankshaft,
   "truchet-tiles":truchettiles,

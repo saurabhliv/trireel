@@ -6,6 +6,9 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "fountain-spray": ('Courtyard Encore', 9.3, 'fountain-spray.mjs', 'Derive each droplet from launch time, horizontal velocity and vertical acceleration. Stagger paired launches and align impacts with the pool.'),
+    "moir-grating": ('The Tide Dial', 9.3, 'moir-grating.mjs', 'Set the equal line pitches, rotate the upper disc and control the relative offset. Keep the phone sample pitch above two pixels.'),
+    "voronoi-cell-growth": ('The Pomegranate Vault', 9.3, 'voronoi-cell-growth.mjs', 'Move the seed sites inside the fruit circle. Intersect every cell with its neighbours’ nearer half-planes. Keep growth fronts centred on each site.'),
     "halftone-field": ('The Big Bite', 9.3, 'halftone-field.mjs', 'Change the silhouette sampling functions. Keep centres fixed and use dot radius for tone. Sweep exposure diagonally across the grid.'),
     "piston-and-crankshaft": ('The Airsmith', 9.3, 'piston-and-crankshaft.mjs', 'Set the throw and rod length. Preserve the distance between the eccentric pin and piston wrist. Accumulate air on upward strokes only.'),
     "truchet-tiles": ('The Loop Foundry', 9.3, 'truchet-tiles.mjs', 'Orient opposite corner arcs in each tile. Keep the four central joins tangent. Route the light on their common circle.'),
@@ -38,6 +41,9 @@ DEMOS = {
     "iris-aperture": ("Night to day", 7.8, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "fountain-spray": 'A single courtyard nozzle sends paired arcs over a tiled pool. A golden centre jet crowns the fan.',
+    "moir-grating": 'Two finely ruled screens slip across one another. Broad bands sweep the dial and narrow to a single bright channel.',
+    "voronoi-cell-growth": 'Ruby seeds swell inside a split rind. Facets form wherever neighbouring jewels meet.',
     "halftone-field": 'A field of oversize ink dots resolves into a red apple. A bite snaps out and three seeds tumble away.',
     "piston-and-crankshaft": 'A crank pumps a striped balloon full. With the last stroke it lifts free of its dock.',
     "truchet-tiles": 'A patchwork of curved enamel tiles turns in waves. A bead of light tests the new circuit.',
@@ -70,6 +76,9 @@ SHOWCASES = {
     'iris-aperture': 'A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.',
 }
 TECHNIQUE_NOTES = {
+    "fountain-spray": ('Open on the first pair. Expand the fan in stages to 5 s. Lift a brighter centre jet, then sustain the full display from 8 s.', '[Projectile Velocity Components, The Physics Classroom](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Vectors-and-Projectiles/Projectile-Velocity-Components/Lecture-Notes/LessonNotes.pdf?lang=en-US). Stylised ballistic jets. Original procedural art, seed 2512.'),
+    "moir-grating": ('Swing the upper grating across the fixed layer to 4 s. Approach alignment slowly and lock the dial at 8.4 s.', '[Moiré Patterns Table, Exploratorium](https://annex.exploratorium.edu/xref/exhibits/moire_patterns_table.html). Original ruled discs. Original procedural art, seed 2512.'),
+    "voronoi-cell-growth": ('Open on scattered seeds, grow until neighbours meet at 2 to 6 s, pass a glint across the packed cells and settle by 8.6 s.', '[Voronoi Diagram, MathWorld](https://mathworld.wolfram.com/VoronoiDiagram.html). Artistic fruit section. Original procedural art, seed 2512.'),
     "halftone-field": ('Pull back from the dots by 3 s. Finish printing at 5.6 s. Take the bite at 6 s and settle the seeds by 8.3 s.', '[Otto Kraft, through a halftone screen, The Met](https://www.metmuseum.org/art/collection/search/265373). Original fruit screen. Original procedural art, seed 2512.'),
     "piston-and-crankshaft": ('Pump to 6.4 s, release the balloon and widen to the skyline by 8.7 s. Hold the ascent.', '[Lubrication System, NASA Glenn](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lubrication-system/). Illustrative hand pump, fictional balloon. Original procedural art, seed 2512.'),
     "truchet-tiles": ('Turn the outer courses first. Lock the central quartet by 5.2 s. Send light around the joined path and hold from 8.3 s.', '[Truchet Tiling, MathWorld](https://mathworld.wolfram.com/TruchetTiling.html). Original arc arrangement. Original procedural art, seed 2512.'),
@@ -154,7 +163,7 @@ def bootstrap():
                         "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
         if id in TECHNIQUE_NOTES:
             timeline, reference = TECHNIQUE_NOTES[id]
-            reviewed = "25 December 2026" if id in ('radar-sweep','truchet-tiles','piston-and-crankshaft','halftone-field','kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
+            reviewed = "25 December 2026" if id in ('voronoi-cell-growth', 'moir-grating', 'fountain-spray', 'radar-sweep','truchet-tiles','piston-and-crankshaft','halftone-field','kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
             origin = f"Material or mechanism reference: {reference} Reviewed {reviewed}."
         if id == "paper-cut-out-puppets":
             timeline = "Carry the slat to the gap by 4 s, seat and release it by 5.8 s, then cross from 6 to 9.3 s and hold."

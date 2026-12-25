@@ -1,0 +1,14 @@
+{
+  "title": "The Pomegranate Vault",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/voronoi-cell-growth.mjs",
+  "comparison": false,
+  "showcase": "Ruby seeds swell inside a split rind. Facets form wherever neighbouring jewels meet.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

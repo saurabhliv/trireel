@@ -1594,8 +1594,22 @@ export default [
     "family": "Procedural patterns and textiles",
     "dimension": "Hybrid",
     "motion": "Seed and expand neighboring cells until their boundaries meet in a moving mosaic.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Pomegranate Vault",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/voronoi-cell-growth.mjs",
+      "comparison": false,
+      "showcase": "Ruby seeds swell inside a split rind. Facets form wherever neighbouring jewels meet.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "truchet-tiles",
@@ -2375,9 +2389,23 @@ export default [
     "family": "Geometry and optical loops",
     "dimension": "Motion graphics",
     "motion": "Rotate one spatial grating above a stationary grating.",
-    "edition": "Full collection",
+    "edition": "Free starter",
     "reference": null,
-    "use": "Optical interference"
+    "use": "Optical interference",
+    "demo": {
+      "title": "The Tide Dial",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/moir-grating.mjs",
+      "comparison": false,
+      "showcase": "Two finely ruled screens slip across one another. Broad bands sweep the dial and narrow to a single bright channel.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "breathing-polygons",
@@ -2459,9 +2487,23 @@ export default [
     "family": "Particles",
     "dimension": "Motion graphics",
     "motion": "Recycle ballistic arcs through a common floor origin.",
-    "edition": "Full collection",
+    "edition": "Free starter",
     "reference": null,
-    "use": "Energy and celebration"
+    "use": "Energy and celebration",
+    "demo": {
+      "title": "Courtyard Encore",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/fountain-spray.mjs",
+      "comparison": false,
+      "showcase": "A single courtyard nozzle sends paired arcs over a tiled pool. A golden centre jet crowns the fan.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "confetti-tumbler",

@@ -15,7 +15,7 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 |---|---|
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
-| Editable starter packages in source | 30 |
+| Editable starter packages in source | 33 |
 | Public paid previews | 6 |
 | Matching private packages | 6 |
 
@@ -135,3 +135,31 @@ Reference observation: the Met catalogues Kraft's screened face. The grid here v
 Direction: use the apple from the planting premise instead of a face. Removing a bite gives the screen a second action at a readable scale.
 
 Decoded: enlarged the opening dots, deepened the originally straight bite and separated the three seeds. The leaf resolves before the dark diagonal finishes. The seeds leave the gap and settle below the fruit. First second is deliberately abstract. L/P 1 2 2 2 2 2 (11). Rates 106.95 / 109.12.
+
+### [The Pomegranate Vault](../styles/voronoi-cell-growth/SKILL.md)
+
+Reference observation: MathWorld assigns each location to the nearest site. Unlike the fixed panes in Stained glass, moving a seed rebuilds every affected bisector.
+
+Direction: a shared apple would leave most of the section vacant. A cut pomegranate lets the viewer follow the change from free circles to a packed ruby mosaic. This is an illustration of the partition, not a botanical growth model.
+
+Decoded: two seeds disappeared in the first render. Skipped self-comparison in polygon clipping, added a minimum vertex check and widened the opening to retain the crown. All 48 cells now form. Growth works outwards and the light crosses the facets before the hold. The outer seeds are small at first. L/P 2 2 1 2 2 2 (11). Rates 75.31 / 91.03.
+
+### [The Tide Dial](../styles/moir-grating/SKILL.md)
+
+Reference observation: the Exploratorium describes how small displacements produce large pattern changes. Halftone field varies dot area. These gratings retain constant widths as the angle changes.
+
+Direction: a plain alignment test makes the bands easy to count. The shared sunrise gives the bands a reason to part and a horizon against which to read their motion.
+
+Decoded: eased back the initial crop to keep the dial markers in view. Dark bands multiply, then open across the water. The final sun is clear through the aligned centre. The fine wave strokes nearly disappear under the dense grating at maximum angle. L/P 2 2 1 2 2 2 (11). Rates 64.79 / 70.69.
+
+### [Courtyard Encore](../styles/fountain-spray/SKILL.md)
+
+Reference observation: The Physics Classroom separates constant horizontal velocity from vertical acceleration. Comet trails samples a prescribed flight curve. Here launch speed, gravity and pool level determine the flight and landing of each drop.
+
+Direction: a second pumping machine could explain pressure but would compete with the streams. An arcade gives the jets a height reference and frames the gold finale.
+
+Decoded: two low streams flare out before the high pairs rise through the arches. The centre changes colour and reaches past the roof. The fan sustains through the credit. The fastest drops merge visually at the nozzle. Assigned each drop its spread before the visibility test to stabilise the emerging streams. L/P 2 2 2 1 2 2 (11). Rates 87.06 / 84.10.
+
+**Second release check.** [Deployment](https://github.com/saurabhliv/trireel/actions/runs/51726939148) succeeded. Live gallery passed 300 snapshots. All four new players advanced and nine reverse seeks matched in each format. Seven new starters verified so far. No paid releases. The next three require the same public checks.
+
+**Capacity notes.** Nine of the ten films in this review went back through export, including one failed geometry check and one clipped payoff. Measured export speed alone cannot establish a higher daily target. Keep ten as the baseline until a full week of results can be reviewed.
