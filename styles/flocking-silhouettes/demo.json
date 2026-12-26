@@ -1,0 +1,14 @@
+{
+  "title": "The Crossing Wind",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/flocking-silhouettes.mjs",
+  "comparison": false,
+  "showcase": "A loose flock parts over the ridge and rises into a single flying V.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

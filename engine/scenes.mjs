@@ -1,3 +1,10 @@
+import {voxelassembly} from "./voxel-assembly.mjs";
+import {wireframeglobe} from "./wireframe-globe.mjs";
+import {lsystemborder} from "./l-system-border.mjs";
+import {flockingsilhouettes} from "./flocking-silhouettes.mjs";
+import {anamorphicviewpointreveal} from "./anamorphic-viewpoint-reveal.mjs";
+import {embroiderystitches} from "./embroidery-stitches.mjs";
+import {robotarmpickandplace} from "./robot-arm-pick-and-place.mjs";
 import {fallingdominoes} from "./falling-dominoes.mjs";
 import {prismsplit} from "./prism-split.mjs";
 import {oscilloscopexydrawing} from "./oscilloscope-xy-drawing.mjs";
@@ -33,6 +40,13 @@ import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
 
 export const scenes = {
+  "voxel-assembly":voxelassembly,
+  "wireframe-globe":wireframeglobe,
+  "l-system-border":lsystemborder,
+  "flocking-silhouettes":flockingsilhouettes,
+  "anamorphic-viewpoint-reveal":anamorphicviewpointreveal,
+  "embroidery-stitches":embroiderystitches,
+  "robot-arm-pick-and-place":robotarmpickandplace,
   "falling-dominoes":fallingdominoes,
   "prism-split":prismsplit,
   "oscilloscope-xy-drawing":oscilloscopexydrawing,

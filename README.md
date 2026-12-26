@@ -6,7 +6,7 @@ TriReel is a library for code-rendered video and procedural 2D and 3D animation.
 
 ## A collection of 500+ animation styles
 
-**In development.** The upcoming TriReel collection spans hand-drawn 2D, cinematic 3D, motion graphics, and tactile styles such as printmaking and shadow puppetry. Every style will have a film you can watch before choosing a look. The free starter is growing to **50 editable styles**.
+**In development.** The upcoming TriReel collection spans hand-drawn 2D, cinematic 3D, motion graphics, and tactile styles such as printmaking and shadow puppetry. Every style will have a film you can watch before choosing a look. The free starter includes **50 editable styles**.
 
 [Get updates on the 500+ style collection](https://saurabhliv.github.io/trireel/#updates) · [Explore the demos available today](https://saurabhliv.github.io/trireel/#library)
 
@@ -21,7 +21,7 @@ TriReel is a library for code-rendered video and procedural 2D and 3D animation.
 
 - **Bring your model.** Use GPT, Claude, Gemini, or a local coding model. Give it the [TriReel film skill](skills/make-film/SKILL.md) and a style recipe to start.
 - **Make targeted revisions.** Keep the same scene and assets while changing a shot, a pose, or the duration of a beat. Render the result in landscape or portrait.
-- **Start from a working example.** The public library includes 43 editable starter styles and six collection previews. The starter source is Apache-2.0 with a [credit request for finished films](docs/editions.md).
+- **Start from a working example.** The public library includes 50 editable starter styles and six collection previews. The starter source is Apache-2.0 with a [credit request for finished films](docs/editions.md).
 
 [Open the offline gallery](preview.html)
 

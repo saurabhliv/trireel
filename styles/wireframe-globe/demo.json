@@ -1,0 +1,14 @@
+{
+  "title": "Find the Beacon",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/wireframe-globe.mjs",
+  "comparison": false,
+  "showcase": "A tilted navigation grid spins until its amber coordinates meet the sight.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

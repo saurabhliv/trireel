@@ -571,8 +571,22 @@ export default [
     "family": "Tactile animation and miniatures",
     "dimension": "Hybrid",
     "motion": "Build visible loops one by one along a fabric-backed path with thread tension and shadow.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "A Knot for You",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/embroidery-stitches.mjs",
+      "comparison": false,
+      "showcase": "One bright needle tightens coral chain stitches around a heart and seals it with a bow.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "yarn-stop-motion",
@@ -1656,8 +1670,22 @@ export default [
     "family": "Mechanisms and assembly",
     "dimension": "3D",
     "motion": "Interpolate joint configurations and keep grasped parts attached through each transfer.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Second Charge",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/robot-arm-pick-and-place.mjs",
+      "comparison": false,
+      "showcase": "A twin-link loader carries two cells to a charging bay. Five lamps confirm the connection.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "mechanical-iris",
@@ -1683,8 +1711,22 @@ export default [
     "family": "Procedural patterns and textiles",
     "dimension": "Hybrid",
     "motion": "Extend a branching grammar along an ornamental edge and vary it through controlled rules.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Pollinator’s Frame",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/l-system-border.mjs",
+      "comparison": false,
+      "showcase": "A bee follows twin branching borders to the heart of a flower.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "voronoi-cell-growth",
@@ -2135,8 +2177,22 @@ export default [
     "family": "Interactive and mixed-dimensional motion",
     "dimension": "Hybrid",
     "motion": "Arrange independent objects so an image resolves at one marked viewpoint.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Fox in the Gap",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/anamorphic-viewpoint-reveal.mjs",
+      "comparison": false,
+      "showcase": "Shards of amber and cream converge into a fox when the camera reaches its mark.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "forced-perspective-room",
@@ -2707,9 +2763,23 @@ export default [
     "family": "Projection and dimensional motion",
     "dimension": "Motion graphics",
     "motion": "Rotate latitude and longitude curves through a shared projection.",
-    "edition": "Full collection",
+    "edition": "Free starter",
     "reference": null,
-    "use": "Geography and global systems"
+    "use": "Geography and global systems",
+    "demo": {
+      "title": "Find the Beacon",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/wireframe-globe.mjs",
+      "comparison": false,
+      "showcase": "A tilted navigation grid spins until its amber coordinates meet the sight.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "orbiting-satellites",
@@ -2727,9 +2797,23 @@ export default [
     "family": "Projection and dimensional motion",
     "dimension": "Motion graphics",
     "motion": "Stack isometric cells in a staggered, layer-first order.",
-    "edition": "Full collection",
+    "edition": "Free starter",
     "reference": null,
-    "use": "Manufacturing and abstract builds"
+    "use": "Manufacturing and abstract builds",
+    "demo": {
+      "title": "Keep the Light",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/voxel-assembly.mjs",
+      "comparison": false,
+      "showcase": "Courses of stone fly into a stepped tower. Its lantern opens a path over the sea.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "tunnel-flythrough",
@@ -3099,9 +3183,23 @@ export default [
     "family": "Organic and simulation",
     "dimension": "Motion graphics",
     "motion": "Move stylized birds on seeded paths with heading-aligned wings.",
-    "edition": "Full collection",
+    "edition": "Free starter",
     "reference": null,
-    "use": "Collective motion"
+    "use": "Collective motion",
+    "demo": {
+      "title": "The Crossing Wind",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/flocking-silhouettes.mjs",
+      "comparison": false,
+      "showcase": "A loose flock parts over the ridge and rises into a single flying V.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "falling-dominoes",

@@ -15,7 +15,7 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 |---|---|
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
-| Editable starter packages in source | 43 |
+| Editable starter packages in source | 50 |
 | Public paid previews | 6 |
 | Matching private packages | 6 |
 
@@ -214,9 +214,9 @@ Four of these five required a second export. Local browser launch was blocked by
 
 ## 26 December 2026 | Verification ledger, India dates
 
-Gear train and Planetary terminator belong to 24 December (2 free, 0 paid). On 25 December ten free passed before the stretch release. Five more appeared on Pages in [5f2564a](https://github.com/saurabhliv/trireel/commit/5f2564a3e2bddb3cfedae743584c0585cf3fae44). The last recorded check for these five was pending, so this ledger distinguishes 15 published on the 25th from the date of confirmed playback. No IDs added on the 26th at opening.
+Gear train and Planetary terminator belong to 24 December (2 free, 0 paid). On 25 December ten free passed before the stretch release. Five more appeared on Pages in [5f2564a](https://github.com/saurabhliv/trireel/commit/5f2564a3e2bddb3cfedae743584c0585cf3fae44). The separate [live QA run](https://github.com/saurabhliv/trireel/actions/runs/51806535500) completed successfully on the 25th, closing the pending main-branch note. Verified 15 free and 0 paid on 25 December. No IDs added on the 26th at opening.
 
-On 26 December all five passed gallery playback and nine reverse seeks in each aspect. The opening live catalog and portable preview matched, with 380 gallery snapshots. Re-encoded ten cuts, decoded 240 frames each and inspected eight samples per cut. The sparrow clears the leaves, the traveller reaches the light, the operator celebrates reception, the flag stabilises and the moon resolves in three steps. Prior scores stand. These are five carryover verifications, counted once. All six private package tests passed. All twelve existing paid videos matched and advanced.
+On 26 December all five passed gallery playback and nine reverse seeks in each aspect. The opening live catalog and portable preview matched, with 380 gallery snapshots. Re-encoded ten cuts, decoded 240 frames each and inspected eight samples per cut. The sparrow clears the leaves, the traveller reaches the light, the operator celebrates reception, the flag stabilises and the moon resolves in three steps. Prior scores stand. These five rechecks add zero to the 26 December tally. All six private package tests passed. All twelve existing paid videos matched and advanced.
 
 The research HTML was absent from this checkout and both branches. Use the 21 December observations preserved above, the catalog and the individual references in each recipe. Take the Kyoto foreground separation and the spare marble staging as alternatives. Keep each silhouette clear when the mechanism needs attention. No borrowed artwork. Baseline ten, stretch fifteen. A prior shortfall and nine revisions among yesterday's first ten give no basis for increasing it.
 
@@ -235,3 +235,35 @@ Both cuts use the same score in hook, art direction, hierarchy, motion, edit, pa
 | [Lock at Three](../styles/oscilloscope-xy-drawing/SKILL.md) | The opening hook is abstract. The second dial rounds out the ellipse. Three lamps coincide with a steady crossed trace while the tip keeps moving. | 1 2 2 2 2 2 = 11 | 59.24 / 48.45 |
 | [Spectrum Receiver](../styles/prism-split/SKILL.md) | The beam is already travelling. Successive sockets fire, then the seven petals open. Rays overlap inside the prism and separate at exit. The seven beats are evenly spaced. | 2 2 2 2 1 2 = 11 | 57.63 / 78.47 |
 | [Prize Run](../styles/falling-dominoes/SKILL.md) | Reframed the leading ball, adjusted the trigger and extended the stage past the portrait edge. The final tile lands on red and the prize bounces into clear space. Middle falls repeat. | 2 2 2 2 1 2 = 11 | 85.04 / 57.16 |
+
+[First release](https://github.com/saurabhliv/trireel/actions/runs/51899247986) passed. Verified 430 live gallery snapshots, five moving public cards in both ratios, nine stable reverse seeks per cut and 31 matching deployed files. Five new free IDs, zero paid, five short at this stage.
+
+### Final seven starter candidates
+
+Read the linked references in each recipe on 26 December. Same review and export settings as above.
+
+| Film | Reference observation and closest comparison | Direction assumption |
+|---|---|---|
+| [Second Charge](../styles/robot-arm-pick-and-place/SKILL.md) | The Stony Brook two-link example solves a pose for a target. The crank constrains one slider. This wrist can place a load in two dimensions. | Packing two cells gives a clear empty return. A second cuckoo would obscure the grip. |
+| [A Knot for You](../styles/embroidery-stitches/SKILL.md) | The Arizona textile archive describes a retained loop. The Jacquard owl changes warp selection by row. These stitches follow a curve. | A heart makes the turn and closure more obvious than repeating the owl. The needle stays above the cloth for clarity. |
+| [The Fox in the Gap](../styles/anamorphic-viewpoint-reveal/SKILL.md) | Arizona optics describes a privileged viewing point. The orchard preserves the traveller while scenery shifts. The fox exists as a whole only at registration. | Eyes reveal small misalignments more clearly than a distant cottage. Model separate depths with graphic occlusion order. |
+| [The Crossing Wind](../styles/flocking-silhouettes/SKILL.md) | Princeton distinguishes alignment and cohesion. Comets follow single traces. Here the moving silhouettes bank and settle into ranks. | Repeat the dawn motif so the split is readable against the disc. Use scripted paths for a precise V, without claiming an emergent simulation. |
+| [The Pollinator’s Frame](../styles/l-system-border/SKILL.md) | The Algorithmic Beauty of Plants interprets rewrites as turtle instructions. Phyllotaxis places individual seeds by angle. Here each terminal has a branch history. | Keep a shared bee but move the action to paired rails. Landing triggers the centre bloom. |
+| [Find the Beacon](../styles/wireframe-globe/SKILL.md) | Kentucky’s sphere shows intersecting coordinate lines. The planetary terminator computes surface lighting. This grid projects curves and separates front from back. | A stationary sight shows why the globe brakes. Repeating the daybreak would distract from alignment. |
+| [Keep the Light](../styles/voxel-assembly/SKILL.md) | Bryn Mawr describes equal metric axes. Isometric city uses a related view. Here the editable unit is the occupied cell. Pinscreen relief shares the lighthouse but casts pin shadows. | A stepped beacon gives the last course a job. A second city would make assembly harder to track. |
+
+| Film | Decoded observations and revisions | Scores | fps |
+|---|---|---|---|
+| Second Charge | Corrected a wrist jump on the empty return. Both cells now travel between the jaws. The elbow briefly crosses the bay. Five lamps confirm completion. | 2 2 1 2 2 2 = 11 | 173.74 / 86.26 |
+| A Knot for You | Shortened the loose thread to meet the eye and widened framing. Needle rounds the tip and closes the heart under the bow. Fine loops soften on a phone. | 2 2 1 2 2 2 = 11 | 77.01 / 75.26 |
+| The Fox in the Gap | Pulled back to keep the left plate visible in portrait. The cheeks align before the gaze settles. The opening is intentionally ambiguous. | 1 2 2 2 2 2 = 11 | 80.17 / 49.58 |
+| The Crossing Wind | Lifted the flock off the dark ridge and adjusted banking. A few silhouettes overlap during the split. The two ranks finish clear with moving wings. | 2 2 1 2 2 2 = 11 | 88.40 / 126.70 |
+| The Pollinator’s Frame | Added a bee after the first pass lacked a focal subject. Branches advance in pairs. The centre opens on departure. Individual buds are small. | 2 2 1 2 2 2 = 11 | 77.01 / 68.42 |
+| Find the Beacon | The grid starts tilted. The crossing comes round the limb into the sight, then pulses twice. Rear wires are faint in portrait. | 2 2 1 2 2 2 = 11 | 32.98 / 25.61 |
+| Keep the Light | Started one course later, shortened the incoming travel and moved the moon. The lantern changes before the cone extends. Middle courses repeat. | 2 2 2 2 1 2 = 11 | 62.40 / 65.02 |
+
+### Overlap check at 50 public films
+
+Reviewed the block crossing 50, including the six collection IDs. The close pairs in the reviews above need different editable inputs and different tests. Cam contact, crank length, gear ratio and Geneva dwell cannot be interchanged. Woven rows, tight loops and curled strips have different local geometry. Projected coordinates, depth alignment and grating interference remain separate even with a stationary sight. Lighthouse and bee subjects recur across mechanisms. Each has independent procedural artwork. No alternate cut, revision or shared subject adds a second entry to the same technique.
+
+**Rework and failures.** Nine of twelve new films required another export. The failed local browser capture transport was replaced by the native Canvas path with independent browser tests. The build correctly rejected a reused staging directory. A fresh destination succeeded. Measured rates vary widely by technique. Keep ten as the baseline. Count the seven additions only after public playback.

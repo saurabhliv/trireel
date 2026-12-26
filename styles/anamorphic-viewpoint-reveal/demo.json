@@ -1,0 +1,14 @@
+{
+  "title": "The Fox in the Gap",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/anamorphic-viewpoint-reveal.mjs",
+  "comparison": false,
+  "showcase": "Shards of amber and cream converge into a fox when the camera reaches its mark.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

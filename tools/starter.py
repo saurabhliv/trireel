@@ -6,6 +6,13 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "voxel-assembly": ('Keep the Light', 9.3, 'voxel-assembly.mjs', 'Set each floor radius and colour. Project unit blocks onto equal isometric axes and order the cells by layer and diagonal. Anchor the beam to the lantern.'),
+    "wireframe-globe": ('Find the Beacon', 9.3, 'wireframe-globe.mjs', 'Rotate meridians and parallels with the same tilt. Project orthographically and use depth to dim the far half. Put the beacon on a named crossing.'),
+    "l-system-border": ('The Pollinator’s Frame', 9.3, 'l-system-border.mjs', 'Rewrite X as F[+X][-X]FX three times. Save pose and time on each push. Shorten side shoots and place coloured buds at terminal symbols.'),
+    "flocking-silhouettes": ('The Crossing Wind', 9.3, 'flocking-silhouettes.mjs', 'Seed lateral offsets and wing phases. Assign paired ranks behind a leader. Bank with lateral velocity before blending into the final formation. Choreographed guides replace autonomous flock simulation.'),
+    "anamorphic-viewpoint-reveal": ('The Fox in the Gap', 9.3, 'anamorphic-viewpoint-reveal.mjs', 'Choose vertices in the target view. Multiply coordinates by the seeded depth of each plate. Translate the camera and divide by depth to project. Preserve face order as graphic layers.'),
+    "embroidery-stitches": ('A Knot for You', 9.3, 'embroidery-stitches.mjs', 'Resample the outline at equal chord lengths. Pull each loop forward and narrow its slack as the needle advances. Offset the shadow from the thread.'),
+    "robot-arm-pick-and-place": ('Second Charge', 9.3, 'robot-arm-pick-and-place.mjs', 'Solve the elbow from the perpendicular bisector of the base to grip segment. Carry each cell along the wrist arc between closure and release. Keep targets within reach.'),
     "falling-dominoes": ('Prize Run', 9.3, 'falling-dominoes.mjs', 'Set pitch, width and height together. Use the first contact angle for the next start and key the prize to the final fall. Stylised rotation after contact.'),
     "prism-split": ('Spectrum Receiver', 9.3, 'prism-split.mjs', 'Place the entry on the left face and solve the exit points on the right. Set the seven target heights and stagger the fronts. Illustrative angles.'),
     "oscilloscope-xy-drawing": ('Lock at Three', 9.3, 'oscilloscope-xy-drawing.mjs', 'Keep horizontal frequency at two. Sweep vertical frequency through one, two and three. Offset phase to round the central loop. Synthetic signals are silent.'),
@@ -51,6 +58,13 @@ DEMOS = {
     "iris-aperture": ("Night to day", 7.8, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "voxel-assembly": 'Courses of stone fly into a stepped tower. Its lantern opens a path over the sea.',
+    "wireframe-globe": 'A tilted navigation grid spins until its amber coordinates meet the sight.',
+    "l-system-border": 'A bee follows twin branching borders to the heart of a flower.',
+    "flocking-silhouettes": 'A loose flock parts over the ridge and rises into a single flying V.',
+    "anamorphic-viewpoint-reveal": 'Shards of amber and cream converge into a fox when the camera reaches its mark.',
+    "embroidery-stitches": 'One bright needle tightens coral chain stitches around a heart and seals it with a bow.',
+    "robot-arm-pick-and-place": 'A twin-link loader carries two cells to a charging bay. Five lamps confirm the connection.',
     "falling-dominoes": 'A marble tips a row of painted tiles. The last one trips the carnival prize.',
     "prism-split": 'One beam wakes seven coloured receivers and opens a flower of light.',
     "oscilloscope-xy-drawing": 'Two dials pull a green beam into a knot on a vintage scope.',
@@ -96,6 +110,13 @@ SHOWCASES = {
     'iris-aperture': 'A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.',
 }
 TECHNIQUE_NOTES = {
+    "voxel-assembly": ('Stack the plinth and striped shaft, cap by 6.3 s, ignite at 6.42 s and extend the beam until 8.28 s.', '[Bryn Mawr, Viewing and isometric projection](https://cs.brynmawr.edu/Courses/cs312/fall2010/lectures/312-06-viewing.pdf#page=27). Original procedural art, seed 2612.'),
+    "wireframe-globe": ('Track latitude, bring the marked meridian from behind, brake at 7.95 s and fade two acquisition pulses by 9 s.', '[University of Kentucky, The Sphere Revisited](https://www.ms.uky.edu/~perry/213-f19-perry/_assets/lectures/lec_37_16_6.pdf#page=23). Original procedural art, seed 2612.'),
+    "l-system-border": ('Climb the rails through 5.8 s, land in the medallion, complete the top edge and bloom by 8.5 s.', '[Prusinkiewicz and Lindenmayer, The Algorithmic Beauty of Plants](https://www.algorithmicbotany.org/papers/abop/abop.lowquality.pdf#page=13). Original procedural art, seed 2612.'),
+    "flocking-silhouettes": ('Divide through 3.7 s, steer the two groups into ranks by 8.5 s and keep beating wings during the hold.', '[Princeton, Geometric Search, flocking](https://www.cs.princeton.edu/courses/archive/spring21/cos226/lectures/99GeometricSearch.pdf#page=37). Original procedural art, seed 2612.'),
+    "anamorphic-viewpoint-reveal": ('Begin offset, truck into the sight marks by 7.55 s, then hold the eyes and nose in register.', '[University of Arizona, Anamorphic Art](https://wp.optics.arizona.edu/oscoutreach/anamorphic-art/). Original procedural art, seed 2612.'),
+    "embroidery-stitches": ('Open mid-stitch, round the point near four seconds and close with a gold knot by 8.84 s.', '[University of Arizona textile archive, Lace and Embroidery Collector](https://www2.cs.arizona.edu/patterns/weaving/books/hre_lace_3.pdf#page=105). Original procedural art, seed 2612.'),
+    "robot-arm-pick-and-place": ('Grip at 0.94 s, transfer to 2.9 s, return empty, repeat 3.85 s later and park by 8.34 s.', '[Stony Brook, Computer Animation, two-link inverse kinematics](https://www3.cs.stonybrook.edu/~cse328/lecture-notes/computer-animation.pdf#page=103). Original procedural art, seed 2612.'),
     "falling-dominoes": ('Strike at 1.05 s. Cascade at 0.69 s intervals and spring the star from 6.82 to 8.32 s.', '[Exploratorium, The Domino Effect](https://www.exploratorium.edu/sites/default/files/dominoeffect.pdf). Original procedural art, seed 2612.'),
     "prism-split": ('Reach the prism at 1.25 s. Send the colours to their sockets from 2.45 s. Open the flower by 8.25 s.', '[The Physics Classroom, Visible Light Spectrum](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Light-and-Color/Electromagnetic-and-Visible-Light-Spectrum/Lecture-Notes/LessonNotes.pdf?lang=en-US). Original procedural art, seed 2612.'),
     "oscilloscope-xy-drawing": ('Tune through 2.7 s, shift phase to 4.7 s, lock at 6.9 s and sustain the bright tip.', '[MathWorld, Lissajous Curve](https://mathworld.wolfram.com/LissajousCurve.html). Original procedural art, seed 2612.'),
@@ -193,7 +214,7 @@ def bootstrap():
                         "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
         if id in TECHNIQUE_NOTES:
             timeline, reference = TECHNIQUE_NOTES[id]
-            reviewed = "26 December 2026" if id in ('cam-and-follower', 'paper-quilling', 'oscilloscope-xy-drawing', 'prism-split', 'falling-dominoes') else "25 December 2026" if id in ('ink-wash-painting', 'multiplane-scenic-parallax', 'pixel-art-character-acting', 'heat-haze-refraction', 'geneva-drive', 'voronoi-cell-growth', 'moir-grating', 'fountain-spray', 'radar-sweep','truchet-tiles','piston-and-crankshaft','halftone-field','kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
+            reviewed = "26 December 2026" if id in ('robot-arm-pick-and-place', 'embroidery-stitches', 'anamorphic-viewpoint-reveal', 'flocking-silhouettes', 'l-system-border', 'wireframe-globe', 'voxel-assembly', 'cam-and-follower', 'paper-quilling', 'oscilloscope-xy-drawing', 'prism-split', 'falling-dominoes') else "25 December 2026" if id in ('ink-wash-painting', 'multiplane-scenic-parallax', 'pixel-art-character-acting', 'heat-haze-refraction', 'geneva-drive', 'voronoi-cell-growth', 'moir-grating', 'fountain-spray', 'radar-sweep','truchet-tiles','piston-and-crankshaft','halftone-field','kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
             origin = f"Material or mechanism reference: {reference} Reviewed {reviewed}."
         if id == "paper-cut-out-puppets":
             timeline = "Carry the slat to the gap by 4 s, seat and release it by 5.8 s, then cross from 6 to 9.3 s and hold."

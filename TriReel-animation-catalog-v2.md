@@ -138,7 +138,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Wind-up tin toy | Wind a key and transfer its rotation into a short, mechanically linked motion cycle on painted metal. | Full collection |
 | Wooden peg puppets | Rotate carved segments on visible dowels and hold poses against a small stage. | Full collection |
 | Miniature diorama | Move focus through a small procedural set with deliberate scale cues and tabletop lighting. | Full collection |
-| Embroidery stitches | Build visible loops one by one along a fabric-backed path with thread tension and shadow. | Full collection |
+| Embroidery stitches | Build visible loops one by one along a fabric-backed path with thread tension and shadow. | Free starter |
 | Yarn stop-motion | Move a continuous strand across a tabletop into mutable silhouettes while maintaining its visible twist. | Full collection |
 
 ### Character design and motion (2D)
@@ -293,7 +293,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Cam and follower | Convert a rotating custom profile into the linear motion of a tracked contact point. | Free starter |
 | Four-bar linkage | Constrain connected bars to fixed lengths while the coupler traces its output path. | Full collection |
 | Piston and crankshaft | Map a rotating shaft into the reciprocating motion of linked pistons. | Free starter |
-| Robot arm pick and place | Interpolate joint configurations and keep grasped parts attached through each transfer. | Full collection |
+| Robot arm pick and place | Interpolate joint configurations and keep grasped parts attached through each transfer. | Free starter |
 | Mechanical iris | Rotate overlapping blade pivots to vary an aperture while maintaining blade order. | Full collection |
 | Escapement mechanism | Advance a tooth wheel in timed increments using an oscillating locking lever. | Full collection |
 
@@ -301,7 +301,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 
 | Entry | Distinct technique | Proposed edition |
 |---|---|---|
-| L-system border | Extend a branching grammar along an ornamental edge and vary it through controlled rules. | Full collection |
+| L-system border | Extend a branching grammar along an ornamental edge and vary it through controlled rules. | Free starter |
 | Voronoi cell growth | Seed and expand neighboring cells until their boundaries meet in a moving mosaic. | Free starter |
 | Truchet tiles | Rotate repeatable arc tiles to form long connected paths from a finite set of pieces. | Free starter |
 | Islamic geometric pattern-inspired construction | Draw a geometric guide lattice and reveal original interlocking star-and-polygon shapes. | Full collection |
@@ -370,7 +370,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Scroll-linked spatial story | Map scroll progression to a seekable sequence of camera, scene, and caption changes. | Full collection |
 | 2D-to-3D extrusion transition | Turn vector silhouettes into dimensional solids while keeping their projected alignment. | Full collection |
 | Projection-mapped sculpture | Project changing visual scenes onto geometry from a fixed camera or projector origin. | Full collection |
-| Anamorphic viewpoint reveal | Arrange independent objects so an image resolves at one marked viewpoint. | Full collection |
+| Anamorphic viewpoint reveal | Arrange independent objects so an image resolves at one marked viewpoint. | Free starter |
 | Forced-perspective room | Animate a camera that changes how relative scale is perceived across deliberately shaped geometry. | Full collection |
 | Mirror maze reveal | Trace a moving source through mirror planes and use correlated reflections to reveal the layout. | Full collection |
 | Augmented diagram overlay | Track responsive labels to rotating 3D parts while solving visibility and overlap in screen space. | Full collection |
@@ -447,9 +447,9 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Style | Best used for | Distinct motion | Proposed edition |
 |---|---|---|---|
 | Isometric city | Architecture and infrastructure | Rise extruded blocks on an isometric grid from fixed footprints. | Free starter |
-| Wireframe globe | Geography and global systems | Rotate latitude and longitude curves through a shared projection. | Full collection |
+| Wireframe globe | Geography and global systems | Rotate latitude and longitude curves through a shared projection. | Free starter |
 | Orbiting satellites | Space and network explainers | Give bodies separate tilted elliptical paths with depth ordering. | Full collection |
-| Voxel assembly | Manufacturing and abstract builds | Stack isometric cells in a staggered, layer-first order. | Full collection |
+| Voxel assembly | Manufacturing and abstract builds | Stack isometric cells in a staggered, layer-first order. | Free starter |
 | Tunnel flythrough | Scene transitions | Move nested polygon rings toward the camera through perspective. | Full collection |
 | Spinning polyhedron | Math and form studies | Transform and project visible cube faces according to depth. | Full collection |
 | Terrain ridges | Landscapes and elevation | Scroll projected contour rows past a fixed camera. | Full collection |
@@ -502,7 +502,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Growing fern | Nature and branching diagrams | Reveal a recursive branch system outward through the hierarchy. | Full collection |
 | Jelly spring | Elastic motion explainers | Oscillate a soft outline while preserving a steady visual centroid. | Full collection |
 | Bloom petals | Growth and transformations | Unfold layered radial petals through a slow phase shift. | Full collection |
-| Flocking silhouettes | Collective motion | Move stylized birds on seeded paths with heading-aligned wings. | Full collection |
+| Flocking silhouettes | Collective motion | Move stylized birds on seeded paths with heading-aligned wings. | Free starter |
 | Falling dominoes | Cause and effect | Advance a delayed cascade of tumbling rectangular pieces. | Free starter |
 | Reaction spots | Organic texture | Evolve circles on a hexagonal field using neighboring phase patterns. | Full collection |
 | Ink diffusion | Soft atmospheric transitions | Expand translucent seeded blobs from one point with irregular contours. | Full collection |

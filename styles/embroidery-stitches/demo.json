@@ -1,0 +1,14 @@
+{
+  "title": "A Knot for You",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/embroidery-stitches.mjs",
+  "comparison": false,
+  "showcase": "One bright needle tightens coral chain stitches around a heart and seals it with a bow.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}
