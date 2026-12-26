@@ -183,7 +183,27 @@ export default [
     "dimension": "2D",
     "motion": "Morph one uninterrupted pen path through successive readable forms without lifting it.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "RISD Museum, Blind Contour Drawing",
+      "url": "https://digitalcommons.risd.edu/risdmuseum_films_draw/10/"
+    },
+    "preview": {
+      "title": "Café Cat",
+      "description": "A cup handle curls into a tail as a single unbroken line turns coffee into a cat.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/caf-cat-16x9.mp4",
+          "poster": "media/showcases/caf-cat-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/caf-cat-9x16.mp4",
+          "poster": "media/showcases/caf-cat-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "ukiyo-e-inspired-woodblock",
@@ -1639,7 +1659,27 @@ export default [
     "dimension": "3D",
     "motion": "Constrain connected bars to fixed lengths while the coupler traces its output path.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Mechanics Reference, Four-bar linkages applications",
+      "url": "https://www.mechref.org/dyn/four_bar_linkages_applications/"
+    },
+    "preview": {
+      "title": "Clear the Pass",
+      "description": "A crank and connecting rod pull a wiper over a frosted mountain window. The crossing reveals a sunrise.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/clear-the-pass-16x9.mp4",
+          "poster": "media/showcases/clear-the-pass-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/clear-the-pass-9x16.mp4",
+          "poster": "media/showcases/clear-the-pass-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "piston-and-crankshaft",
@@ -2061,7 +2101,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Animate slats rotating and replacing visible characters in a grid of mechanical cells.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Oat Foundry, Atlanta Airport split flap displays",
+      "url": "https://www.oatfoundry.com/projects/blue-skies-split-flap-atlanta-airport/"
+    },
+    "preview": {
+      "title": "The Last Platform",
+      "description": "A mechanical board races from WAIT through the last call to GOA. A night train pulls out as the signal clears.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-last-platform-16x9.mp4",
+          "poster": "media/showcases/the-last-platform-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-last-platform-9x16.mp4",
+          "poster": "media/showcases/the-last-platform-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "procedural-river-meander",

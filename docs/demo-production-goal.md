@@ -16,8 +16,8 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
 | Editable starter packages in source | 50 |
-| Public paid previews | 6 |
-| Matching private packages | 6 |
+| Public paid previews | 9 |
+| Matching private packages | 9 |
 
 The initial catalog contains 307 style records. Expand the catalog as technique research supports additional distinct styles. Every block of 25 public previews gets an overlap audit for mechanics, framing and provenance. The public gallery inventory is the release tally.
 
@@ -267,3 +267,17 @@ Read the linked references in each recipe on 26 December. Same review and export
 Reviewed the block crossing 50, including the six collection IDs. The close pairs in the reviews above need different editable inputs and different tests. Cam contact, crank length, gear ratio and Geneva dwell cannot be interchanged. Woven rows, tight loops and curled strips have different local geometry. Projected coordinates, depth alignment and grating interference remain separate even with a stationary sight. Lighthouse and bee subjects recur across mechanisms. Each has independent procedural artwork. No alternate cut, revision or shared subject adds a second entry to the same technique.
 
 **Rework and failures.** Nine of twelve new films required another export. The failed local browser capture transport was replaced by the native Canvas path with independent browser tests. The build correctly rejected a reused staging directory. A fresh destination succeeded. Measured rates vary widely by technique. Keep ten as the baseline. Count the seven additions only after public playback.
+
+[Second release](https://github.com/saurabhliv/trireel/actions/runs/51899980860) succeeded. The gallery passed 500 snapshots. All seven new cards advanced, repeated nine seeks in each aspect, and the full day's 66 checked files matched production. This completed 50 editable starters. Running daily count 12 free, 0 paid, baseline shortfall zero.
+
+### Three collection previews
+
+Reviewed 26 December 2026. The public edition includes rendered media only for these styles. ID-matched private examples use original procedural assets. Each silent H.264 cut has 288 decoded frames at 24 fps, 960 × 540 or 540 × 960. Six sampled times were sought in reverse per aspect. Scores apply to both phone-size sheets.
+
+| Film | Observations and nearest entry | Direction assumption | Decoded review |
+|---|---|---|---|
+| [The Last Platform](https://saurabhliv.github.io/trireel/?showcase=physical-flip-board-typography#library) | [Oat Foundry](https://www.oatfoundry.com/projects/blue-skies-split-flap-atlanta-airport/) uses split-flap displays at Atlanta airport. Staggered headline moves whole words. The old and new glyphs here share a hinged row. | A departure board gives the words a consequence that a countdown alone would lack. | Recut the short word holds and retimed departure. WAIT, LAST, CALL and GOA read before the train leaves. Half letters briefly mix. 2 2 2 2 1 2 = 11. |
+| [Café Cat](https://saurabhliv.github.io/trireel/?showcase=continuous-line-drawing#library) | [RISD Museum](https://digitalcommons.risd.edu/risdmuseum_films_draw/10/) describes an uninterrupted contour. Ink wash varies pressure across separate marks. Here one path survives the change of subject. | A handle can turn into a tail. A repeated bamboo subject has no similar curled silhouette. | Redrew the muzzle and enlarged the eyes. The rim grows ears and the tail uncurls last. The paw transition briefly crosses itself. 2 2 2 1 2 2 = 11. |
+| [Clear the Pass](https://saurabhliv.github.io/trireel/?showcase=four-bar-linkage#library) | [Mechanics Reference](https://www.mechref.org/dyn/four_bar_linkages_applications/) describes a closed linkage with pinned rigid bars. The robot reaches arbitrary destinations. This output shaft rocks through a constrained arc. | The windshield records the sweep in cleared frost. An unloaded rocker would lose that history. | The first clear wedge grows from the right, the sun rises over the peaks and the blade parks outside the centre. The connecting rod briefly crosses a pivot in projection. 2 2 1 2 2 2 = 11. |
+
+The frame-count parser initially misread additional stream metadata. Explicit numeric output confirmed 288 frames. Repeat checks also caught two sample times inside an identical hold. Rechecked motion before the hold and the actual last frame separately. Two of three films required art or timing revision. Verify live delivery before counting these three.
