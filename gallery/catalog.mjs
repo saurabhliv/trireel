@@ -462,8 +462,22 @@ export default [
     "family": "Paper, collage and puppetry",
     "dimension": "Hybrid",
     "motion": "Uncoil narrow colored strips into spirals and arrange them into raised decorative forms.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Peacock Fan",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/paper-quilling.mjs",
+      "comparison": false,
+      "showcase": "Tight paper spirals loosen in pairs until the tail frames a blue peacock.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "origami-crease-fold",
@@ -1587,8 +1601,22 @@ export default [
     "family": "Mechanisms and assembly",
     "dimension": "3D",
     "motion": "Convert a rotating custom profile into the linear motion of a tracked contact point.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "The Brass Cuckoo",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/cam-and-follower.mjs",
+      "comparison": false,
+      "showcase": "A brass lobe lifts a hidden bird. Each call opens its wings.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "four-bar-linkage",
@@ -1787,8 +1815,22 @@ export default [
     "family": "Audio and rhythm",
     "dimension": "Hybrid",
     "motion": "Convert two independent audio channels or synthetic signals into a joint moving trace.",
-    "edition": "Full collection",
-    "reference": null
+    "edition": "Free starter",
+    "reference": null,
+    "demo": {
+      "title": "Lock at Three",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/oscilloscope-xy-drawing.mjs",
+      "comparison": false,
+      "showcase": "Two dials pull a green beam into a knot on a vintage scope.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "spectrum-driven-geometry",
@@ -3067,9 +3109,23 @@ export default [
     "family": "Organic and simulation",
     "dimension": "Motion graphics",
     "motion": "Advance a delayed cascade of tumbling rectangular pieces.",
-    "edition": "Full collection",
+    "edition": "Free starter",
     "reference": null,
-    "use": "Cause and effect"
+    "use": "Cause and effect",
+    "demo": {
+      "title": "Prize Run",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/falling-dominoes.mjs",
+      "comparison": false,
+      "showcase": "A marble tips a row of painted tiles. The last one trips the carnival prize.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "reaction-spots",
@@ -3305,9 +3361,23 @@ export default [
     "family": "Light and color",
     "dimension": "Motion graphics",
     "motion": "Split a single beam into rays at a geometric prism.",
-    "edition": "Full collection",
+    "edition": "Free starter",
     "reference": null,
-    "use": "Spectra and transformations"
+    "use": "Spectra and transformations",
+    "demo": {
+      "title": "Spectrum Receiver",
+      "duration": 10,
+      "posterTime": 9.3,
+      "renderer": "Canvas 2D",
+      "source": "engine/prism-split.mjs",
+      "comparison": false,
+      "showcase": "One beam wakes seven coloured receivers and opens a flower of light.",
+      "formats": [
+        "16:9",
+        "9:16"
+      ],
+      "assets": "Original procedural geometry and artwork"
+    }
   },
   {
     "id": "spotlight-scan",

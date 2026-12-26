@@ -1,0 +1,14 @@
+{
+  "title": "Lock at Three",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/oscilloscope-xy-drawing.mjs",
+  "comparison": false,
+  "showcase": "Two dials pull a green beam into a knot on a vintage scope.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "The Brass Cuckoo",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/cam-and-follower.mjs",
+  "comparison": false,
+  "showcase": "A brass lobe lifts a hidden bird. Each call opens its wings.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Prize Run",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/falling-dominoes.mjs",
+  "comparison": false,
+  "showcase": "A marble tips a row of painted tiles. The last one trips the carnival prize.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

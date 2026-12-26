@@ -1,3 +1,8 @@
+import {fallingdominoes} from "./falling-dominoes.mjs";
+import {prismsplit} from "./prism-split.mjs";
+import {oscilloscopexydrawing} from "./oscilloscope-xy-drawing.mjs";
+import {paperquilling} from "./paper-quilling.mjs";
+import {camandfollower} from "./cam-and-follower.mjs";
 import {genevadrive} from "./geneva-drive.mjs";
 import {heathazerefraction} from "./heat-haze-refraction.mjs";
 import {pixelartcharacteracting} from "./pixel-art-character-acting.mjs";
@@ -28,6 +33,11 @@ import * as motion from "./motion.mjs";
 import {beat,clamp,label,rect} from "./draw.mjs";
 
 export const scenes = {
+  "falling-dominoes":fallingdominoes,
+  "prism-split":prismsplit,
+  "oscilloscope-xy-drawing":oscilloscopexydrawing,
+  "paper-quilling":paperquilling,
+  "cam-and-follower":camandfollower,
   "geneva-drive":genevadrive,
   "heat-haze-refraction":heathazerefraction,
   "pixel-art-character-acting":pixelartcharacteracting,

@@ -15,7 +15,7 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 |---|---|
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
-| Editable starter packages in source | 38 |
+| Editable starter packages in source | 43 |
 | Public paid previews | 6 |
 | Matching private packages | 6 |
 
@@ -211,3 +211,27 @@ Direction: replace a continuous dawn dial with separate moon slides so a paused 
 Decoded: the pin drives three steps, the shutter covers each change and the full moon stays visible while the pin travels on. The small slide marker needs more attention than the moon. 2 2 1 2 2 2 (11). 301.60 / 355.21 fps.
 
 Four of these five required a second export. Local browser launch was blocked by macOS process permissions. Require the workflow browser gate and live checks before adding the five IDs. Keep the daily baseline at ten.
+
+## 26 December 2026 | Verification ledger, India dates
+
+Gear train and Planetary terminator belong to 24 December (2 free, 0 paid). On 25 December ten free passed before the stretch release. Five more appeared on Pages in [5f2564a](https://github.com/saurabhliv/trireel/commit/5f2564a3e2bddb3cfedae743584c0585cf3fae44). The last recorded check for these five was pending, so this ledger distinguishes 15 published on the 25th from the date of confirmed playback. No IDs added on the 26th at opening.
+
+On 26 December all five passed gallery playback and nine reverse seeks in each aspect. The opening live catalog and portable preview matched, with 380 gallery snapshots. Re-encoded ten cuts, decoded 240 frames each and inspected eight samples per cut. The sparrow clears the leaves, the traveller reaches the light, the operator celebrates reception, the flag stabilises and the moon resolves in three steps. Prior scores stand. These are five carryover verifications, counted once. All six private package tests passed. All twelve existing paid videos matched and advanced.
+
+The research HTML was absent from this checkout and both branches. Use the 21 December observations preserved above, the catalog and the individual references in each recipe. Take the Kyoto foreground separation and the spare marble staging as alternatives. Keep each silhouette clear when the mechanism needs attention. No borrowed artwork. Baseline ten, stretch fifteen. A prior shortfall and nine revisions among yesterday's first ten give no basis for increasing it.
+
+### First five new films
+
+Source observations and differences. Carnegie Mellon separates a rotating cam from the translating follower. A sliding shoe follows a changing profile where The Airsmith uses a fixed-length rod. MFA Boston shows rolled and bent paper strips. Spirograph draws a line, while the peacock stacks curled edges. MathWorld describes paired periodic coordinates. Optical soundtrack graphics encodes a strip, while this scope puts one signal on each axis. The Physics Classroom shows a prism dispersing white light. The Tide Dial overlaps gratings instead. The Exploratorium describes consecutive impacts, unlike the independent launches of Fountain spray.
+
+Direction assumptions. The cuckoo makes the height of the lift visible without repeating the pump story. A symmetrical peacock gives paired paper coils room to separate, unlike the shared seedling. A laboratory dial gives the XY lock a visible cause that an abstract orbit would lack. Seven sockets make dispersion easier to follow than a sunrise. Angles and timing are illustrative. A prize button extends the marble premise past the last impact. Tile contacts after the initial tip are approximate.
+
+Both cuts use the same score in hook, art direction, hierarchy, motion, edit, payoff order. Each row links the dated technique source, editable controls, timeline and provenance. Native Canvas capture with credit, H.264, 24 fps, ten seconds, 960 × 540 and 540 × 960. Measured capture and encode fps in landscape / portrait. Ten repeat seeks and eight decoded phone frames per cut.
+
+| Film | Decoded observations and revisions | Scores | fps |
+|---|---|---|---|
+| [The Brass Cuckoo](../styles/cam-and-follower/SKILL.md) | Advanced the first lift and widened the view. The shoe rises before the wings spread. Contact dot is small. Last call freezes open. | 2 2 1 2 2 2 = 11 | 54.56 / 56.90 |
+| [The Peacock Fan](../styles/paper-quilling/SKILL.md) | First pass clipped outer coils. Pulled back earlier and further in portrait. The blue body leads, outer pairs spread, coral row closes the gaps. Small inner turns merge at phone scale. | 2 2 1 2 2 2 = 11 | 13.67 / 15.60 |
+| [Lock at Three](../styles/oscilloscope-xy-drawing/SKILL.md) | The opening hook is abstract. The second dial rounds out the ellipse. Three lamps coincide with a steady crossed trace while the tip keeps moving. | 1 2 2 2 2 2 = 11 | 59.24 / 48.45 |
+| [Spectrum Receiver](../styles/prism-split/SKILL.md) | The beam is already travelling. Successive sockets fire, then the seven petals open. Rays overlap inside the prism and separate at exit. The seven beats are evenly spaced. | 2 2 2 2 1 2 = 11 | 57.63 / 78.47 |
+| [Prize Run](../styles/falling-dominoes/SKILL.md) | Reframed the leading ball, adjusted the trigger and extended the stage past the portrait edge. The final tile lands on red and the prize bounces into clear space. Middle falls repeat. | 2 2 2 2 1 2 = 11 | 85.04 / 57.16 |

@@ -1,0 +1,14 @@
+{
+  "title": "The Peacock Fan",
+  "duration": 10,
+  "posterTime": 9.3,
+  "renderer": "Canvas 2D",
+  "source": "engine/paper-quilling.mjs",
+  "comparison": false,
+  "showcase": "Tight paper spirals loosen in pairs until the tail frames a blue peacock.",
+  "formats": [
+    "16:9",
+    "9:16"
+  ],
+  "assets": "Original procedural geometry and artwork"
+}

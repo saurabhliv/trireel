@@ -124,7 +124,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Shadow puppet theatre | Backlight articulated silhouettes and vary softness and scale as they move away from the screen. | Full collection |
 | Torn-paper collage | Assemble rough-edged fragments with tactile seams, parallax, and interrupted hand-placed motion. | Full collection |
 | Accordion pop-up book | Couple a page turn to linked paper folds that raise a scene from the spine. | Full collection |
-| Paper quilling | Uncoil narrow colored strips into spirals and arrange them into raised decorative forms. | Full collection |
+| Paper quilling | Uncoil narrow colored strips into spirals and arrange them into raised decorative forms. | Free starter |
 | Origami crease fold | Compose rigid folds in sequence around shared crease axes from one continuous sheet. | Full collection |
 | Decoupage layers | Apply cut shapes over an object in staggered overlapping passes, with exposed paper edges. | Full collection |
 
@@ -290,7 +290,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 |---|---|---|
 | Gear train | Synchronize meshed gears using tooth counts to transfer speed and reverse directions. | Free starter |
 | Geneva drive | Turn continuous input into intermittent indexed output with visible dwell periods. | Free starter |
-| Cam and follower | Convert a rotating custom profile into the linear motion of a tracked contact point. | Full collection |
+| Cam and follower | Convert a rotating custom profile into the linear motion of a tracked contact point. | Free starter |
 | Four-bar linkage | Constrain connected bars to fixed lengths while the coupler traces its output path. | Full collection |
 | Piston and crankshaft | Map a rotating shaft into the reciprocating motion of linked pistons. | Free starter |
 | Robot arm pick and place | Interpolate joint configurations and keep grasped parts attached through each transfer. | Full collection |
@@ -316,7 +316,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 |---|---|---|
 | Beat-synced kinetic cut | Change original visual scenes at editable cue points and sustain motion between beats. | Full collection |
 | Spectral waterfall | Move successive measured frequency slices through a time-depth view. | Full collection |
-| Oscilloscope XY drawing | Convert two independent audio channels or synthetic signals into a joint moving trace. | Full collection |
+| Oscilloscope XY drawing | Convert two independent audio channels or synthetic signals into a joint moving trace. | Free starter |
 | Spectrum-driven geometry | Transform independent parts of a procedural form in response to frequency bands. | Full collection |
 | Rhythmic choreography | Move original characters or shapes on contrasting beat subdivisions with common phrase endings. | Full collection |
 | Animated musical score | Scroll notes past a playhead and highlight active notation when it sounds. | Full collection |
@@ -503,7 +503,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 | Jelly spring | Elastic motion explainers | Oscillate a soft outline while preserving a steady visual centroid. | Full collection |
 | Bloom petals | Growth and transformations | Unfold layered radial petals through a slow phase shift. | Full collection |
 | Flocking silhouettes | Collective motion | Move stylized birds on seeded paths with heading-aligned wings. | Full collection |
-| Falling dominoes | Cause and effect | Advance a delayed cascade of tumbling rectangular pieces. | Full collection |
+| Falling dominoes | Cause and effect | Advance a delayed cascade of tumbling rectangular pieces. | Free starter |
 | Reaction spots | Organic texture | Evolve circles on a hexagonal field using neighboring phase patterns. | Full collection |
 | Ink diffusion | Soft atmospheric transitions | Expand translucent seeded blobs from one point with irregular contours. | Full collection |
 
@@ -539,7 +539,7 @@ Public reference points include Lemo-Opuscar (99 advertised film styles), ReelSt
 |---|---|---|---|
 | Gradient ribbon | Ambient titles | Sweep a thick color gradient along a live parametric ribbon. | Full collection |
 | Laser crosshairs | Technical reveals | Intersect drifting guides at an emphasized focal point. | Full collection |
-| Prism split | Spectra and transformations | Split a single beam into rays at a geometric prism. | Full collection |
+| Prism split | Spectra and transformations | Split a single beam into rays at a geometric prism. | Free starter |
 | Spotlight scan | Presentation cues | Move a soft aperture across fixed objects to illuminate them in turn. | Full collection |
 | Chromatic offset | Impact and glitch | Separate color channels on movement and merge them during the hold. | Full collection |
 | Light streaks | Speed and highlights | Stretch points into tapered trails with layered additive color. | Full collection |

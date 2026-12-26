@@ -6,6 +6,11 @@ from catalog import ROOT, read_catalog
 
 # Demo title, poster second, editable source and staging notes.
 DEMOS = {
+    "falling-dominoes": ('Prize Run', 9.3, 'falling-dominoes.mjs', 'Set pitch, width and height together. Use the first contact angle for the next start and key the prize to the final fall. Stylised rotation after contact.'),
+    "prism-split": ('Spectrum Receiver', 9.3, 'prism-split.mjs', 'Place the entry on the left face and solve the exit points on the right. Set the seven target heights and stagger the fronts. Illustrative angles.'),
+    "oscilloscope-xy-drawing": ('Lock at Three', 9.3, 'oscilloscope-xy-drawing.mjs', 'Keep horizontal frequency at two. Sweep vertical frequency through one, two and three. Offset phase to round the central loop. Synthetic signals are silent.'),
+    "paper-quilling": ('The Peacock Fan', 9.3, 'paper-quilling.mjs', 'Change turn count, pitch and pinch. Offset the paper edges for thickness and open the outer pairs last.'),
+    "cam-and-follower": ('The Brass Cuckoo', 9.3, 'cam-and-follower.mjs', 'Adjust lobe height and exponent. Find the topmost rotated sample for the shoe and attach the bird to its centre. Keep the contact within the shoe.'),
     "geneva-drive": ('The Slide Carousel', 9.3, 'geneva-drive.mjs', 'Keep pin radius equal to centre spacing times sine of 45 degrees. Only transfer angle during engagement.'),
     "heat-haze-refraction": ('Desert Signal', 9.3, 'heat-haze-refraction.mjs', 'Set the displacement amplitude by height. Keep the roadside marker outside the distorted layer.'),
     "pixel-art-character-acting": ('Signal Lost', 9.3, 'pixel-art-character-acting.mjs', 'Work on the integer grid. Change arm endpoints on held exposures and time the eyes to the receiver lamp.'),
@@ -46,6 +51,11 @@ DEMOS = {
     "iris-aperture": ("Night to day", 7.8, "motion.mjs", "Expand a circular mask around the centre until the underlying sunrise fills both formats."),
 }
 SHOWCASES = {
+    "falling-dominoes": 'A marble tips a row of painted tiles. The last one trips the carnival prize.',
+    "prism-split": 'One beam wakes seven coloured receivers and opens a flower of light.',
+    "oscilloscope-xy-drawing": 'Two dials pull a green beam into a knot on a vintage scope.',
+    "paper-quilling": 'Tight paper spirals loosen in pairs until the tail frames a blue peacock.',
+    "cam-and-follower": 'A brass lobe lifts a hidden bird. Each call opens its wings.',
     "geneva-drive": 'A continuously turning pin advances a four-slot wheel. Each stop brings a new lunar slide into the projector.',
     "heat-haze-refraction": 'A red flag shimmers above a desert highway. A passing shadow stills the air and reveals the finish line.',
     "pixel-art-character-acting": 'A night operator taps a dead radio. A reply lights the room and both arms shoot up.',
@@ -86,6 +96,11 @@ SHOWCASES = {
     'iris-aperture': 'A crescent moon opens onto a sunlit valley. Butterflies cross the ridge as wildflowers bloom beside the path.',
 }
 TECHNIQUE_NOTES = {
+    "falling-dominoes": ('Strike at 1.05 s. Cascade at 0.69 s intervals and spring the star from 6.82 to 8.32 s.', '[Exploratorium, The Domino Effect](https://www.exploratorium.edu/sites/default/files/dominoeffect.pdf). Original procedural art, seed 2612.'),
+    "prism-split": ('Reach the prism at 1.25 s. Send the colours to their sockets from 2.45 s. Open the flower by 8.25 s.', '[The Physics Classroom, Visible Light Spectrum](https://www.physicsclassroom.com/getattachment/Physics-Video-Tutorial/Light-and-Color/Electromagnetic-and-Visible-Light-Spectrum/Lecture-Notes/LessonNotes.pdf?lang=en-US). Original procedural art, seed 2612.'),
+    "oscilloscope-xy-drawing": ('Tune through 2.7 s, shift phase to 4.7 s, lock at 6.9 s and sustain the bright tip.', '[MathWorld, Lissajous Curve](https://mathworld.wolfram.com/LissajousCurve.html). Original procedural art, seed 2612.'),
+    "paper-quilling": ('Fan the tall coils through 5.7 s. Tuck the shorter row into the gaps and raise the head by 8.4 s.', '[MFA Boston, Paper Quilling](https://www.mfa.org/programs/community-programs/art-making-at-home/paper-quilling). Original procedural art, seed 2612.'),
+    "cam-and-follower": ('Start mid-call. Retract, repeat and brake with the wings open at 8.25 s.', '[Carnegie Mellon, Cams](https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt6.html). Original procedural art, seed 2612.'),
     "geneva-drive": ('Show three pin passes and the pauses between them. Hold the full moon from 8.5 s.', '[Indexing mechanisms, NPTEL](https://archive.nptel.ac.in/content/storage2/courses/112103174/module4/lec5/2.html). Original procedural illustration, seed 251225.'),
     "heat-haze-refraction": ('Show the wavering flag to 5 s. Sweep shade across the asphalt and resolve the checks by 8 s.', '[Death Valley Mirage, Atmospheric Optics](https://www.atoptics.co.uk/blog/death-valley-mirage-opod/). Original procedural illustration, seed 251225.'),
     "pixel-art-character-acting": ('Wait for a signal to 2 s. Tap twice, pause, then react to the restored signal at 6 s. Hold the cheer by 8.5 s.', '[Pixel art colour palette and shading, Adobe](https://www.adobe.com/uk/products/firefly/discover/pixel-art-colour-palette.html). Original procedural illustration, seed 251225.'),
@@ -178,7 +193,7 @@ def bootstrap():
                         "at 2.5 to 6.7 s, then hold on the coloured light reaching the floor.")
         if id in TECHNIQUE_NOTES:
             timeline, reference = TECHNIQUE_NOTES[id]
-            reviewed = "25 December 2026" if id in ('ink-wash-painting', 'multiplane-scenic-parallax', 'pixel-art-character-acting', 'heat-haze-refraction', 'geneva-drive', 'voronoi-cell-growth', 'moir-grating', 'fountain-spray', 'radar-sweep','truchet-tiles','piston-and-crankshaft','halftone-field','kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
+            reviewed = "26 December 2026" if id in ('cam-and-follower', 'paper-quilling', 'oscilloscope-xy-drawing', 'prism-split', 'falling-dominoes') else "25 December 2026" if id in ('ink-wash-painting', 'multiplane-scenic-parallax', 'pixel-art-character-acting', 'heat-haze-refraction', 'geneva-drive', 'voronoi-cell-growth', 'moir-grating', 'fountain-spray', 'radar-sweep','truchet-tiles','piston-and-crankshaft','halftone-field','kintsugi-inspired-ceramic-repair', 'ice-crystal-growth', 'binary-star-barycenter') else "24 December 2026" if id in ("gear-train","planetary-terminator") else "23 December 2026" if id == "jacquard-weaving" else "22 December 2026" if id == "botanical-phyllotaxis" else "21 December 2026"
             origin = f"Material or mechanism reference: {reference} Reviewed {reviewed}."
         if id == "paper-cut-out-puppets":
             timeline = "Carry the slat to the gap by 4 s, seat and release it by 5.8 s, then cross from 6 to 9.3 s and hold."
