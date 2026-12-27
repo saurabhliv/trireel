@@ -142,5 +142,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "sgraffito-reveal",
+    "title": "Sgraffito reveal",
+    "research": {
+      "title": "University of Illinois, Object Materials, Slip or Engobe",
+      "url": "https://psap.library.illinois.edu/collection-id-guide/objectmaterials"
+    },
+    "preview": {
+      "title": "The River Plate",
+      "description": "A steel point cuts a carp and its wake through the midnight slip on a turning plate.",
+      "stem": "the-river-plate",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "screenprint-squeegee",
+    "title": "Screenprint squeegee",
+    "research": {
+      "title": "The Met, Screenprint",
+      "url": "https://www.metmuseum.org/zh/about-the-met/collection-areas/drawings-and-prints/materials-and-techniques/printmaking/screenprint"
+    },
+    "preview": {
+      "title": "Two Inks at Sea",
+      "description": "A red sun and a blue sail meet on the print table. Their overlap makes a third colour.",
+      "stem": "two-inks-at-sea",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "basket-weave-assembly",
+    "title": "Basket weave assembly",
+    "research": {
+      "title": "Pratt Textile Research Lab, Wovens",
+      "url": "https://textileresearchlab.pratt.edu/construction/wovens"
+    },
+    "preview": {
+      "title": "The Reed Mat",
+      "description": "Broad reeds bend over and under their neighbours. A coral binding locks the square into a serving mat.",
+      "stem": "the-reed-mat",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "dolly-zoom",
+    "title": "Dolly zoom",
+    "research": {
+      "title": "Nashville Film Institute, Dolly Zoom",
+      "url": "https://www.nfi.edu/cinematic-shots/3/"
+    },
+    "preview": {
+      "title": "The Long Platform",
+      "description": "A traveller stays the same size as a distant train fills the station arch. The suitcase tips toward the arriving light.",
+      "stem": "the-long-platform",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "jelly-spring",
+    "title": "Jelly spring",
+    "research": {
+      "title": "University of Florida, Damped and Driven Harmonic Oscillator",
+      "url": "https://cmp.phys.ufl.edu/files/damped-driven-oscillator.html"
+    },
+    "preview": {
+      "title": "A Cherry on Top",
+      "description": "A spoon taps a raspberry jelly. Just as the wobble subsides, a cherry drops and sets it off again.",
+      "stem": "a-cherry-on-top",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

@@ -88,7 +88,27 @@ export default [
     "dimension": "2D",
     "motion": "Scratch through a moving top coat to expose a contrasting layer in rough-edged marks.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "University of Illinois, Object Materials, Slip or Engobe",
+      "url": "https://psap.library.illinois.edu/collection-id-guide/objectmaterials"
+    },
+    "preview": {
+      "title": "The River Plate",
+      "description": "A steel point cuts a carp and its wake through the midnight slip on a turning plate.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-river-plate-16x9.mp4",
+          "poster": "media/showcases/the-river-plate-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-river-plate-9x16.mp4",
+          "poster": "media/showcases/the-river-plate-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "pointillist-painting",
@@ -273,7 +293,27 @@ export default [
     "dimension": "2D",
     "motion": "Wipe flat spot colors through separate stencil screens and add visible overprint at intersections.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "The Met, Screenprint",
+      "url": "https://www.metmuseum.org/zh/about-the-met/collection-areas/drawings-and-prints/materials-and-techniques/printmaking/screenprint"
+    },
+    "preview": {
+      "title": "Two Inks at Sea",
+      "description": "A red sun and a blue sail meet on the print table. Their overlap makes a third colour.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/two-inks-at-sea-16x9.mp4",
+          "poster": "media/showcases/two-inks-at-sea-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/two-inks-at-sea-9x16.mp4",
+          "poster": "media/showcases/two-inks-at-sea-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "comic-book-panels",
@@ -1088,7 +1128,27 @@ export default [
     "dimension": "3D",
     "motion": "Coordinate camera distance and focal length to preserve subject scale while the background compresses.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Nashville Film Institute, Dolly Zoom",
+      "url": "https://www.nfi.edu/cinematic-shots/3/"
+    },
+    "preview": {
+      "title": "The Long Platform",
+      "description": "A traveller stays the same size as a distant train fills the station arch. The suitcase tips toward the arriving light.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-long-platform-16x9.mp4",
+          "poster": "media/showcases/the-long-platform-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-long-platform-9x16.mp4",
+          "poster": "media/showcases/the-long-platform-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "rack-focus-reveal",
@@ -1853,7 +1913,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Bend wide strips over and under existing strands with visible physical spacing.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Pratt Textile Research Lab, Wovens",
+      "url": "https://textileresearchlab.pratt.edu/construction/wovens"
+    },
+    "preview": {
+      "title": "The Reed Mat",
+      "description": "Broad reeds bend over and under their neighbours. A coral binding locks the square into a serving mat.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-reed-mat-16x9.mp4",
+          "poster": "media/showcases/the-reed-mat-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-reed-mat-9x16.mp4",
+          "poster": "media/showcases/the-reed-mat-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "knitted-loop-construction",
@@ -3225,7 +3305,27 @@ export default [
     "motion": "Oscillate a soft outline while preserving a steady visual centroid.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Elastic motion explainers"
+    "use": "Elastic motion explainers",
+    "research": {
+      "title": "University of Florida, Damped and Driven Harmonic Oscillator",
+      "url": "https://cmp.phys.ufl.edu/files/damped-driven-oscillator.html"
+    },
+    "preview": {
+      "title": "A Cherry on Top",
+      "description": "A spoon taps a raspberry jelly. Just as the wobble subsides, a cherry drops and sets it off again.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/a-cherry-on-top-16x9.mp4",
+          "poster": "media/showcases/a-cherry-on-top-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/a-cherry-on-top-9x16.mp4",
+          "poster": "media/showcases/a-cherry-on-top-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "bloom-petals",

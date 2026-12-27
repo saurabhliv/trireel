@@ -16,8 +16,8 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
 | Editable starter packages in source | 50 |
-| Public paid previews | 9 |
-| Matching private packages | 9 |
+| Public paid previews | 14 |
+| Matching private packages | 14 |
 
 The initial catalog contains 307 style records. Expand the catalog as technique research supports additional distinct styles. Every block of 25 public previews gets an overlap audit for mechanics, framing and provenance. The public gallery inventory is the release tally.
 
@@ -281,3 +281,21 @@ Reviewed 26 December 2026. The public edition includes rendered media only for t
 | [Clear the Pass](https://saurabhliv.github.io/trireel/?showcase=four-bar-linkage#library) | [Mechanics Reference](https://www.mechref.org/dyn/four_bar_linkages_applications/) describes a closed linkage with pinned rigid bars. The robot reaches arbitrary destinations. This output shaft rocks through a constrained arc. | The windshield records the sweep in cleared frost. An unloaded rocker would lose that history. | The first clear wedge grows from the right, the sun rises over the peaks and the blade parks outside the centre. The connecting rod briefly crosses a pivot in projection. 2 2 1 2 2 2 = 11. |
 
 The frame-count parser initially misread additional stream metadata. Explicit numeric output confirmed 288 frames. Repeat checks also caught two sample times inside an identical hold. Rechecked motion before the hold and the actual last frame separately. Two of three films required art or timing revision. Verify live delivery before counting these three.
+
+## 27 December 2026 | Collection review
+
+India dates. Gear train and Planetary terminator were two starters on 24 December. Verified additions on 25 December were 15 starters. On 26 December the final twelve starters and three previews brought the total to 50 and nine. At opening today both main branches matched the release ledger. No unfinished IDs. Keep ten as the baseline until a full week of evidence is available.
+
+The full research HTML was absent from both branches and the local project. The preserved viewing notes distinguish the crosswalk camera reveal, Kyoto depth layers, a clear silhouette and restrained marble staging. Use those observations separately, with the individual references below read on 27 December. No source art imported. All examples use original procedural assets and absolute seconds. The paid sources, controls and render instructions stay in the private packages.
+
+Review order is hook, art direction, hierarchy, motion, edit and payoff. Numbers apply to both cuts unless marked. Each silent public film is 12 seconds at 24 fps, 960 × 540 and 540 × 960. Six reverse seeks per shape, 288 decoded frames per cut, eight checkpoints inspected at phone scale. The two shapes count once.
+
+### Batch A
+
+| Film and reference observation | Direction assumption | Decoded review |
+|---|---|---|
+| [The River Plate](https://saurabhliv.github.io/trireel/?showcase=sgraffito-reveal#library) · [Illinois PSAP](https://psap.library.illinois.edu/collection-id-guide/objectmaterials) describes scratching through slip to clay. Direct film scratching renews marks on moving frames. Here the grooves remain on the plate. | A carp has a long contour and separate scale marks. A second diver would make it hard to distinguish this from scratched film. | Added travel between cuts and reduced rotation. The point turns at the tail and returns for the eye before cutting the wake. Tiny chips merge at phone size. 2 2 1 2 2 2 = 11. |
+| [Two Inks at Sea](https://saurabhliv.github.io/trireel/?showcase=screenprint-squeegee#library) · [The Met](https://www.metmuseum.org/zh/about-the-met/collection-areas/drawings-and-prints/materials-and-techniques/printmaking/screenprint) describes a stencil and mesh. Risograph registration offsets layers. Here ink advances behind the blade through two screens. | Use a shared sailboat rather than another flower. A tall sail crosses the sun and shows a third colour without a caption. | Started later in the red pass to avoid a blank opening. Blue climbs through the hull and darkens the sun. The screen exchange is quick. 2 2 2 2 1 2 = 11. |
+| [The Reed Mat](https://saurabhliv.github.io/trireel/?showcase=basket-weave-assembly#library) · [Pratt](https://textileresearchlab.pratt.edu/construction/wovens) shows alternating plain interlace. The Jacquard owl selects thread lifts by image row. This mat bends wide strips at crossings. | Choose a flat serving mat over repeating the owl. Spacing, the loose reed and the perimeter are visible together. | Alternating tips pass under the dark cross strips. Four edges close over the loose ends. Replaced thousands of single strokes with shaded paths after real-time export ran long. The centre repeats and fine reed grain recedes. 2 2 1 2 1 2 = 10. |
+| [The Long Platform](https://saurabhliv.github.io/trireel/?showcase=dolly-zoom#library) · [NFI](https://www.nfi.edu/cinematic-shots/3/) combines camera travel and zoom. Unlike the orchard’s lateral parallax, arch scale changes around a constant-size traveller. | Keep a station as in The Last Platform. A train supplies depth and a reason to lift the case. A hallway alone would lack a second action. | Moved the traveller onto the platform so both headlights read. The arch grows as the cap stays level. The case tip is subtle. 2 2 2 2 1 2 = 11. |
+| [A Cherry on Top](https://saurabhliv.github.io/trireel/?showcase=jelly-spring#library) · [University of Florida](https://cmp.phys.ufl.edu/files/damped-driven-oscillator.html) describes a damped oscillator. Unlike the rotating dominoes, one body deforms and returns to equilibrium. | A spoon starts lateral sway. Fruit supplies a second vertical impulse with a permanent change, unlike a second spoon tap. | Anchored the base and accelerated the falling fruit after an initial floating squash. The crown rebounds and settles. The wait between hits is long. 2 2 2 2 1 2 = 11. |
