@@ -117,7 +117,27 @@ export default [
     "dimension": "2D",
     "motion": "Lay down separate color dots in timed clusters that resolve into a subject at viewing distance.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Art Institute of Chicago, optical blending in Seurat",
+      "url": "https://shop.artic.edu/collections/prints/products/60442"
+    },
+    "preview": {
+      "title": "Bitter Orange",
+      "description": "A handful of blue and amber dots becomes a bowl of oranges. Sunlight glints on the last fruit.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/bitter-orange-16x9.mp4",
+          "poster": "media/showcases/bitter-orange-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/bitter-orange-9x16.mp4",
+          "poster": "media/showcases/bitter-orange-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "pencil-sketch",
@@ -836,7 +856,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Move a perspective grid toward camera beneath a banded sun and chromatic horizon silhouettes.",
     "edition": "Full collection",
-    "reference": "Synthwave"
+    "reference": "Synthwave",
+    "research": {
+      "title": "Art Institute of Chicago, What Is Perspective?",
+      "url": "https://archive.artic.edu/sciarttech/2d1.html"
+    },
+    "preview": {
+      "title": "Violet Overpass",
+      "description": "A magenta coupe races through luminous gates. The last arch opens onto a striped sun.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/violet-overpass-16x9.mp4",
+          "poster": "media/showcases/violet-overpass-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/violet-overpass-9x16.mp4",
+          "poster": "media/showcases/violet-overpass-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "8-bit-parallax-platform-world",
@@ -2403,7 +2443,27 @@ export default [
     "motion": "Run three staggered odometers into a locked final reading.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Metrics and milestones"
+    "use": "Metrics and milestones",
+    "research": {
+      "title": "Smithsonian National Museum of American History, Counter for Odometer",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_690547"
+    },
+    "preview": {
+      "title": "The Hundredth Turn",
+      "description": "A brass distance counter rolls from 096 to 100 as the front wheel of a bicycle climbs into morning.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-hundredth-turn-16x9.mp4",
+          "poster": "media/showcases/the-hundredth-turn-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-hundredth-turn-9x16.mp4",
+          "poster": "media/showcases/the-hundredth-turn-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "split-shutter-type",
@@ -2929,7 +2989,27 @@ export default [
     "motion": "Give bodies separate tilted elliptical paths with depth ordering.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Space and network explainers"
+    "use": "Space and network explainers",
+    "research": {
+      "title": "NASA, Launchpad Satellite Orbits educator guide",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/eclips/assets/documents/educator-guide-launchpad-satellite-orbits.pdf#page=10"
+    },
+    "preview": {
+      "title": "Relay at Dusk",
+      "description": "Two satellites dip behind a banded planet and return on opposite sides to exchange a signal.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/relay-at-dusk-16x9.mp4",
+          "poster": "media/showcases/relay-at-dusk-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/relay-at-dusk-9x16.mp4",
+          "poster": "media/showcases/relay-at-dusk-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "voxel-assembly",
@@ -3335,7 +3415,27 @@ export default [
     "motion": "Unfold layered radial petals through a slow phase shift.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Growth and transformations"
+    "use": "Growth and transformations",
+    "research": {
+      "title": "University of Nebraska, On the Movements of Petals",
+      "url": "https://digitalcommons.unl.edu/univstudiespapers/85/"
+    },
+    "preview": {
+      "title": "First Light on the Pond",
+      "description": "A closed lotus unfolds ring by ring. Gold filaments rise in the centre as the last petals relax.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/first-light-on-the-pond-16x9.mp4",
+          "poster": "media/showcases/first-light-on-the-pond-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/first-light-on-the-pond-9x16.mp4",
+          "poster": "media/showcases/first-light-on-the-pond-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "flocking-silhouettes",

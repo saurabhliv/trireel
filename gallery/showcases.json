@@ -217,5 +217,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "pointillist-painting",
+    "title": "Pointillist painting",
+    "research": {
+      "title": "Art Institute of Chicago, optical blending in Seurat",
+      "url": "https://shop.artic.edu/collections/prints/products/60442"
+    },
+    "preview": {
+      "title": "Bitter Orange",
+      "description": "A handful of blue and amber dots becomes a bowl of oranges. Sunlight glints on the last fruit.",
+      "stem": "bitter-orange",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "synthwave-landscape",
+    "title": "Synthwave landscape",
+    "research": {
+      "title": "Art Institute of Chicago, What Is Perspective?",
+      "url": "https://archive.artic.edu/sciarttech/2d1.html"
+    },
+    "preview": {
+      "title": "Violet Overpass",
+      "description": "A magenta coupe races through luminous gates. The last arch opens onto a striped sun.",
+      "stem": "violet-overpass",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "rolling-digits",
+    "title": "Rolling digits",
+    "research": {
+      "title": "Smithsonian National Museum of American History, Counter for Odometer",
+      "url": "https://americanhistory.si.edu/collections/object/nmah_690547"
+    },
+    "preview": {
+      "title": "The Hundredth Turn",
+      "description": "A brass distance counter rolls from 096 to 100 as the front wheel of a bicycle climbs into morning.",
+      "stem": "the-hundredth-turn",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "bloom-petals",
+    "title": "Bloom petals",
+    "research": {
+      "title": "University of Nebraska, On the Movements of Petals",
+      "url": "https://digitalcommons.unl.edu/univstudiespapers/85/"
+    },
+    "preview": {
+      "title": "First Light on the Pond",
+      "description": "A closed lotus unfolds ring by ring. Gold filaments rise in the centre as the last petals relax.",
+      "stem": "first-light-on-the-pond",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "orbiting-satellites",
+    "title": "Orbiting satellites",
+    "research": {
+      "title": "NASA, Launchpad Satellite Orbits educator guide",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/eclips/assets/documents/educator-guide-launchpad-satellite-orbits.pdf#page=10"
+    },
+    "preview": {
+      "title": "Relay at Dusk",
+      "description": "Two satellites dip behind a banded planet and return on opposite sides to exchange a signal.",
+      "stem": "relay-at-dusk",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]
