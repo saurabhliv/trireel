@@ -292,5 +292,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "torn-paper-collage",
+    "title": "Torn-paper collage",
+    "research": {
+      "title": "MoMA, Papier collé",
+      "url": "https://www.moma.org/collection/terms/papier-coll%C3%A9"
+    },
+    "preview": {
+      "title": "A Village in Pieces",
+      "description": "Ragged mountain layers slide into place behind a red cabin. The final scrap lights its window.",
+      "stem": "a-village-in-pieces",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "op-art-tunnel",
+    "title": "Op-art tunnel",
+    "research": {
+      "title": "MoMA, Op art",
+      "url": "https://www.moma.org/collection/terms/op-art"
+    },
+    "preview": {
+      "title": "The Turning Eye",
+      "description": "An orange marble follows a winding black and ivory tunnel until the rings close into an eye.",
+      "stem": "the-turning-eye",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "transit-map",
+    "title": "Transit map",
+    "research": {
+      "title": "London Transport Museum, Pocket Underground map",
+      "url": "https://artsandculture.google.com/asset/pocket-underground-map-henry-c-beck/AQGrQloi9u07rQ?hl=en"
+    },
+    "preview": {
+      "title": "Meet at Central",
+      "description": "A letter travels on the coral line, crosses the interchange and rides the blue line to a house across the river.",
+      "stem": "meet-at-central",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "solar-shadow-study",
+    "title": "Solar shadow study",
+    "research": {
+      "title": "Georgia Tech, Properties of Sunlight",
+      "url": "https://alan.ece.gatech.edu/ECE4833/Lectures/Lecture2_PropertiesOfSunlight.pdf#page=17"
+    },
+    "preview": {
+      "title": "The Sundial Court",
+      "description": "The shadow of a sandstone obelisk crosses a tiled courtyard, shortens at noon and reaches a turquoise inlay at sunset.",
+      "stem": "the-sundial-court",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "wind-up-tin-toy",
+    "title": "Wind-up tin toy",
+    "research": {
+      "title": "Museums Victoria, Wind-Up Toy Kangaroo",
+      "url": "https://collections.museumsvictoria.com.au/items/256136"
+    },
+    "preview": {
+      "title": "One Last Turn",
+      "description": "A brass key winds in three clicks. A little tin duck rolls across a playroom to tap beaks with its chick.",
+      "stem": "one-last-turn",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

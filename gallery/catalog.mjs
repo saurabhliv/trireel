@@ -525,7 +525,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Assemble rough-edged fragments with tactile seams, parallax, and interrupted hand-placed motion.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "MoMA, Papier collé",
+      "url": "https://www.moma.org/collection/terms/papier-coll%C3%A9"
+    },
+    "preview": {
+      "title": "A Village in Pieces",
+      "description": "Ragged mountain layers slide into place behind a red cabin. The final scrap lights its window.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/a-village-in-pieces-16x9.mp4",
+          "poster": "media/showcases/a-village-in-pieces-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/a-village-in-pieces-9x16.mp4",
+          "poster": "media/showcases/a-village-in-pieces-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "accordion-pop-up-book",
@@ -625,7 +645,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Wind a key and transfer its rotation into a short, mechanically linked motion cycle on painted metal.",
     "edition": "Full collection",
-    "reference": "Tin Toy"
+    "reference": "Tin Toy",
+    "research": {
+      "title": "Museums Victoria, Wind-Up Toy Kangaroo",
+      "url": "https://collections.museumsvictoria.com.au/items/256136"
+    },
+    "preview": {
+      "title": "One Last Turn",
+      "description": "A brass key winds in three clicks. A little tin duck rolls across a playroom to tap beaks with its chick.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/one-last-turn-16x9.mp4",
+          "poster": "media/showcases/one-last-turn-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/one-last-turn-9x16.mp4",
+          "poster": "media/showcases/one-last-turn-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "wooden-peg-puppets",
@@ -964,7 +1004,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Use displaced black-and-white contours to imply depth changes through optical motion.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "MoMA, Op art",
+      "url": "https://www.moma.org/collection/terms/op-art"
+    },
+    "preview": {
+      "title": "The Turning Eye",
+      "description": "An orange marble follows a winding black and ivory tunnel until the rings close into an eye.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-turning-eye-16x9.mp4",
+          "poster": "media/showcases/the-turning-eye-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-turning-eye-9x16.mp4",
+          "poster": "media/showcases/the-turning-eye-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "chromolithograph-poster",
@@ -1558,7 +1618,27 @@ export default [
     "dimension": "3D",
     "motion": "Animate sun angle across hours to show the changing shadow footprint of a modeled structure.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Georgia Tech, Properties of Sunlight",
+      "url": "https://alan.ece.gatech.edu/ECE4833/Lectures/Lecture2_PropertiesOfSunlight.pdf#page=17"
+    },
+    "preview": {
+      "title": "The Sundial Court",
+      "description": "The shadow of a sandstone obelisk crosses a tiled courtyard, shortens at noon and reaches a turquoise inlay at sunset.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-sundial-court-16x9.mp4",
+          "poster": "media/showcases/the-sundial-court-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-sundial-court-9x16.mp4",
+          "poster": "media/showcases/the-sundial-court-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "infrastructure-flyover",
@@ -3117,7 +3197,27 @@ export default [
     "motion": "Move markers along two distinct station routes with shared transfer stops.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Mobility and connections"
+    "use": "Mobility and connections",
+    "research": {
+      "title": "London Transport Museum, Pocket Underground map",
+      "url": "https://artsandculture.google.com/asset/pocket-underground-map-henry-c-beck/AQGrQloi9u07rQ?hl=en"
+    },
+    "preview": {
+      "title": "Meet at Central",
+      "description": "A letter travels on the coral line, crosses the interchange and rides the blue line to a house across the river.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/meet-at-central-16x9.mp4",
+          "poster": "media/showcases/meet-at-central-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/meet-at-central-9x16.mp4",
+          "poster": "media/showcases/meet-at-central-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "dependency-graph",
