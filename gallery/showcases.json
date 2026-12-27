@@ -367,5 +367,35 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "ripple-emitters",
+    "title": "Ripple emitters",
+    "research": {
+      "title": "The Physics Classroom, Two Point Source Interference",
+      "url": "https://www.physicsclassroom.com/PhysicsClassroom/media/LessonPlans/HonorsPhysics/LightColor/PathDifference.pdf#page=1"
+    },
+    "preview": {
+      "title": "The Lotus Pool",
+      "description": "Two koi circle crossing rings of rain. A final pulse at the centre opens a lotus.",
+      "stem": "the-lotus-pool",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "neon-path-trace",
+    "title": "Neon path trace",
+    "research": {
+      "title": "The Neon Museum, Las Vegas Luminaries, Oscar Gonzalez",
+      "url": "https://neonmuseum.org/las-vegas-luminaries/"
+    },
+    "preview": {
+      "title": "After Hours Launch",
+      "description": "A spark races around a dark sign, outlines a rocket and lights the engine. The rocket rises as stars streak past.",
+      "stem": "after-hours-launch",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

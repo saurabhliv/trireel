@@ -2991,7 +2991,27 @@ export default [
     "motion": "Emit expanding rings from staggered fixed sources.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Activation and propagation"
+    "use": "Activation and propagation",
+    "research": {
+      "title": "The Physics Classroom, Two Point Source Interference",
+      "url": "https://www.physicsclassroom.com/PhysicsClassroom/media/LessonPlans/HonorsPhysics/LightColor/PathDifference.pdf#page=1"
+    },
+    "preview": {
+      "title": "The Lotus Pool",
+      "description": "Two koi circle crossing rings of rain. A final pulse at the centre opens a lotus.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-lotus-pool-16x9.mp4",
+          "poster": "media/showcases/the-lotus-pool-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-lotus-pool-9x16.mp4",
+          "poster": "media/showcases/the-lotus-pool-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "snow-drift",
@@ -3885,7 +3905,27 @@ export default [
     "motion": "Light up a continuous contour with a moving segment and softer halo.",
     "edition": "Full collection",
     "reference": "Neon Lines",
-    "use": "Wayfinding and titles"
+    "use": "Wayfinding and titles",
+    "research": {
+      "title": "The Neon Museum, Las Vegas Luminaries, Oscar Gonzalez",
+      "url": "https://neonmuseum.org/las-vegas-luminaries/"
+    },
+    "preview": {
+      "title": "After Hours Launch",
+      "description": "A spark races around a dark sign, outlines a rocket and lights the engine. The rocket rises as stars streak past.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/after-hours-launch-16x9.mp4",
+          "poster": "media/showcases/after-hours-launch-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/after-hours-launch-9x16.mp4",
+          "poster": "media/showcases/after-hours-launch-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "process-conveyor",

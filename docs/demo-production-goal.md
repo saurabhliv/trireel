@@ -16,8 +16,8 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
 | Editable starter packages in source | 50 |
-| Public paid previews | 24 |
-| Matching private packages | 24 |
+| Public paid previews | 26 |
+| Matching private packages | 26 |
 
 The initial catalog contains 307 style records. Expand the catalog as technique research supports additional distinct styles. Every block of 25 public previews gets an overlap audit for mechanics, framing and provenance. The public gallery inventory is the release tally.
 
@@ -323,3 +323,14 @@ The [second deployment](https://github.com/saurabhliv/trireel/actions/runs/52063
 | [Meet at Central](https://saurabhliv.github.io/trireel/?showcase=transit-map#library) · [London Transport Museum, Pocket Underground map](https://artsandculture.google.com/asset/pocket-underground-map-henry-c-beck/AQGrQloi9u07rQ?hl=en) shows a schematic network with straight sections and distinct exchanges. Unlike a relay between orbiters the two carriers must meet at one fixed point. | Send a letter home instead of drawing anonymous routes. Use one yellow object to identify the transfer. | Corrected station alignment and enlarged the arrival light. The red and blue cars pause apart as the letter arcs across, then the window lights. Fine envelope detail and the opening scale are weaker in landscape. 1 2 1 2 2 2 = 10. |
 | [The Sundial Court](https://saurabhliv.github.io/trireel/?showcase=solar-shadow-study#library) · [Georgia Tech, Properties of Sunlight](https://alan.ece.gatech.edu/ECE4833/Lectures/Lecture2_PropertiesOfSunlight.pdf#page=17) relates solar position and shadow length. The planetary terminator separates light from dark on a sphere. This shaft casts onto another surface. | Choose a courtyard inlay over another globe. The mark predicts where a lengthening shadow will land. | Removed tile lines above the floor, rebuilt the shadow outline and eased the face lighting through noon. The tip retracts, swings and touches the turquoise ring. The sun nearly merges with the arches on entry. 1 2 2 2 2 2 = 11. |
 | [One Last Turn](https://saurabhliv.github.io/trireel/?showcase=wind-up-tin-toy#library) · [Museums Victoria, Wind-Up Toy Kangaroo](https://collections.museumsvictoria.com.au/items/256136) records a key opening in a tin animal. The gear study exposes a transmission. Here winding, release and distance are visible on the toy itself. | Pick a travelling duck over a stationary clock bird so that winding can buy a reunion. Link head movement to the axle. | Raised the chick on a block and adjusted the pan after the first beaks missed. Key turns precede wheel travel. The small reply is quick but both beaks meet and hold inside the narrow frame. 2 2 2 2 1 2 = 11. |
+
+### Batch D, 27 December 2026
+
+- [The Lotus Pool](https://saurabhliv.github.io/trireel/?showcase=ripple-emitters#library). The [two-source ripple tank](https://www.physicsclassroom.com/PhysicsClassroom/media/LessonPlans/HonorsPhysics/LightColor/PathDifference.pdf#page=1) informed staggered circular fronts. The koi orbit two rain sites before a central pulse opens the flower. Increased crest contrast and reduced the shadows beneath the tails. The middle orbit repeats. 2 2 2 2 1 2 = 11. Capture and encode at 87.24 / 95.96 fps.
+- [After Hours Launch](https://saurabhliv.github.io/trireel/?showcase=neon-path-trace#library). [The Neon Museum](https://neonmuseum.org/las-vegas-luminaries/) describes Oscar Gonzalez shaping glass for signs. A moving tip follows each tube, leaving a lit core on the dark sign. Ignition moves the rocket inside its frame. The unlit outline is subdued at phone size. 1 2 2 2 2 2 = 11. Capture and encode at 142.39 / 138.54 fps.
+
+Both silent films passed six reverse seeks, 288 decoded frames and eight visual checkpoints per cut. Measurements use local Canvas and FFmpeg, landscape then portrait.
+
+### Overlap review at 75 films and 25 collection previews
+
+Checked the 25 collection IDs against the starter techniques and each other. The Lotus Pool uses fixed sites with growing radii, unlike the nested moving camera in The Turning Eye or the expanding petals in Bloom petals. The flower is the payoff and can be removed without changing the wavefronts. The next film uses measured tube length and retained light, unlike a moving comet wake or the pen in Continuous line drawing. Both use independent seeded geometry and original artwork. No extra count for orientation, recurring motifs or hero placement.
