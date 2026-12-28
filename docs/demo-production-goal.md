@@ -334,3 +334,9 @@ Both silent films passed six reverse seeks, 288 decoded frames and eight visual 
 ### Overlap review at 75 films and 25 collection previews
 
 Checked the 25 collection IDs against the starter techniques and each other. The Lotus Pool uses fixed sites with growing radii, unlike the nested moving camera in The Turning Eye or the expanding petals in Bloom petals. The flower is the payoff and can be removed without changing the wavefronts. The next film uses measured tube length and retained light, unlike a moving comet wake or the pen in Continuous line drawing. Both use independent seeded geometry and original artwork. No extra count for orientation, recurring motifs or hero placement.
+
+## 28 December 2026 | Release reconciliation
+
+At opening the live gallery contained 50 starters and 24 collection IDs. The [27 December checks](https://github.com/saurabhliv/trireel/actions/runs/52065648344) for The Lotus Pool and After Hours Launch passed with deployment skipped. Keep their production reviews on the 27th. Credit publication only after both formats play on Pages. The paired packages were already present. Gear train and Planetary terminator remain on 24 December.
+
+For the pool, a shared lotus gives the expanding fronts a visible destination. An empty ripple tank would make the origin clearer but lose the last beat. For the sign, a rocket can depart when its circuit closes. Another static drawing would give little evidence that the light changed anything.
