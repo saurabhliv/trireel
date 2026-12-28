@@ -2893,7 +2893,27 @@ export default [
     "motion": "Open repeated wedges with a progressive angular delay.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Radial transitions"
+    "use": "Radial transitions",
+    "research": {
+      "title": "The Metropolitan Museum of Art, Folding fan, 1760s",
+      "url": "https://www.metmuseum.org/art/collection/search/461196"
+    },
+    "preview": {
+      "title": "The Painted Tide",
+      "description": "A lacquer fan opens rib by rib, joining fragments of a sunset. A fishing boat sails across the pleats.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-painted-tide-16x9.mp4",
+          "poster": "media/showcases/the-painted-tide-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-painted-tide-9x16.mp4",
+          "poster": "media/showcases/the-painted-tide-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "penrose-steps",
@@ -2981,7 +3001,27 @@ export default [
     "motion": "Drift small lights with independent oscillations and blinking phases.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Soft backgrounds and nature"
+    "use": "Soft backgrounds and nature",
+    "research": {
+      "title": "Firefly Conservation and Research, Light Pollution",
+      "url": "https://www.firefly.org/light-pollution.html"
+    },
+    "preview": {
+      "title": "A Light Answers",
+      "description": "One golden beetle flashes over the reeds. A second replies and the meadow lights up around them.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/a-light-answers-16x9.mp4",
+          "poster": "media/showcases/a-light-answers-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/a-light-answers-9x16.mp4",
+          "poster": "media/showcases/a-light-answers-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "ripple-emitters",
@@ -3153,7 +3193,27 @@ export default [
     "motion": "Transform and project visible cube faces according to depth.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Math and form studies"
+    "use": "Math and form studies",
+    "research": {
+      "title": "Wolfram MathWorld, Cube",
+      "url": "https://mathworld.wolfram.com/Cube.html"
+    },
+    "preview": {
+      "title": "Lucky Six",
+      "description": "An ivory die tumbles over a velvet target. Six gold points answer the winning face.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/lucky-six-16x9.mp4",
+          "poster": "media/showcases/lucky-six-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/lucky-six-9x16.mp4",
+          "poster": "media/showcases/lucky-six-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "terrain-ridges",
@@ -3475,7 +3535,27 @@ export default [
     "motion": "Compress an angled impression with jitter and concentric ink accents.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Status and badges"
+    "use": "Status and badges",
+    "research": {
+      "title": "Smithsonian National Postal Museum, Handstamp, FOR DEPOSIT ONLY",
+      "url": "https://postalmuseum.si.edu/object/npm_2006.2041.27"
+    },
+    "preview": {
+      "title": "Cleared for Flight",
+      "description": "Airmail waits beneath a brass seal. A red winged impression survives the lift and the envelope flies.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/cleared-for-flight-16x9.mp4",
+          "poster": "media/showcases/cleared-for-flight-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/cleared-for-flight-9x16.mp4",
+          "poster": "media/showcases/cleared-for-flight-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "ocean-bands",

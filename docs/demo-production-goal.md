@@ -16,8 +16,8 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
 | Editable starter packages in source | 50 |
-| Public paid previews | 26 |
-| Matching private packages | 26 |
+| Public paid previews | 30 |
+| Matching private packages | 30 |
 
 The initial catalog contains 307 style records. Expand the catalog as technique research supports additional distinct styles. Every block of 25 public previews gets an overlap audit for mechanics, framing and provenance. The public gallery inventory is the release tally.
 
@@ -340,3 +340,14 @@ Checked the 25 collection IDs against the starter techniques and each other. The
 At opening the live gallery contained 50 starters and 24 collection IDs. The [27 December checks](https://github.com/saurabhliv/trireel/actions/runs/52065648344) for The Lotus Pool and After Hours Launch passed with deployment skipped. Keep their production reviews on the 27th. Credit publication only after both formats play on Pages. The paired packages were already present. Gear train and Planetary terminator remain on 24 December.
 
 For the pool, a shared lotus gives the expanding fronts a visible destination. An empty ripple tank would make the origin clearer but lose the last beat. For the sign, a rocket can depart when its circuit closes. Another static drawing would give little evidence that the light changed anything.
+
+### 28 December | The die, letter, fan and meadow
+
+| Film and reference observation | Production assumption | Decoded phone review |
+|---|---|---|
+| [Lucky Six](https://saurabhliv.github.io/trireel/?showcase=spinning-polyhedron#library) · [Wolfram MathWorld, Cube](https://mathworld.wolfram.com/Cube.html) describes six square faces at right angles. The voxel study assembles separate blocks. Here one rigid body turns and hides its far faces. | Use a die over an unmarked cube so viewers can predict the landing and check it against the lights. | Three faces turn through view before the red six locks square to the camera. The six points answer in order. The middle turns are similar. 2 2 2 2 1 2 = 11. |
+| [Cleared for Flight](https://saurabhliv.github.io/trireel/?showcase=ink-stamp#library) · [Smithsonian National Postal Museum, Handstamp, FOR DEPOSIT ONLY](https://postalmuseum.si.edu/object/npm_2006.2041.27) identifies handle, block, cushion and die. Screenprint pulls colour along a blade. Here all the ink transfers on contact. | Return to the travelling letter instead of a generic approval badge. The wings can echo the impression. | An empty ending failed the portrait seek check. Kept the letter, added wings and moved the handle clear of the top edge. The seal persists after lift. Fine distress disappears. 2 2 1 2 2 2 = 11. |
+| [The Painted Tide](https://saurabhliv.github.io/trireel/?showcase=radial-fan#library) · [The Metropolitan Museum of Art, Folding fan, 1760s](https://www.metmuseum.org/art/collection/search/461196) records a painted leaf with sticks and guards. Unlike the iris wipe, this picture travels on separate sectors around a shared pivot. | A shared sailboat can cross the joins. A floral print would leave the painted scene still after opening. | Slowed the spread and moved the crossing earlier. A partial sun resolves across alternating folds and the boat clears it before the hold. The small sail loses contrast on yellow. 2 2 1 2 2 2 = 11. |
+| [A Light Answers](https://saurabhliv.github.io/trireel/?showcase=firefly-field#library) · [Firefly Conservation and Research, Light Pollution](https://www.firefly.org/light-pollution.html) discusses light signals between fireflies. The satellite study sends one pulse between defined orbits. These insects drift and blink independently. | Use two large callers instead of a uniform field to give the smaller lights a cue. | The lower light replies before the field fills. The pair settle face to face. The first faint flash takes a moment to register. 1 2 2 2 2 2 = 11. |
+
+[First deployment](https://github.com/saurabhliv/trireel/actions/runs/52229704241) reached 26 public collection films. The two carryovers advanced in both formats, with 109 deployed files matching the release copy. No starter IDs changed. References in today's new reviews were checked on 28 December. The full production HTML was unavailable locally and on both branches. The preserved notes on the crosswalk reveal, Kyoto layers, silhouette clarity and marble staging informed separate choices. Scores cover both cuts in hook, art direction, hierarchy, motion, edit and payoff order. Phone sheets sample eight points from each decoded 288-frame export. All scenes use original procedural assets.

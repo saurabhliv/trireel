@@ -397,5 +397,65 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "spinning-polyhedron",
+    "title": "Spinning polyhedron",
+    "research": {
+      "title": "Wolfram MathWorld, Cube",
+      "url": "https://mathworld.wolfram.com/Cube.html"
+    },
+    "preview": {
+      "title": "Lucky Six",
+      "description": "An ivory die tumbles over a velvet target. Six gold points answer the winning face.",
+      "stem": "lucky-six",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "ink-stamp",
+    "title": "Ink stamp",
+    "research": {
+      "title": "Smithsonian National Postal Museum, Handstamp, FOR DEPOSIT ONLY",
+      "url": "https://postalmuseum.si.edu/object/npm_2006.2041.27"
+    },
+    "preview": {
+      "title": "Cleared for Flight",
+      "description": "Airmail waits beneath a brass seal. A red winged impression survives the lift and the envelope flies.",
+      "stem": "cleared-for-flight",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "radial-fan",
+    "title": "Radial fan",
+    "research": {
+      "title": "The Metropolitan Museum of Art, Folding fan, 1760s",
+      "url": "https://www.metmuseum.org/art/collection/search/461196"
+    },
+    "preview": {
+      "title": "The Painted Tide",
+      "description": "A lacquer fan opens rib by rib, joining fragments of a sunset. A fishing boat sails across the pleats.",
+      "stem": "the-painted-tide",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "firefly-field",
+    "title": "Firefly field",
+    "research": {
+      "title": "Firefly Conservation and Research, Light Pollution",
+      "url": "https://www.firefly.org/light-pollution.html"
+    },
+    "preview": {
+      "title": "A Light Answers",
+      "description": "One golden beetle flashes over the reeds. A second replies and the meadow lights up around them.",
+      "stem": "a-light-answers",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]
