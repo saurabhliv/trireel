@@ -517,5 +517,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "ballpoint-crosshatch",
+    "title": "Ballpoint crosshatch",
+    "research": {
+      "title": "National Gallery of Art, Explore the Basics of Drawing",
+      "url": "https://www.nga.gov/educational-resources/explore-basics-drawing"
+    },
+    "preview": {
+      "title": "Blue Pear",
+      "description": "Blue strokes shade the curve of a pear. Crossing passes leave a highlight, then the fruit casts a shadow.",
+      "stem": "blue-pear",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "volcanic-lava-channel",
+    "title": "Volcanic lava channel",
+    "research": {
+      "title": "USGS, Kilauea Volcano, Lava Levees",
+      "url": "https://www.usgs.gov/media/images/kilauea-volcano-lava-levees"
+    },
+    "preview": {
+      "title": "The Ember Coast",
+      "description": "Lava streams down a crooked channel. The banks blacken while the hot centre feeds a new headland.",
+      "stem": "the-ember-coast",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "layer-cake",
+    "title": "Layer cake",
+    "research": {
+      "title": "King Arthur Baking, How to decorate a naked cake",
+      "url": "https://www.kingarthurbaking.com/blog/2021/06/03/how-to-decorate-a-naked-cake"
+    },
+    "preview": {
+      "title": "Three for Tea",
+      "description": "A layer of chocolate sponge meets a ribbon of cream. Two more tiers lock into place before strawberries crown the stack.",
+      "stem": "three-for-tea",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "venetian-slats",
+    "title": "Venetian slats",
+    "research": {
+      "title": "Adobe After Effects, Venetian Blinds",
+      "url": "https://helpx.adobe.com/th_en/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/transition-effects.html"
+    },
+    "preview": {
+      "title": "Night Shift",
+      "description": "A striped shop awning lifts. Daylight gives way to an evening bakery in sliding bands and a hot loaf appears in the window.",
+      "stem": "night-shift",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "forest-canopy-growth",
+    "title": "Forest canopy growth",
+    "research": {
+      "title": "Iowa State University, Designing Effective Visual Tools, layers of a forest",
+      "url": "https://asc.dso.iastate.edu/files/documents/Designing%20Effective%20Visual%20Tools%202023.pdf#page=17"
+    },
+    "preview": {
+      "title": "Above the Grove",
+      "description": "A copper bird waits on a young tree. Crowns rise through the mist and carry its nest into the light.",
+      "stem": "above-the-grove",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

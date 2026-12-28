@@ -196,7 +196,27 @@ export default [
     "dimension": "2D",
     "motion": "Build tonal depth with tightly spaced directional lines and occasional doubled strokes.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "National Gallery of Art, Explore the Basics of Drawing",
+      "url": "https://www.nga.gov/educational-resources/explore-basics-drawing"
+    },
+    "preview": {
+      "title": "Blue Pear",
+      "description": "Blue strokes shade the curve of a pear. Crossing passes leave a highlight, then the fruit casts a shadow.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/blue-pear-16x9.mp4",
+          "poster": "media/showcases/blue-pear-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/blue-pear-9x16.mp4",
+          "poster": "media/showcases/blue-pear-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "pen-and-ink-technical-illustration",
@@ -2359,7 +2379,27 @@ export default [
     "dimension": "3D",
     "motion": "Grow layered procedural tree crowns while varying their height through a common canopy profile.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Iowa State University, Designing Effective Visual Tools, layers of a forest",
+      "url": "https://asc.dso.iastate.edu/files/documents/Designing%20Effective%20Visual%20Tools%202023.pdf#page=17"
+    },
+    "preview": {
+      "title": "Above the Grove",
+      "description": "A copper bird waits on a young tree. Crowns rise through the mist and carry its nest into the light.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/above-the-grove-16x9.mp4",
+          "poster": "media/showcases/above-the-grove-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/above-the-grove-9x16.mp4",
+          "poster": "media/showcases/above-the-grove-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "eroded-canyon-formation",
@@ -2395,7 +2435,27 @@ export default [
     "dimension": "3D",
     "motion": "Move a heat-colored viscous stream between procedural banks and cool the edges.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "USGS, Kilauea Volcano, Lava Levees",
+      "url": "https://www.usgs.gov/media/images/kilauea-volcano-lava-levees"
+    },
+    "preview": {
+      "title": "The Ember Coast",
+      "description": "Lava streams down a crooked channel. The banks blacken while the hot centre feeds a new headland.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-ember-coast-16x9.mp4",
+          "poster": "media/showcases/the-ember-coast-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-ember-coast-9x16.mp4",
+          "poster": "media/showcases/the-ember-coast-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "destructible-ice-floe",
@@ -3787,7 +3847,27 @@ export default [
     "motion": "Replace alternating bands with staggered horizontal shutters.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Comparison sequences"
+    "use": "Comparison sequences",
+    "research": {
+      "title": "Adobe After Effects, Venetian Blinds",
+      "url": "https://helpx.adobe.com/th_en/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/transition-effects.html"
+    },
+    "preview": {
+      "title": "Night Shift",
+      "description": "A striped shop awning lifts. Daylight gives way to an evening bakery in sliding bands and a hot loaf appears in the window.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/night-shift-16x9.mp4",
+          "poster": "media/showcases/night-shift-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/night-shift-9x16.mp4",
+          "poster": "media/showcases/night-shift-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "mosaic-reveal",
@@ -4155,7 +4235,27 @@ export default [
     "motion": "Build a stack from the bottom, showing where each layer fits.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Stack architecture"
+    "use": "Stack architecture",
+    "research": {
+      "title": "King Arthur Baking, How to decorate a naked cake",
+      "url": "https://www.kingarthurbaking.com/blog/2021/06/03/how-to-decorate-a-naked-cake"
+    },
+    "preview": {
+      "title": "Three for Tea",
+      "description": "A layer of chocolate sponge meets a ribbon of cream. Two more tiers lock into place before strawberries crown the stack.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/three-for-tea-16x9.mp4",
+          "poster": "media/showcases/three-for-tea-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/three-for-tea-9x16.mp4",
+          "poster": "media/showcases/three-for-tea-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "count-and-classify",
