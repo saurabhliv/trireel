@@ -16,8 +16,8 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
 | Editable starter packages in source | 50 |
-| Public paid previews | 30 |
-| Matching private packages | 30 |
+| Public paid previews | 34 |
+| Matching private packages | 34 |
 
 The initial catalog contains 307 style records. Expand the catalog as technique research supports additional distinct styles. Every block of 25 public previews gets an overlap audit for mechanics, framing and provenance. The public gallery inventory is the release tally.
 
@@ -351,3 +351,12 @@ For the pool, a shared lotus gives the expanding fronts a visible destination. A
 | [A Light Answers](https://saurabhliv.github.io/trireel/?showcase=firefly-field#library) · [Firefly Conservation and Research, Light Pollution](https://www.firefly.org/light-pollution.html) discusses light signals between fireflies. The satellite study sends one pulse between defined orbits. These insects drift and blink independently. | Use two large callers instead of a uniform field to give the smaller lights a cue. | The lower light replies before the field fills. The pair settle face to face. The first faint flash takes a moment to register. 1 2 2 2 2 2 = 11. |
 
 [First deployment](https://github.com/saurabhliv/trireel/actions/runs/52229704241) reached 26 public collection films. The two carryovers advanced in both formats, with 109 deployed files matching the release copy. No starter IDs changed. References in today's new reviews were checked on 28 December. The full production HTML was unavailable locally and on both branches. The preserved notes on the crosswalk reveal, Kyoto layers, silhouette clarity and marble staging informed separate choices. Scores cover both cuts in hook, art direction, hierarchy, motion, edit and payoff order. Phone sheets sample eight points from each decoded 288-frame export. All scenes use original procedural assets.
+
+### 28 December | Wind, light, thresholds and focus
+
+| Film and reference observation | Production assumption | Decoded phone review |
+|---|---|---|
+| [The Red Scarf](https://saurabhliv.github.io/trireel/?showcase=snow-drift#library) · [National Weather Service, Drifting Snow](https://forecast.weather.gov/glossary.php?word=drifting+snow) links wind with uneven accumulations. Unlike fountain trajectories, several fall speeds share a lateral gust. | Use a red scarf to show where the gust ends. Snow on an empty ridge would offer little to follow. | The scarf whips across the nose and settles around the neck. Its loose end enters from outside portrait. The front flakes briefly obscure a button. 2 2 1 2 2 2 = 11. |
+| [The Second Sky](https://saurabhliv.github.io/trireel/?showcase=aurora-curtains#library) · [NASA, What Powers Auroral Space Battery](https://science.nasa.gov/blogs/science-news/2026/01/29/nasa-missions-help-identify-what-powers-auroral-space-battery/) describes luminous curtains. Unlike the discrete synthesizer road grid, translucent wave bands overlap and reflect. | Return to a mountain lake instead of a plain sky. The second arc should become easier to recognise as the water stills. | Extended the reflection samples at the edges. Violet passes through green and both settle between the banks. The reflected arc is smaller in landscape and the change is gradual. 2 2 1 2 1 2 = 10. |
+| [Moon on the Dial](https://saurabhliv.github.io/trireel/?showcase=dither-gradient#library) · [ImageMagick, Color Quantization and Dithering](https://usage.imagemagick.org/quantize/) describes threshold maps. The halftone study varies dot sizes. Here fixed square cells switch among four inks. | Repeat a sky over water, substituting a moving moon for the curtain so the stepped tonal transitions are easy to track. | The moon clears the ridge, drawing a peach path down the lake. The sky darkens in visible steps. Fine squares merge into bands at small sizes. 2 2 1 2 2 2 = 11. |
+| [Room Seven](https://saurabhliv.github.io/trireel/?showcase=rack-focus-reveal#library) · [Adobe Stock Artist Field Guide, Rack focus](https://adobestock.adobe.com/rs/269-YNG-601/images/Adobe_Stock_Artist_Field_Guide_Metadata_2021_spring_rev_FULL.pdf#page=64) defines a focus change within a shot. Unlike the platform dolly zoom the sharp plane changes before any reframing. | Use a numbered key instead of another platform. Matching sevens give the eye a destination and the boat becomes a surprise. | Moved the boat inside the jamb and centred the door after the focus change. Both sevens read in sequence. The door pauses briefly before opening onto the sail. 2 2 2 2 1 2 = 11. |

@@ -1257,7 +1257,27 @@ export default [
     "dimension": "3D",
     "motion": "Move the focus plane from a foreground subject to a distant subject during one shot.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Adobe Stock Artist Field Guide, Rack focus",
+      "url": "https://adobestock.adobe.com/rs/269-YNG-601/images/Adobe_Stock_Artist_Field_Guide_Metadata_2021_spring_rev_FULL.pdf#page=64"
+    },
+    "preview": {
+      "title": "Room Seven",
+      "description": "A key marked seven hangs in front of a blurred corridor. Focus finds its matching door and the door opens to the sea.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/room-seven-16x9.mp4",
+          "poster": "media/showcases/room-seven-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/room-seven-9x16.mp4",
+          "poster": "media/showcases/room-seven-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "macro-product-tracking",
@@ -3061,7 +3081,27 @@ export default [
     "motion": "Fall gentle flakes at different speeds with horizontal wind.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Weather and seasonal stories"
+    "use": "Weather and seasonal stories",
+    "research": {
+      "title": "National Weather Service, Drifting Snow",
+      "url": "https://forecast.weather.gov/glossary.php?word=drifting+snow"
+    },
+    "preview": {
+      "title": "The Red Scarf",
+      "description": "Wind drives snow around a little snowman. A loose red scarf rides the gust and catches around his neck.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-red-scarf-16x9.mp4",
+          "poster": "media/showcases/the-red-scarf-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-red-scarf-9x16.mp4",
+          "poster": "media/showcases/the-red-scarf-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "radial-shockwave",
@@ -3851,7 +3891,27 @@ export default [
     "motion": "Move a stepped gradient through a repeating threshold matrix.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Low-bit artwork"
+    "use": "Low-bit artwork",
+    "research": {
+      "title": "ImageMagick, Color Quantization and Dithering",
+      "url": "https://usage.imagemagick.org/quantize/"
+    },
+    "preview": {
+      "title": "Moon on the Dial",
+      "description": "A pearl of light rolls along a mountain ridge. Four inks turn dusk into a silver path across the lake.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/moon-on-the-dial-16x9.mp4",
+          "poster": "media/showcases/moon-on-the-dial-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/moon-on-the-dial-9x16.mp4",
+          "poster": "media/showcases/moon-on-the-dial-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "vhs-tracking-slip",
@@ -3975,7 +4035,27 @@ export default [
     "motion": "Wave translucent color bands across the frame at staggered phases.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Atmosphere and stage backgrounds"
+    "use": "Atmosphere and stage backgrounds",
+    "research": {
+      "title": "NASA, What Powers Auroral Space Battery",
+      "url": "https://science.nasa.gov/blogs/science-news/2026/01/29/nasa-missions-help-identify-what-powers-auroral-space-battery/"
+    },
+    "preview": {
+      "title": "The Second Sky",
+      "description": "A green arc sweeps over a mountain lake. The wind drops and a second sky appears between the peaks.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-second-sky-16x9.mp4",
+          "poster": "media/showcases/the-second-sky-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-second-sky-9x16.mp4",
+          "poster": "media/showcases/the-second-sky-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "neon-path-trace",
