@@ -592,5 +592,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "soft-body-impact",
+    "title": "Soft-body impact",
+    "research": {
+      "title": "Adobe, 12 animation principles",
+      "url": "https://www.adobe.com/in/creativecloud/roc/blog/video/animation-principles.html"
+    },
+    "preview": {
+      "title": "The Last Drop",
+      "description": "A golden drop squeezes through a pair of rollers, lands on a pad and bounces back into shape.",
+      "stem": "the-last-drop",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "ghosted-pose-overlay",
+    "title": "Ghosted pose overlay",
+    "research": {
+      "title": "Blender Extensions, B Onion Skin",
+      "url": "https://extensions.blender.org/add-ons/b-onion-skin/"
+    },
+    "preview": {
+      "title": "Home Run",
+      "description": "Translucent bats mark the swing ahead and behind. At contact the baseball sails out of the stadium.",
+      "stem": "home-run",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "cave-formation-reveal",
+    "title": "Cave formation reveal",
+    "research": {
+      "title": "USGS, Cave Columns",
+      "url": "https://www.usgs.gov/media/images/cave-columns"
+    },
+    "preview": {
+      "title": "The Hidden Cathedral",
+      "description": "A searchlight slips past limestone teeth to find a hall of fluted columns and an underground lake.",
+      "stem": "the-hidden-cathedral",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "split-screen-parallel-action",
+    "title": "Split-screen parallel action",
+    "research": {
+      "title": "StudioBinder, Split Screen Technique",
+      "url": "https://www.studiobinder.com/videos/split-screen-technique/"
+    },
+    "preview": {
+      "title": "Half a Heart",
+      "description": "Two couriers fly through separate skies. When the border disappears, their parcels make one heart.",
+      "stem": "half-a-heart",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "time-lapse-illustration",
+    "title": "Time-lapse illustration",
+    "research": {
+      "title": "NASA, Create A Sundial Activity",
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/10/Create-A-Sundial-Activity.pdf#page=1"
+    },
+    "preview": {
+      "title": "One Day at the Mill",
+      "description": "Fast clouds race the sun over a working mill. The sails slow and the last lights come on across the hill.",
+      "stem": "one-day-at-the-mill",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

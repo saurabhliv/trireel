@@ -1212,7 +1212,27 @@ export default [
     "dimension": "2D",
     "motion": "Synchronize two independent illustrated scenes at a shared visual beat.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "StudioBinder, Split Screen Technique",
+      "url": "https://www.studiobinder.com/videos/split-screen-technique/"
+    },
+    "preview": {
+      "title": "Half a Heart",
+      "description": "Two couriers fly through separate skies. When the border disappears, their parcels make one heart.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/half-a-heart-16x9.mp4",
+          "poster": "media/showcases/half-a-heart-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/half-a-heart-9x16.mp4",
+          "poster": "media/showcases/half-a-heart-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "match-cut-montage",
@@ -1230,7 +1250,27 @@ export default [
     "dimension": "2D",
     "motion": "Show a scene changing over a compressed day with shifting shadows and recurring moving elements.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "NASA, Create A Sundial Activity",
+      "url": "https://science.nasa.gov/wp-content/uploads/2023/10/Create-A-Sundial-Activity.pdf#page=1"
+    },
+    "preview": {
+      "title": "One Day at the Mill",
+      "description": "Fast clouds race the sun over a working mill. The sails slow and the last lights come on across the hill.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/one-day-at-the-mill-16x9.mp4",
+          "poster": "media/showcases/one-day-at-the-mill-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/one-day-at-the-mill-9x16.mp4",
+          "poster": "media/showcases/one-day-at-the-mill-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "spotlit-stage-blocking",
@@ -1450,7 +1490,27 @@ export default [
     "dimension": "3D",
     "motion": "Deform a flexible object on impact and let its volume and shape recover over time.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Adobe, 12 animation principles",
+      "url": "https://www.adobe.com/in/creativecloud/roc/blog/video/animation-principles.html"
+    },
+    "preview": {
+      "title": "The Last Drop",
+      "description": "A golden drop squeezes through a pair of rollers, lands on a pad and bounces back into shape.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-last-drop-16x9.mp4",
+          "poster": "media/showcases/the-last-drop-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-last-drop-9x16.mp4",
+          "poster": "media/showcases/the-last-drop-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "granular-avalanche",
@@ -2242,7 +2302,27 @@ export default [
     "dimension": "2D",
     "motion": "Layer prior and future poses at controlled opacities to teach movement through space.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Blender Extensions, B Onion Skin",
+      "url": "https://extensions.blender.org/add-ons/b-onion-skin/"
+    },
+    "preview": {
+      "title": "Home Run",
+      "description": "Translucent bats mark the swing ahead and behind. At contact the baseball sails out of the stadium.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/home-run-16x9.mp4",
+          "poster": "media/showcases/home-run-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/home-run-9x16.mp4",
+          "poster": "media/showcases/home-run-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "screen-direction-chase",
@@ -2473,7 +2553,27 @@ export default [
     "dimension": "3D",
     "motion": "Track the camera into a procedural enclosure and reveal layered shapes with moving local light.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "USGS, Cave Columns",
+      "url": "https://www.usgs.gov/media/images/cave-columns"
+    },
+    "preview": {
+      "title": "The Hidden Cathedral",
+      "description": "A searchlight slips past limestone teeth to find a hall of fluted columns and an underground lake.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-hidden-cathedral-16x9.mp4",
+          "poster": "media/showcases/the-hidden-cathedral-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-hidden-cathedral-9x16.mp4",
+          "poster": "media/showcases/the-hidden-cathedral-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "pointer-directed-puppet",
