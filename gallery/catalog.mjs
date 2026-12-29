@@ -1643,7 +1643,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Advect and distort a bright tapering plume while sparks rise independently.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Blender Manual, Fluid domain settings",
+      "url": "https://docs.blender.org/manual/en/5.1/physics/fluid/type/domain/settings.html"
+    },
+    "preview": {
+      "title": "Lift at Dusk",
+      "description": "A burner flares beneath a striped balloon. The view pulls back as the balloon lifts out of a dark valley.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/lift-at-dusk-16x9.mp4",
+          "poster": "media/showcases/lift-at-dusk-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/lift-at-dusk-9x16.mp4",
+          "poster": "media/showcases/lift-at-dusk-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "underwater-caustics",
@@ -1849,7 +1869,27 @@ export default [
     "dimension": "3D",
     "motion": "Tilt and cut a modeled iceberg to compare its visible top with submerged structure.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "NOAA, What is an iceberg?",
+      "url": "https://oceanservice.noaa.gov/facts/iceberg.html"
+    },
+    "preview": {
+      "title": "Under the Tip",
+      "description": "The waterline rises above the camera, revealing a deep keel. A little submarine follows the underside and switches on its lamp.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/under-the-tip-16x9.mp4",
+          "poster": "media/showcases/under-the-tip-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/under-the-tip-9x16.mp4",
+          "poster": "media/showcases/under-the-tip-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "botanical-phyllotaxis",
@@ -3143,7 +3183,27 @@ export default [
     "motion": "Rotate cells independently on a regular tile grid.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Systems and repeating motifs"
+    "use": "Systems and repeating motifs",
+    "research": {
+      "title": "Wolfram MathWorld, Hexagon Tiling",
+      "url": "https://mathworld.wolfram.com/HexagonTiling.html"
+    },
+    "preview": {
+      "title": "The Honey Vault",
+      "description": "Six-sided cells turn and expand to seal a honeycomb. A bee lands on the last open flower.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-honey-vault-16x9.mp4",
+          "poster": "media/showcases/the-honey-vault-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-honey-vault-9x16.mp4",
+          "poster": "media/showcases/the-honey-vault-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "radial-fan",
@@ -4097,7 +4157,27 @@ export default [
     "motion": "Dither the incoming scene in by coordinate with discrete square cells.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Digital glitches"
+    "use": "Digital glitches",
+    "research": {
+      "title": "Adobe, Transition effects in After Effects",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/transition-effects.html"
+    },
+    "preview": {
+      "title": "Dragon Signal",
+      "description": "A flickering egg breaks into square fragments. A red hatchling takes its place and breathes its first flame.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/dragon-signal-16x9.mp4",
+          "poster": "media/showcases/dragon-signal-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/dragon-signal-9x16.mp4",
+          "poster": "media/showcases/dragon-signal-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "torn-edge-wipe",
@@ -4117,7 +4197,27 @@ export default [
     "motion": "Collapse the incoming panel around a moving edge and draw a folding highlight.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Chapter changes"
+    "use": "Chapter changes",
+    "research": {
+      "title": "Adobe, Modern transitions in Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/types-of-effects/transitions.html"
+    },
+    "preview": {
+      "title": "A Year in Leaves",
+      "description": "A spring sapling fills a book. Two turning pages change the same branches from green to gold to snow.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/a-year-in-leaves-16x9.mp4",
+          "poster": "media/showcases/a-year-in-leaves-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/a-year-in-leaves-9x16.mp4",
+          "poster": "media/showcases/a-year-in-leaves-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "scanline-terminal",
