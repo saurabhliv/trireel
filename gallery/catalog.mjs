@@ -1241,7 +1241,27 @@ export default [
     "dimension": "2D",
     "motion": "Link different subjects using aligned shapes, direction, or action at hard cuts.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Adobe, Match cut in video editing",
+      "url": "https://www.adobe.com/in/creativecloud/video/discover/match-cut.html"
+    },
+    "preview": {
+      "title": "Round Trip",
+      "description": "A spinning record becomes a wheel, a porthole and finally a moon. One bright spot makes the whole trip.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/round-trip-16x9.mp4",
+          "poster": "media/showcases/round-trip-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/round-trip-9x16.mp4",
+          "poster": "media/showcases/round-trip-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "time-lapse-illustration",
@@ -2693,7 +2713,27 @@ export default [
     "motion": "Reveal one character at a time with a blinking block caret.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Coding and command-line stories"
+    "use": "Coding and command-line stories",
+    "research": {
+      "title": "Adobe, How to create a typewriter effect in After Effects",
+      "url": "https://www.adobe.com/learn/after-effects/web/the-unlock-how-to-create-a-typewriter-effect-in-after-effects"
+    },
+    "preview": {
+      "title": "Wake the Cat",
+      "description": "An amber cursor types a wake command. A sleeping cat blinks, then answers the terminal.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/wake-the-cat-16x9.mp4",
+          "poster": "media/showcases/wake-the-cat-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/wake-the-cat-9x16.mp4",
+          "poster": "media/showcases/wake-the-cat-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "rolling-digits",
@@ -2861,7 +2901,27 @@ export default [
     "motion": "Stretch lines between fixed left markers and changing right endpoints.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Before and after"
+    "use": "Before and after",
+    "research": {
+      "title": "Tableau, Visualizing Time Beyond the Line Chart",
+      "url": "https://www.tableau.com/sites/default/files/whitepapers/visualizingtimebeyondthelinechart_final.pdf#page=6"
+    },
+    "preview": {
+      "title": "The Comeback",
+      "description": "A team at the bottom of a three-team league overtakes both rivals in the final standings.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-comeback-16x9.mp4",
+          "poster": "media/showcases/the-comeback-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-comeback-9x16.mp4",
+          "poster": "media/showcases/the-comeback-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "waterfall-ledger",
@@ -2871,7 +2931,27 @@ export default [
     "motion": "Stack positive and negative steps against the previous running total.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Cost and balance narratives"
+    "use": "Cost and balance narratives",
+    "research": {
+      "title": "Tableau Exchange, Waterfall Chart",
+      "url": "https://exchange.tableau.com/en-us/products/1007"
+    },
+    "preview": {
+      "title": "Ten Coins Left",
+      "description": "A pocket of coins grows, shrinks and grows again. Each step starts where the previous balance ended.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/ten-coins-left-16x9.mp4",
+          "poster": "media/showcases/ten-coins-left-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/ten-coins-left-9x16.mp4",
+          "poster": "media/showcases/ten-coins-left-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "bullet-gauges",
@@ -3765,7 +3845,27 @@ export default [
     "motion": "Layer phase-shifted waves with different amplitude and tempo.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Atmosphere and water"
+    "use": "Atmosphere and water",
+    "research": {
+      "title": "NOAA, Waves",
+      "url": "https://www.noaa.gov/jetstream/ocean/waves"
+    },
+    "preview": {
+      "title": "Whale Weather",
+      "description": "Three currents lift a little boat. The middle swell parts around a whale and a spray of white water.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/whale-weather-16x9.mp4",
+          "poster": "media/showcases/whale-weather-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/whale-weather-9x16.mp4",
+          "poster": "media/showcases/whale-weather-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "growing-fern",
