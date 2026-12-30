@@ -2001,7 +2001,27 @@ export default [
     "dimension": "3D",
     "motion": "Extend branching geometry incrementally while small independently animated polyps emerge.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "NOAA, How do corals reproduce?",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral06_reproduction.html"
+    },
+    "preview": {
+      "title": "A Reef Awakens",
+      "description": "A red coral branch buds into a colony. Small crowns open in a wave across the new tips.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/a-reef-awakens-16x9.mp4",
+          "poster": "media/showcases/a-reef-awakens-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/a-reef-awakens-9x16.mp4",
+          "poster": "media/showcases/a-reef-awakens-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "gear-train",
@@ -3491,7 +3511,27 @@ export default [
     "motion": "Pull a dispersed cloud into a clearly bounded target ring.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Logos and convergence"
+    "use": "Logos and convergence",
+    "research": {
+      "title": "Blender Manual, Boids and goal behaviour",
+      "url": "https://docs.blender.org/manual/en/3.6/physics/particles/emitter/physics/boids.html"
+    },
+    "preview": {
+      "title": "Polar Lock",
+      "description": "Loose flecks of brass spiral toward a compass. The north needle snaps into place when the last gap closes.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/polar-lock-16x9.mp4",
+          "poster": "media/showcases/polar-lock-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/polar-lock-9x16.mp4",
+          "poster": "media/showcases/polar-lock-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "firefly-field",
@@ -3921,7 +3961,27 @@ export default [
     "motion": "Slide a clipping plane to reveal nested internal structure.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Anatomy and components"
+    "use": "Anatomy and components",
+    "research": {
+      "title": "USGS, Inside the Earth",
+      "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+    },
+    "preview": {
+      "title": "Beneath Our Feet",
+      "description": "A sliding section cuts into a blue planet. Three leaders connect its surface, mantle and core to their names.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/beneath-our-feet-16x9.mp4",
+          "poster": "media/showcases/beneath-our-feet-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/beneath-our-feet-9x16.mp4",
+          "poster": "media/showcases/beneath-our-feet-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "timeline-ruler",
@@ -4327,7 +4387,27 @@ export default [
     "motion": "Sweep a sector from the top around a fixed pivot.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Timers and section transitions"
+    "use": "Timers and section transitions",
+    "research": {
+      "title": "Adobe, Radial Wipe effect",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/transition-effects.html"
+    },
+    "preview": {
+      "title": "After Midnight",
+      "description": "One sweep of a clock hand turns a sunny railway platform into a moonlit station. The last train pulls in.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/after-midnight-16x9.mp4",
+          "poster": "media/showcases/after-midnight-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/after-midnight-9x16.mp4",
+          "poster": "media/showcases/after-midnight-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "pixel-dissolve",
@@ -4367,7 +4447,27 @@ export default [
     "motion": "Traverse an angular silhouette with a fixed jagged profile.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Editorial scene changes"
+    "use": "Editorial scene changes",
+    "research": {
+      "title": "Adobe, How to add a torn or ripped paper edge",
+      "url": "https://helpx.adobe.com/si/photoshop/how-to/torn-paper-edge.html"
+    },
+    "preview": {
+      "title": "A Door in the Snow",
+      "description": "A ragged tear in a winter print uncovers a summer orchard. A red apple drops into a small woven basket.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/a-door-in-the-snow-16x9.mp4",
+          "poster": "media/showcases/a-door-in-the-snow-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/a-door-in-the-snow-9x16.mp4",
+          "poster": "media/showcases/a-door-in-the-snow-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "page-turn",

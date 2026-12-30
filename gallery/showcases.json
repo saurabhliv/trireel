@@ -967,5 +967,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "coral-polyp-growth",
+    "title": "Coral polyp growth",
+    "research": {
+      "title": "NOAA, How do corals reproduce?",
+      "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral06_reproduction.html"
+    },
+    "preview": {
+      "title": "A Reef Awakens",
+      "description": "A red coral branch buds into a colony. Small crowns open in a wave across the new tips.",
+      "stem": "a-reef-awakens",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "clock-wipe",
+    "title": "Clock wipe",
+    "research": {
+      "title": "Adobe, Radial Wipe effect",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/transition-effects.html"
+    },
+    "preview": {
+      "title": "After Midnight",
+      "description": "One sweep of a clock hand turns a sunny railway platform into a moonlit station. The last train pulls in.",
+      "stem": "after-midnight",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "magnetic-gathering",
+    "title": "Magnetic gathering",
+    "research": {
+      "title": "Blender Manual, Boids and goal behaviour",
+      "url": "https://docs.blender.org/manual/en/3.6/physics/particles/emitter/physics/boids.html"
+    },
+    "preview": {
+      "title": "Polar Lock",
+      "description": "Loose flecks of brass spiral toward a compass. The north needle snaps into place when the last gap closes.",
+      "stem": "polar-lock",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "annotated-cutaway",
+    "title": "Annotated cutaway",
+    "research": {
+      "title": "USGS, Inside the Earth",
+      "url": "https://pubs.usgs.gov/gip/dynamic/inside.html"
+    },
+    "preview": {
+      "title": "Beneath Our Feet",
+      "description": "A sliding section cuts into a blue planet. Three leaders connect its surface, mantle and core to their names.",
+      "stem": "beneath-our-feet",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "torn-edge-wipe",
+    "title": "Torn edge wipe",
+    "research": {
+      "title": "Adobe, How to add a torn or ripped paper edge",
+      "url": "https://helpx.adobe.com/si/photoshop/how-to/torn-paper-edge.html"
+    },
+    "preview": {
+      "title": "A Door in the Snow",
+      "description": "A ragged tear in a winter print uncovers a summer orchard. A red apple drops into a small woven basket.",
+      "stem": "a-door-in-the-snow",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]
