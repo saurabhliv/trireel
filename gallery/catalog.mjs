@@ -70,7 +70,27 @@ export default [
     "dimension": "2D",
     "motion": "Advect floating color around animated comb paths and pull the finished pattern onto paper.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "The Met Store, Marbled Paper Makes a Comeback",
+      "url": "https://store.metmuseum.org/blog/marbled-paper-makes-a-comeback"
+    },
+    "preview": {
+      "title": "Peacock Paper",
+      "description": "A brass comb drags loops of floating ink into feathered fans. A sheet rises from the tray with the pattern intact.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/peacock-paper-16x9.mp4",
+          "poster": "media/showcases/peacock-paper-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/peacock-paper-9x16.mp4",
+          "poster": "media/showcases/peacock-paper-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "fresco-mural",
@@ -1144,7 +1164,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Morph a foil surface and shift reflected hue with viewing angle and controlled wrinkles.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Exploratorium, Soap Bubbles",
+      "url": "https://annex.exploratorium.edu/xref/exhibits/soap_bubbles.html"
+    },
+    "preview": {
+      "title": "Midnight Moth",
+      "description": "A folded foil moth spreads its wings and tilts until the colour bands line up across four eyespots.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/midnight-moth-16x9.mp4",
+          "poster": "media/showcases/midnight-moth-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/midnight-moth-9x16.mp4",
+          "poster": "media/showcases/midnight-moth-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "frosted-glass-engraving",
@@ -1185,7 +1225,27 @@ export default [
     "dimension": "2D",
     "motion": "Open a layered illustrated building to follow activity occurring across rooms.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "ArchDaily, Representation of the Human Scale in 20 Architectural Sections",
+      "url": "https://www.archdaily.com/949430/representation-of-the-human-scale-in-20-architectural-sections"
+    },
+    "preview": {
+      "title": "The Night Porter",
+      "description": "A townhouse opens to reveal three dark floors. A brass lift carries a lantern up the shaft and lights each room in turn.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-night-porter-16x9.mp4",
+          "poster": "media/showcases/the-night-porter-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-night-porter-9x16.mp4",
+          "poster": "media/showcases/the-night-porter-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "silhouette-panorama",
@@ -1602,7 +1662,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Advance layered cloud structures, rain curtains, and occasional branching flashes across a landscape.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "National Weather Service, Gust front",
+      "url": "https://forecast.weather.gov/glossary.php?word=gust+front"
+    },
+    "preview": {
+      "title": "The First Rain",
+      "description": "A shelf of cloud sweeps over a parched plot. Rain fills the furrows and a yellow flower opens.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-first-rain-16x9.mp4",
+          "poster": "media/showcases/the-first-rain-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-first-rain-9x16.mp4",
+          "poster": "media/showcases/the-first-rain-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "cloudscape-boil",
@@ -2566,7 +2646,27 @@ export default [
     "dimension": "3D",
     "motion": "Advance dune crests while sediment moves down the leeward slope.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "USGS, Teachers Guide to sand dunes",
+      "url": "https://pubs.usgs.gov/of/1998/0131a/report.pdf#page=5"
+    },
+    "preview": {
+      "title": "The Buried Gate",
+      "description": "Wind pulls sand over a ridge. Each cascade covers more of a small stone arch until only the cap remains.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-buried-gate-16x9.mp4",
+          "poster": "media/showcases/the-buried-gate-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-buried-gate-9x16.mp4",
+          "poster": "media/showcases/the-buried-gate-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "volcanic-lava-channel",
