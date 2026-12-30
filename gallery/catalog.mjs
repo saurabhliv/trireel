@@ -3011,7 +3011,27 @@ export default [
     "motion": "Sweep labeled ring segments in one continuous direction.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Composition and market share"
+    "use": "Composition and market share",
+    "research": {
+      "title": "Tableau Exchange, Radial chart",
+      "url": "https://exchange.tableau.com/products/1099"
+    },
+    "preview": {
+      "title": "A Day in Orbit",
+      "description": "A one-day mission fills a dial with hours spent on science, rest and flight. A capsule completes the last arc.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/a-day-in-orbit-16x9.mp4",
+          "poster": "media/showcases/a-day-in-orbit-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/a-day-in-orbit-9x16.mp4",
+          "poster": "media/showcases/a-day-in-orbit-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "scatter-clusters",
@@ -3031,7 +3051,27 @@ export default [
     "motion": "Color a matrix diagonally from low to high values.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Schedules and concentration"
+    "use": "Schedules and concentration",
+    "research": {
+      "title": "Tableau, Heatmaps and highlight tables",
+      "url": "https://www.tableau.com/visualization/what-is-heat-map-and-highlight-table"
+    },
+    "preview": {
+      "title": "Rush Hour",
+      "description": "The lights on a station board reveal the busiest hour across five weekdays. A white frame finds the peak.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/rush-hour-16x9.mp4",
+          "poster": "media/showcases/rush-hour-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/rush-hour-9x16.mp4",
+          "poster": "media/showcases/rush-hour-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "slope-comparison",
@@ -3165,7 +3205,27 @@ export default [
     "motion": "Open a search panel, type a query, and step selection through results.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Shortcut and workflow demos"
+    "use": "Shortcut and workflow demos",
+    "research": {
+      "title": "Visual Studio Code, Command Palette",
+      "url": "https://code.visualstudio.com/api/ux-guidelines/command-palette"
+    },
+    "preview": {
+      "title": "Light the City",
+      "description": "A command palette opens above a sleeping skyline. A search narrows the options and the selected command switches on the city.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/light-the-city-16x9.mp4",
+          "poster": "media/showcases/light-the-city-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/light-the-city-9x16.mp4",
+          "poster": "media/showcases/light-the-city-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "swipe-onboarding",
@@ -3195,7 +3255,27 @@ export default [
     "motion": "Sweep a shimmer over placeholders and replace them with content.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Loading and reveal states"
+    "use": "Loading and reveal states",
+    "research": {
+      "title": "IBM Carbon Design System, Loading",
+      "url": "https://v10.carbondesignsystem.com/patterns/loading-pattern/"
+    },
+    "preview": {
+      "title": "The Last Train",
+      "description": "A blank ticket shimmers into a mountain route. A train crosses the pass as the departure time and green status appear.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-last-train-16x9.mp4",
+          "poster": "media/showcases/the-last-train-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-last-train-9x16.mp4",
+          "poster": "media/showcases/the-last-train-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "orbital-clock",
@@ -4665,7 +4745,27 @@ export default [
     "motion": "Visually group individual units into labeled bins with consistent markers.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Explaining quantities"
+    "use": "Explaining quantities",
+    "research": {
+      "title": "Illustrative Mathematics, K.MD.B.3",
+      "url": "https://tasks.illustrativemathematics.org/content-standards/K/MD/B/3"
+    },
+    "preview": {
+      "title": "The Fruit Sort",
+      "description": "Oranges, pears and cherries leave a mixed tray and settle into three crates. Each counter advances only on arrival.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-fruit-sort-16x9.mp4",
+          "poster": "media/showcases/the-fruit-sort-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-fruit-sort-9x16.mp4",
+          "poster": "media/showcases/the-fruit-sort-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "pinscreen-relief",
