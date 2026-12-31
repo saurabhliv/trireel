@@ -3161,7 +3161,27 @@ export default [
     "motion": "Assemble distinct point clouds from deterministic sample locations.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Distribution and outliers"
+    "use": "Distribution and outliers",
+    "research": {
+      "title": "Tableau · Find Clusters in Data",
+      "url": "https://help.tableau.com/current/pro/desktop/en-us/clustering.htm"
+    },
+    "preview": {
+      "title": "Two Roasts",
+      "description": "Two coffee cups release tasting scores onto a scatter plot. The clouds reveal which roast tastes brighter and which feels fuller.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/two-roasts-16x9.mp4",
+          "poster": "media/showcases/two-roasts-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/two-roasts-9x16.mp4",
+          "poster": "media/showcases/two-roasts-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "matrix-heatmap",
@@ -3261,7 +3281,27 @@ export default [
     "motion": "Animate measures against background bands and fixed target markers.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Targets and progress"
+    "use": "Targets and progress",
+    "research": {
+      "title": "Tableau · What is a Bullet Graph?",
+      "url": "https://www.tableau.com/chart/what-is-bullet-graph"
+    },
+    "preview": {
+      "title": "The Extra Mile",
+      "description": "Two couriers race fixed delivery targets. One misses by two stops while the other clears the line just before closing.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-extra-mile-16x9.mp4",
+          "poster": "media/showcases/the-extra-mile-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-extra-mile-9x16.mp4",
+          "poster": "media/showcases/the-extra-mile-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "exploded-product",
@@ -3295,7 +3335,27 @@ export default [
     "motion": "Pulse labeled callouts on a single fixed object silhouette.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Showing what a product does"
+    "use": "Showing what a product does",
+    "research": {
+      "title": "H5P · Image Hotspots Tutorial",
+      "url": "https://h5p.org/tutorial-image-hotspots"
+    },
+    "preview": {
+      "title": "First Exposure",
+      "description": "Three bright pins find the shutter, flash and lens on a pocket camera. The flash fires and a print slides out.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/first-exposure-16x9.mp4",
+          "poster": "media/showcases/first-exposure-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/first-exposure-9x16.mp4",
+          "poster": "media/showcases/first-exposure-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "card-stack",
@@ -4855,7 +4915,27 @@ export default [
     "motion": "Move labeled work units along a conveyor through fixed stages.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Operations and workflows"
+    "use": "Operations and workflows",
+    "research": {
+      "title": "Toyota · 75 Years, Vehicle Assembly",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/production_engineering/vehicles/assembly/index.html"
+    },
+    "preview": {
+      "title": "Number Seven",
+      "description": "A red chassis rides the belt. A canopy drops into place, two wheels lock on, and car seven lights its headlamp.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/number-seven-16x9.mp4",
+          "poster": "media/showcases/number-seven-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/number-seven-9x16.mp4",
+          "poster": "media/showcases/number-seven-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "swimlane-handoffs",
@@ -4895,7 +4975,27 @@ export default [
     "motion": "Fill calendar cells in date order with distinct recurring events.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Scheduling and change over time"
+    "use": "Scheduling and change over time",
+    "research": {
+      "title": "Google Calendar · Create a recurring event",
+      "url": "https://support.google.com/calendar/answer/37115?co=GENIE.Platform%3DAndroid&hl=en-IN"
+    },
+    "preview": {
+      "title": "Four Saturdays",
+      "description": "A musician marks practice days and rehearsals on a four-week calendar. The last Saturday becomes opening night.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/four-saturdays-16x9.mp4",
+          "poster": "media/showcases/four-saturdays-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/four-saturdays-9x16.mp4",
+          "poster": "media/showcases/four-saturdays-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "assembly-checklist",

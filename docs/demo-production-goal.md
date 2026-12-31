@@ -16,8 +16,8 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
 | Editable starter packages in source | 50 |
-| Public paid previews | 74 |
-| Matching private packages | 74 |
+| Public paid previews | 79 |
+| Matching private packages | 79 |
 
 The initial catalog contains 307 style records. Expand the catalog as technique research supports additional distinct styles. Every block of 25 public previews gets an overlap audit for mechanics, framing and provenance. The public gallery inventory is the release tally.
 
@@ -458,3 +458,24 @@ The first column separates reference observations and gallery comparisons from t
 | [Steel Arrow](https://saurabhliv.github.io/trireel/?showcase=brushed-metal-machining#library) · [World Stainless, Guide to Stainless Steel Finishes](https://worldstainless.org/wp-content/uploads/2025/02/Finishes02_EN.pdf#page=6) Direction changes the appearance of a brushed finish. Iridescent foil relies on hue travel. | A bolt-shaped inlay beats a shared round bell for seeing the change in grain across a sharp edge. | Orange head dominates a plain opening. On the return stroke the diagonal grain breaks the silver stripe. The final glint leaves a clean bolt. 1 2 2 2 2 2 = 11. |
 | [The Long Bend](https://saurabhliv.github.io/trireel/?showcase=procedural-river-meander#library) · [USGS, Find a Feature, Meander](https://www.usgs.gov/educational-resources/find-feature-meander) A meander changes the river course. Ocean bands uses stacked waves. | Keep the aquatic world, switch the swimmer to a launch. Its heading makes the channel curvature measurable by eye. | The red bow follows the rapids around two bends. Wake shrinks on arrival. The quay light changes clearly but is small in the wide shot. 2 2 2 2 2 1 = 11. |
 | [The Last Orbit](https://saurabhliv.github.io/trireel/?showcase=accretion-disk-visualization#library) · [NASA · Black Hole Accretion Disk](https://science.nasa.gov/svs/black-hole-accretion-disk/) The central gap separates luminous infall from the dark center. Orbiting satellites retains separate bodies. | A stellar ribbon stretches at different rates. A shared river scene would have no single center of rotation. | The bright tip guides the eye around the steeply inclined rim before vanishing. The ring broadens and cools. The middle turn runs long. 2 2 2 2 1 2 = 11. |
+
+### Paid previews 51 to 75 | Overlap check
+
+Reviewed the 25 IDs from Dragon Signal through First Exposure. All 25 package records attribute the artwork to original procedural work. Each portrait and landscape pair uses the same ID. Review of the closest compositions and actions found no duplicate to merge.
+
+- Dragon Signal, A Year in Leaves, After Midnight and A Door in the Snow change scenes by cell dropout, a hinged page, a rotating sector and an irregular advancing edge.
+- Under the Tip, The Night Porter and Beneath Our Feet all use sections. Water level reveals mass, rooms stage action across floors and leaders explain a soil profile. First Exposure keeps the entire product visible while pins select exterior controls.
+- Lift at Dusk, The First Rain, The Buried Gate and A Reef Awakens use an ascending heat plume, moving weather boundary, advancing sand slope and branching growth. The Long Bend follows the tangent of a channel from above.
+- Peacock Paper, Midnight Moth and Steel Arrow share a full surface. Pigment drift, angle-dependent hue and tool-directed grain produce different finishes. The Sun Pool projects moving bands across two depths. The Bell Tower silhouettes a bell against dusty shafts.
+- A Day in Orbit, The Fruit Sort and Rush Hour encode proportions, counts and a matrix of values. The Last Orbit uses differential motion around a dark center. Polar Lock gathers separate elements into one assembly.
+- Light the City follows command selection. The Last Train keeps the layout fixed as placeholder regions resolve.
+
+### 31 December 2026 | Group B
+
+| Film and reference observation | Subject choice and assumptions | Decoded phone review and score |
+|---|---|---|
+| [First Exposure](https://saurabhliv.github.io/trireel/?showcase=feature-hotspots#library) · [H5P · Image Hotspots Tutorial](https://h5p.org/tutorial-image-hotspots) Hotspots relate information to positions on an image. Annotated cutaway exposes concealed layers. | Choose a camera over another soil profile. Three visible controls can lead to a concrete result without opening the case. | The shutter pulse finds the top edge, then the pointer moves to flash and lens in order. Slightly even cadence. The print clears the base and holds. 2 2 2 2 1 2 = 11. |
+| [The Extra Mile](https://saurabhliv.github.io/trireel/?showcase=bullet-gauges#library) · [Tableau · What is a Bullet Graph?](https://www.tableau.com/chart/what-is-bullet-graph) A reference line gives a measure a target. Slope comparison instead connects two readings. | Two delivery routes allow a late overtake. The shared camera has no obvious quota. | Quiet opening. The red line stops just short and mint passes the fixed white marker. The plus twelve badge matches 92 against 80. Restrained art. 1 1 2 2 2 2 = 10. |
+| [Number Seven](https://saurabhliv.github.io/trireel/?showcase=process-conveyor#library) · [Toyota · 75 Years, Vehicle Assembly](https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/production_engineering/vehicles/assembly/index.html) Assembly records connect part delivery to stations. Wind-up tin toy focuses on stored movement. | A tiny car keeps every step on one belt. Camera internals would hide the assembly. | A red seven stays visible between the stations. Roof and tyre headings now match the descending pieces and the lit nose confirms the test. Smaller beam in portrait. 2 2 2 2 2 1 = 11. |
+| [Four Saturdays](https://saurabhliv.github.io/trireel/?showcase=calendar-cadence#library) · [Google Calendar · Create a recurring event](https://support.google.com/calendar/answer/37115?co=GENIE.Platform%3DAndroid&hl=en-IN) A calendar rule repeats on chosen days. Matrix heatmap encodes magnitude at each cell. | Use weekly music rehearsals instead of delivery volumes. The repeat ends on a show date. | The columns emerge as dates fill in order. The star and night caption agree on 27. The first events take a beat and the numerals are near the lower size limit. 1 2 1 2 2 2 = 10. |
+| [Two Roasts](https://saurabhliv.github.io/trireel/?showcase=scatter-clusters#library) · [Tableau · Find Clusters in Data](https://help.tableau.com/current/pro/desktop/en-us/clustering.htm) Clusters group nearby observations. Count and classify sorts discrete objects by category. | Use tasting scores for two roasts. A shared delivery quota needs one axis only. | Two cups recede as the colored samples fan out. Opposite corners separate acidity from body. Center rings lead to legible names after a long build. 2 2 2 2 1 2 = 11. |

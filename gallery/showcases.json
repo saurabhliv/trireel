@@ -1117,5 +1117,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "feature-hotspots",
+    "title": "Feature hotspots",
+    "research": {
+      "title": "H5P · Image Hotspots Tutorial",
+      "url": "https://h5p.org/tutorial-image-hotspots"
+    },
+    "preview": {
+      "title": "First Exposure",
+      "description": "Three bright pins find the shutter, flash and lens on a pocket camera. The flash fires and a print slides out.",
+      "stem": "first-exposure",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "bullet-gauges",
+    "title": "Bullet gauges",
+    "research": {
+      "title": "Tableau · What is a Bullet Graph?",
+      "url": "https://www.tableau.com/chart/what-is-bullet-graph"
+    },
+    "preview": {
+      "title": "The Extra Mile",
+      "description": "Two couriers race fixed delivery targets. One misses by two stops while the other clears the line just before closing.",
+      "stem": "the-extra-mile",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "process-conveyor",
+    "title": "Process conveyor",
+    "research": {
+      "title": "Toyota · 75 Years, Vehicle Assembly",
+      "url": "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/production_engineering/vehicles/assembly/index.html"
+    },
+    "preview": {
+      "title": "Number Seven",
+      "description": "A red chassis rides the belt. A canopy drops into place, two wheels lock on, and car seven lights its headlamp.",
+      "stem": "number-seven",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "calendar-cadence",
+    "title": "Calendar cadence",
+    "research": {
+      "title": "Google Calendar · Create a recurring event",
+      "url": "https://support.google.com/calendar/answer/37115?co=GENIE.Platform%3DAndroid&hl=en-IN"
+    },
+    "preview": {
+      "title": "Four Saturdays",
+      "description": "A musician marks practice days and rehearsals on a four-week calendar. The last Saturday becomes opening night.",
+      "stem": "four-saturdays",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "scatter-clusters",
+    "title": "Scatter clusters",
+    "research": {
+      "title": "Tableau · Find Clusters in Data",
+      "url": "https://help.tableau.com/current/pro/desktop/en-us/clustering.htm"
+    },
+    "preview": {
+      "title": "Two Roasts",
+      "description": "Two coffee cups release tasting scores onto a scatter plot. The clouds reveal which roast tastes brighter and which feels fuller.",
+      "stem": "two-roasts",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]
