@@ -1042,5 +1042,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "underwater-caustics",
+    "title": "Underwater caustics",
+    "research": {
+      "title": "NVIDIA, Caustics in Unreal Engine",
+      "url": "https://developer.nvidia.com/blog/caustics-available-this-week-on-experimental-nvidia-branch-of-unreal-engine-4/"
+    },
+    "preview": {
+      "title": "The Sun Pool",
+      "description": "A turtle paddles into a sunlit patch. The same moving bands that cross the sand bend across its raised shell.",
+      "stem": "the-sun-pool",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "volumetric-light-shafts",
+    "title": "Volumetric light shafts",
+    "research": {
+      "title": "Blender Manual, Volumetrics",
+      "url": "https://docs.blender.org/manual/en/2.90/render/eevee/render_settings/volumetrics.html"
+    },
+    "preview": {
+      "title": "The Bell Tower",
+      "description": "A sliver of light passes through a belfry. Dust glows around a bronze bell before the clapper strikes.",
+      "stem": "the-bell-tower",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "brushed-metal-machining",
+    "title": "Brushed metal machining",
+    "research": {
+      "title": "World Stainless, Guide to Stainless Steel Finishes",
+      "url": "https://worldstainless.org/wp-content/uploads/2025/02/Finishes02_EN.pdf#page=6"
+    },
+    "preview": {
+      "title": "Steel Arrow",
+      "description": "A polishing head cuts parallel strokes across a steel blank. An angled second pass makes a lightning bolt catch the light.",
+      "stem": "steel-arrow",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "procedural-river-meander",
+    "title": "Procedural river meander",
+    "research": {
+      "title": "USGS, Find a Feature, Meander",
+      "url": "https://www.usgs.gov/educational-resources/find-feature-meander"
+    },
+    "preview": {
+      "title": "The Long Bend",
+      "description": "A little freight boat follows a twisting river. The last bend leads to a quay where a signal turns green.",
+      "stem": "the-long-bend",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "accretion-disk-visualization",
+    "title": "Accretion disk visualization",
+    "research": {
+      "title": "NASA · Black Hole Accretion Disk",
+      "url": "https://science.nasa.gov/svs/black-hole-accretion-disk/"
+    },
+    "preview": {
+      "title": "The Last Orbit",
+      "description": "A hot ribbon winds around a dark core. The inner edge catches fire as the ribbon falls in.",
+      "stem": "the-last-orbit",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

@@ -1155,7 +1155,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Make tool passes leave directional striations that change the surface highlight direction.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "World Stainless, Guide to Stainless Steel Finishes",
+      "url": "https://worldstainless.org/wp-content/uploads/2025/02/Finishes02_EN.pdf#page=6"
+    },
+    "preview": {
+      "title": "Steel Arrow",
+      "description": "A polishing head cuts parallel strokes across a steel blank. An angled second pass makes a lightning bolt catch the light.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/steel-arrow-16x9.mp4",
+          "poster": "media/showcases/steel-arrow-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/steel-arrow-9x16.mp4",
+          "poster": "media/showcases/steel-arrow-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "iridescent-foil",
@@ -1644,7 +1664,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Cast animated beams through a procedural density field and occlude them behind objects.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Blender Manual, Volumetrics",
+      "url": "https://docs.blender.org/manual/en/2.90/render/eevee/render_settings/volumetrics.html"
+    },
+    "preview": {
+      "title": "The Bell Tower",
+      "description": "A sliver of light passes through a belfry. Dust glows around a bronze bell before the clapper strikes.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-bell-tower-16x9.mp4",
+          "poster": "media/showcases/the-bell-tower-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-bell-tower-9x16.mp4",
+          "poster": "media/showcases/the-bell-tower-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "stage-fog-crawl",
@@ -1752,7 +1792,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Project moving, intersecting bands of light across an underwater floor and objects.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "NVIDIA, Caustics in Unreal Engine",
+      "url": "https://developer.nvidia.com/blog/caustics-available-this-week-on-experimental-nvidia-branch-of-unreal-engine-4/"
+    },
+    "preview": {
+      "title": "The Sun Pool",
+      "description": "A turtle paddles into a sunlit patch. The same moving bands that cross the sand bend across its raised shell.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-sun-pool-16x9.mp4",
+          "poster": "media/showcases/the-sun-pool-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-sun-pool-9x16.mp4",
+          "poster": "media/showcases/the-sun-pool-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "ice-crystal-growth",
@@ -1940,7 +2000,27 @@ export default [
     "dimension": "3D",
     "motion": "Drive visible material around a center with radius-dependent orbital speed.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "NASA · Black Hole Accretion Disk",
+      "url": "https://science.nasa.gov/svs/black-hole-accretion-disk/"
+    },
+    "preview": {
+      "title": "The Last Orbit",
+      "description": "A hot ribbon winds around a dark core. The inner edge catches fire as the ribbon falls in.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-last-orbit-16x9.mp4",
+          "poster": "media/showcases/the-last-orbit-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-last-orbit-9x16.mp4",
+          "poster": "media/showcases/the-last-orbit-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "iceberg-cross-section",
@@ -2610,7 +2690,27 @@ export default [
     "dimension": "3D",
     "motion": "Construct a winding terrain channel and animate the water surface and downstream flow cues.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "USGS, Find a Feature, Meander",
+      "url": "https://www.usgs.gov/educational-resources/find-feature-meander"
+    },
+    "preview": {
+      "title": "The Long Bend",
+      "description": "A little freight boat follows a twisting river. The last bend leads to a quay where a signal turns green.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-long-bend-16x9.mp4",
+          "poster": "media/showcases/the-long-bend-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-long-bend-9x16.mp4",
+          "poster": "media/showcases/the-long-bend-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "forest-canopy-growth",
