@@ -1192,5 +1192,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "comic-book-panels",
+    "title": "Comic book panels",
+    "research": {
+      "title": "Library of Congress · Comic page, p. 247",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/82/24/2020718224/2020718224.pdf#page=247"
+    },
+    "preview": {
+      "title": "Just One Kernel",
+      "description": "A tiny kernel asks for some heat. A pan rattles, the frame bursts open, and a mountain of popcorn answers.",
+      "stem": "just-one-kernel",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "contact-sheet",
+    "title": "Contact sheet",
+    "research": {
+      "title": "Magnum Photos · Contact Sheets",
+      "url": "https://www.magnumphotos.com/theory-and-practice/magnum-photographers-contact-sheets-the-images-behind-the-image/"
+    },
+    "preview": {
+      "title": "Frame Five",
+      "description": "Nine exposures follow a dolphin breaching at sunset. A grease pencil circles the instant it crosses the sun.",
+      "stem": "frame-five",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "spotlight-scan",
+    "title": "Spotlight scan",
+    "research": {
+      "title": "Adobe · Cameras, lights and points of interest",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+    },
+    "preview": {
+      "title": "Eyes in the Canopy",
+      "description": "A pool of torchlight climbs from a golden beetle to a moth. On the highest branch, an owl opens both eyes.",
+      "stem": "eyes-in-the-canopy",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "chromatic-offset",
+    "title": "Chromatic offset",
+    "research": {
+      "title": "Adobe · Chromatic aberration",
+      "url": "https://www.adobe.com/in/creativecloud/photography/discover/chromatic-aberration.html"
+    },
+    "preview": {
+      "title": "Triple Strike",
+      "description": "One pinball splits into three colors on each rebound. Hit all three bumpers to reunite the channels and light the cup.",
+      "stem": "triple-strike",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "tunnel-flythrough",
+    "title": "Tunnel flythrough",
+    "research": {
+      "title": "Blender Manual · Cameras",
+      "url": "https://docs.blender.org/manual/en/5.4/render/cameras.html"
+    },
+    "preview": {
+      "title": "The Far Side",
+      "description": "Copper ribs rush past a train window. The pinprick at the end of the tunnel opens into a lakeside sunrise.",
+      "stem": "the-far-side",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

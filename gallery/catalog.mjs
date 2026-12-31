@@ -382,7 +382,27 @@ export default [
     "dimension": "2D",
     "motion": "Stage action inside bordered panels and use timed panels, speech balloons, and graphic impact marks.",
     "edition": "Full collection",
-    "reference": "Comic Book"
+    "reference": "Comic Book",
+    "research": {
+      "title": "Library of Congress · Comic page, p. 247",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/82/24/2020718224/2020718224.pdf#page=247"
+    },
+    "preview": {
+      "title": "Just One Kernel",
+      "description": "A tiny kernel asks for some heat. A pan rattles, the frame bursts open, and a mountain of popcorn answers.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/just-one-kernel-16x9.mp4",
+          "poster": "media/showcases/just-one-kernel-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/just-one-kernel-9x16.mp4",
+          "poster": "media/showcases/just-one-kernel-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "newspaper-comic-strip",
@@ -3903,7 +3923,27 @@ export default [
     "motion": "Move nested polygon rings toward the camera through perspective.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Scene transitions"
+    "use": "Scene transitions",
+    "research": {
+      "title": "Blender Manual · Cameras",
+      "url": "https://docs.blender.org/manual/en/5.4/render/cameras.html"
+    },
+    "preview": {
+      "title": "The Far Side",
+      "description": "Copper ribs rush past a train window. The pinprick at the end of the tunnel opens into a lakeside sunrise.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-far-side-16x9.mp4",
+          "poster": "media/showcases/the-far-side-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-far-side-9x16.mp4",
+          "poster": "media/showcases/the-far-side-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "spinning-polyhedron",
@@ -4255,7 +4295,27 @@ export default [
     "motion": "Sequence procedural thumbnails across a contact sheet and hold the selected frame.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Photos and scene breakdowns"
+    "use": "Photos and scene breakdowns",
+    "research": {
+      "title": "Magnum Photos · Contact Sheets",
+      "url": "https://www.magnumphotos.com/theory-and-practice/magnum-photographers-contact-sheets-the-images-behind-the-image/"
+    },
+    "preview": {
+      "title": "Frame Five",
+      "description": "Nine exposures follow a dolphin breaching at sunset. A grease pencil circles the instant it crosses the sun.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/frame-five-16x9.mp4",
+          "poster": "media/showcases/frame-five-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/frame-five-9x16.mp4",
+          "poster": "media/showcases/frame-five-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "editorial-margin-notes",
@@ -4825,7 +4885,27 @@ export default [
     "motion": "Move a soft aperture across fixed objects to illuminate them in turn.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Presentation cues"
+    "use": "Presentation cues",
+    "research": {
+      "title": "Adobe · Cameras, lights and points of interest",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+    },
+    "preview": {
+      "title": "Eyes in the Canopy",
+      "description": "A pool of torchlight climbs from a golden beetle to a moth. On the highest branch, an owl opens both eyes.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/eyes-in-the-canopy-16x9.mp4",
+          "poster": "media/showcases/eyes-in-the-canopy-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/eyes-in-the-canopy-9x16.mp4",
+          "poster": "media/showcases/eyes-in-the-canopy-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "chromatic-offset",
@@ -4835,7 +4915,27 @@ export default [
     "motion": "Separate color channels on movement and merge them during the hold.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Impact and glitch"
+    "use": "Impact and glitch",
+    "research": {
+      "title": "Adobe · Chromatic aberration",
+      "url": "https://www.adobe.com/in/creativecloud/photography/discover/chromatic-aberration.html"
+    },
+    "preview": {
+      "title": "Triple Strike",
+      "description": "One pinball splits into three colors on each rebound. Hit all three bumpers to reunite the channels and light the cup.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/triple-strike-16x9.mp4",
+          "poster": "media/showcases/triple-strike-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/triple-strike-9x16.mp4",
+          "poster": "media/showcases/triple-strike-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "light-streaks",
