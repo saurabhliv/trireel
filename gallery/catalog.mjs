@@ -2374,7 +2374,27 @@ export default [
     "dimension": "3D",
     "motion": "Rotate overlapping blade pivots to vary an aperture while maintaining blade order.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Thorlabs · Iris diaphragms",
+      "url": "https://www.thorlabs.com/catalogpages/V21/324.PDF#page=1"
+    },
+    "preview": {
+      "title": "Observatory Nine",
+      "description": "A brass lever turns nine shutter blades. The narrow opening grows wide enough to reveal a ringed planet and its moon.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/observatory-nine-16x9.mp4",
+          "poster": "media/showcases/observatory-nine-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/observatory-nine-9x16.mp4",
+          "poster": "media/showcases/observatory-nine-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "escapement-mechanism",
@@ -3653,7 +3673,27 @@ export default [
     "motion": "Trace orthogonal sine waves with unequal frequencies.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Signals and harmonics"
+    "use": "Signals and harmonics",
+    "research": {
+      "title": "Wolfram MathWorld · Lissajous Curve",
+      "url": "https://mathworld.wolfram.com/LissajousCurve.html"
+    },
+    "preview": {
+      "title": "Two Tuning Forks",
+      "description": "Two oscillating sliders guide a point across a dark panel. Their three-to-two rhythm ties a luminous knot.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/two-tuning-forks-16x9.mp4",
+          "poster": "media/showcases/two-tuning-forks-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/two-tuning-forks-9x16.mp4",
+          "poster": "media/showcases/two-tuning-forks-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "shape-tessellation",
@@ -3911,7 +3951,27 @@ export default [
     "motion": "Launch dots from one center with fading interlocking shock rings.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Impact and emphasis"
+    "use": "Impact and emphasis",
+    "research": {
+      "title": "NASA · Supernova 1987A",
+      "url": "https://science.nasa.gov/asset/hubble/multiwavelength-view-of-supernova-1987a/"
+    },
+    "preview": {
+      "title": "Echo Crown",
+      "description": "A star contracts and sends a shock front into a belt of dark knots. The impacts light a second ring around the remnant.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/echo-crown-16x9.mp4",
+          "poster": "media/showcases/echo-crown-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/echo-crown-9x16.mp4",
+          "poster": "media/showcases/echo-crown-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "isometric-city",
@@ -4083,7 +4143,27 @@ export default [
     "motion": "Scroll projected contour rows past a fixed camera.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Landscapes and elevation"
+    "use": "Landscapes and elevation",
+    "research": {
+      "title": "Three.js community · Terrain contour mesh",
+      "url": "https://discourse.threejs.org/t/generating-contour-in-the-mesh/42288"
+    },
+    "preview": {
+      "title": "The Relay Pass",
+      "description": "Green contour rows rise into a steep saddle. A lookout appears beyond the crest and sends its first signal.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-relay-pass-16x9.mp4",
+          "poster": "media/showcases/the-relay-pass-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-relay-pass-9x16.mp4",
+          "poster": "media/showcases/the-relay-pass-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "depth-carousel",
@@ -4495,7 +4575,27 @@ export default [
     "motion": "Reveal a recursive branch system outward through the hierarchy.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Nature and branching diagrams"
+    "use": "Nature and branching diagrams",
+    "research": {
+      "title": "Purdue Arboretum · Frond",
+      "url": "https://www.arboretum.purdue.edu/explorer/definitions/frond/"
+    },
+    "preview": {
+      "title": "A Drop of Green",
+      "description": "A hanging drop touches a curled stalk. Paired fronds branch outward and a fresh bead gathers at the tip.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/a-drop-of-green-16x9.mp4",
+          "poster": "media/showcases/a-drop-of-green-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/a-drop-of-green-9x16.mp4",
+          "poster": "media/showcases/a-drop-of-green-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "jelly-spring",

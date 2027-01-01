@@ -1342,5 +1342,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "mechanical-iris",
+    "title": "Mechanical iris",
+    "research": {
+      "title": "Thorlabs · Iris diaphragms",
+      "url": "https://www.thorlabs.com/catalogpages/V21/324.PDF#page=1"
+    },
+    "preview": {
+      "title": "Observatory Nine",
+      "description": "A brass lever turns nine shutter blades. The narrow opening grows wide enough to reveal a ringed planet and its moon.",
+      "stem": "observatory-nine",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "growing-fern",
+    "title": "Growing fern",
+    "research": {
+      "title": "Purdue Arboretum · Frond",
+      "url": "https://www.arboretum.purdue.edu/explorer/definitions/frond/"
+    },
+    "preview": {
+      "title": "A Drop of Green",
+      "description": "A hanging drop touches a curled stalk. Paired fronds branch outward and a fresh bead gathers at the tip.",
+      "stem": "a-drop-of-green",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "lissajous-trace",
+    "title": "Lissajous trace",
+    "research": {
+      "title": "Wolfram MathWorld · Lissajous Curve",
+      "url": "https://mathworld.wolfram.com/LissajousCurve.html"
+    },
+    "preview": {
+      "title": "Two Tuning Forks",
+      "description": "Two oscillating sliders guide a point across a dark panel. Their three-to-two rhythm ties a luminous knot.",
+      "stem": "two-tuning-forks",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "radial-shockwave",
+    "title": "Radial shockwave",
+    "research": {
+      "title": "NASA · Supernova 1987A",
+      "url": "https://science.nasa.gov/asset/hubble/multiwavelength-view-of-supernova-1987a/"
+    },
+    "preview": {
+      "title": "Echo Crown",
+      "description": "A star contracts and sends a shock front into a belt of dark knots. The impacts light a second ring around the remnant.",
+      "stem": "echo-crown",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "terrain-ridges",
+    "title": "Terrain ridges",
+    "research": {
+      "title": "Three.js community · Terrain contour mesh",
+      "url": "https://discourse.threejs.org/t/generating-contour-in-the-mesh/42288"
+    },
+    "preview": {
+      "title": "The Relay Pass",
+      "description": "Green contour rows rise into a steep saddle. A lookout appears beyond the crest and sends its first signal.",
+      "stem": "the-relay-pass",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]
