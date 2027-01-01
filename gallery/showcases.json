@@ -1267,5 +1267,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "oil-painting-and-impasto",
+    "title": "Oil painting and impasto",
+    "research": {
+      "title": "National Gallery of Art · Painterly Technique",
+      "url": "https://www.nga.gov/sites/default/files/2025-09/an_eye_for_art_opt.pdf#page=139"
+    },
+    "preview": {
+      "title": "Blood Orange",
+      "description": "Thick strokes fill a sliced orange. A change of light picks out the ridges in each wedge.",
+      "stem": "blood-orange",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "gouache-illustration",
+    "title": "Gouache illustration",
+    "research": {
+      "title": "Met · Watercolor and gouache",
+      "url": "https://www.metmuseum.org/ko/perspectives/materials-and-techniques-drawing-watercolor"
+    },
+    "preview": {
+      "title": "The Blue King",
+      "description": "Matte shapes lock into a kingfisher on a twig. A broken streak of turquoise crosses the wing and the bird turns its eye to the river.",
+      "stem": "the-blue-king",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "pencil-sketch",
+    "title": "Pencil sketch",
+    "research": {
+      "title": "Met · Graphite",
+      "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-graphite"
+    },
+    "preview": {
+      "title": "Margin Flight",
+      "description": "A graphite tip traces a folded plane on ruled paper. Crossed shadows close the folds, then the sketch lifts off the page.",
+      "stem": "margin-flight",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "charcoal-sketch",
+    "title": "Charcoal sketch",
+    "research": {
+      "title": "Met · Charcoal",
+      "url": "https://www.metmuseum.org/pt/perspectives/materials-and-techniques-drawing-charcoal"
+    },
+    "preview": {
+      "title": "The Attic Window",
+      "description": "A charcoal cloud drags across the paper. An eraser pulls a bright window and two watchful eyes out of the dark.",
+      "stem": "the-attic-window",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "letterpress-impression",
+    "title": "Letterpress impression",
+    "research": {
+      "title": "Letterpress Commons · Impression",
+      "url": "https://letterpresscommons.com/impression/"
+    },
+    "preview": {
+      "title": "Go To Press",
+      "description": "Two inked blocks strike a fiber postcard. The type lifts away to leave a recessed GO and a scarlet arrow.",
+      "stem": "go-to-press",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

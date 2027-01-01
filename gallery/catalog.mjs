@@ -29,7 +29,27 @@ export default [
     "dimension": "2D",
     "motion": "Build opaque color in directional brush passes, then relight procedural ridges as the camera pans.",
     "edition": "Full collection",
-    "reference": "Oil Painting"
+    "reference": "Oil Painting",
+    "research": {
+      "title": "National Gallery of Art · Painterly Technique",
+      "url": "https://www.nga.gov/sites/default/files/2025-09/an_eye_for_art_opt.pdf#page=139"
+    },
+    "preview": {
+      "title": "Blood Orange",
+      "description": "Thick strokes fill a sliced orange. A change of light picks out the ridges in each wedge.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/blood-orange-16x9.mp4",
+          "poster": "media/showcases/blood-orange-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/blood-orange-9x16.mp4",
+          "poster": "media/showcases/blood-orange-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "ink-wash-painting",
@@ -61,7 +81,27 @@ export default [
     "dimension": "2D",
     "motion": "Block in matte opaque shapes, then drag visibly dry highlights across their edges.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Met · Watercolor and gouache",
+      "url": "https://www.metmuseum.org/ko/perspectives/materials-and-techniques-drawing-watercolor"
+    },
+    "preview": {
+      "title": "The Blue King",
+      "description": "Matte shapes lock into a kingfisher on a twig. A broken streak of turquoise crosses the wing and the bird turns its eye to the river.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-blue-king-16x9.mp4",
+          "poster": "media/showcases/the-blue-king-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-blue-king-9x16.mp4",
+          "poster": "media/showcases/the-blue-king-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "wet-on-wet-marbling",
@@ -166,7 +206,27 @@ export default [
     "dimension": "2D",
     "motion": "Draw pressure-varying graphite contours, then hatch the shadow planes by stroke direction.",
     "edition": "Full collection",
-    "reference": "Pencil Sketch"
+    "reference": "Pencil Sketch",
+    "research": {
+      "title": "Met · Graphite",
+      "url": "https://www.metmuseum.org/perspectives/materials-and-techniques-drawing-graphite"
+    },
+    "preview": {
+      "title": "Margin Flight",
+      "description": "A graphite tip traces a folded plane on ruled paper. Crossed shadows close the folds, then the sketch lifts off the page.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/margin-flight-16x9.mp4",
+          "poster": "media/showcases/margin-flight-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/margin-flight-9x16.mp4",
+          "poster": "media/showcases/margin-flight-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "crayon-drawing",
@@ -207,7 +267,27 @@ export default [
     "dimension": "2D",
     "motion": "Lay down soft black masses, drag a smudge across them, and lift highlights with an eraser mask.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Met · Charcoal",
+      "url": "https://www.metmuseum.org/pt/perspectives/materials-and-techniques-drawing-charcoal"
+    },
+    "preview": {
+      "title": "The Attic Window",
+      "description": "A charcoal cloud drags across the paper. An eraser pulls a bright window and two watchful eyes out of the dark.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-attic-window-16x9.mp4",
+          "poster": "media/showcases/the-attic-window-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-attic-window-9x16.mp4",
+          "poster": "media/showcases/the-attic-window-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "ballpoint-crosshatch",
@@ -429,7 +509,27 @@ export default [
     "dimension": "2D",
     "motion": "Press stiff type into simulated paper fibers while ink gathers at the type edges.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Letterpress Commons · Impression",
+      "url": "https://letterpresscommons.com/impression/"
+    },
+    "preview": {
+      "title": "Go To Press",
+      "description": "Two inked blocks strike a fiber postcard. The type lifts away to leave a recessed GO and a scarlet arrow.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/go-to-press-16x9.mp4",
+          "poster": "media/showcases/go-to-press-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/go-to-press-9x16.mp4",
+          "poster": "media/showcases/go-to-press-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "madhubani-inspired-illustration",
