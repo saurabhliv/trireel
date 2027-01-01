@@ -1417,5 +1417,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "card-stack",
+    "title": "Card stack",
+    "research": {
+      "title": "Card fan tutorial · Thumb spread",
+      "url": "https://www.youtube.com/watch?v=OuTtM6TM7AI"
+    },
+    "preview": {
+      "title": "Pick a Star",
+      "description": "A hand of illustrated cards fans open. One gold corner gives away the winning card, which rises from the middle.",
+      "stem": "pick-a-star",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "swipe-onboarding",
+    "title": "Swipe onboarding",
+    "research": {
+      "title": "Apple · Page controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/page-controls"
+    },
+    "preview": {
+      "title": "Pocket Picnic",
+      "description": "Three swipes pack a picnic, choose a trail and arrive under the sun. The progress dots follow the sliding panels.",
+      "stem": "pocket-picnic",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "timeline-ruler",
+    "title": "Timeline ruler",
+    "research": {
+      "title": "Adobe · Navigate sequences in Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-sequence/navigate-sequences-in-the-timeline.html"
+    },
+    "preview": {
+      "title": "Ten to Zero",
+      "description": "A launch playhead sweeps through lock, ignition and liftoff. Each cue changes the rocket above the ruler.",
+      "stem": "ten-to-zero",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "message-relay",
+    "title": "Message relay",
+    "research": {
+      "title": "Old Dominion University · Store and forward",
+      "url": "https://www.cs.odu.edu/~mweigle/courses/cs562/video-transcripts/Module02-03-notes.pdf#page=5"
+    },
+    "preview": {
+      "title": "The Night Post",
+      "description": "A letter races across a sleeping city. The relay windows light up in sequence and the final house opens the envelope.",
+      "stem": "the-night-post",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "branch-decision",
+    "title": "Branch decision",
+    "research": {
+      "title": "IBM · Decision trees",
+      "url": "https://www.ibm.com/think/topics/decision-trees"
+    },
+    "preview": {
+      "title": "How Far Home",
+      "description": "A distance question splits into two routes. A second choice lights the cycle lane, and a tiny bicycle rolls into place.",
+      "stem": "how-far-home",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

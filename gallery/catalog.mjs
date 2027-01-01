@@ -3505,7 +3505,27 @@ export default [
     "motion": "Fan overlapping cards on offset curved trajectories.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Portfolios and feature menus"
+    "use": "Portfolios and feature menus",
+    "research": {
+      "title": "Card fan tutorial · Thumb spread",
+      "url": "https://www.youtube.com/watch?v=OuTtM6TM7AI"
+    },
+    "preview": {
+      "title": "Pick a Star",
+      "description": "A hand of illustrated cards fans open. One gold corner gives away the winning card, which rises from the middle.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/pick-a-star-16x9.mp4",
+          "poster": "media/showcases/pick-a-star-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/pick-a-star-9x16.mp4",
+          "poster": "media/showcases/pick-a-star-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "dashboard-sequence",
@@ -3555,7 +3575,27 @@ export default [
     "motion": "Slide separate panels through a fixed device mask with pagination.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Mobile onboarding"
+    "use": "Mobile onboarding",
+    "research": {
+      "title": "Apple · Page controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/page-controls"
+    },
+    "preview": {
+      "title": "Pocket Picnic",
+      "description": "Three swipes pack a picnic, choose a trail and arrive under the sun. The progress dots follow the sliding panels.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/pocket-picnic-16x9.mp4",
+          "poster": "media/showcases/pocket-picnic-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/pocket-picnic-9x16.mp4",
+          "poster": "media/showcases/pocket-picnic-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "toast-queue",
@@ -4257,7 +4297,27 @@ export default [
     "motion": "Traverse an explicit route in a grid and flash active handoff points.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Distributed systems"
+    "use": "Distributed systems",
+    "research": {
+      "title": "Old Dominion University · Store and forward",
+      "url": "https://www.cs.odu.edu/~mweigle/courses/cs562/video-transcripts/Module02-03-notes.pdf#page=5"
+    },
+    "preview": {
+      "title": "The Night Post",
+      "description": "A letter races across a sleeping city. The relay windows light up in sequence and the final house opens the envelope.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-night-post-16x9.mp4",
+          "poster": "media/showcases/the-night-post-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-night-post-9x16.mp4",
+          "poster": "media/showcases/the-night-post-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "route-arc",
@@ -4371,7 +4431,27 @@ export default [
     "motion": "Track a playhead across a ruler and connect it to event markers.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Chronology and edits"
+    "use": "Chronology and edits",
+    "research": {
+      "title": "Adobe · Navigate sequences in Premiere",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-sequence/navigate-sequences-in-the-timeline.html"
+    },
+    "preview": {
+      "title": "Ten to Zero",
+      "description": "A launch playhead sweeps through lock, ignition and liftoff. Each cue changes the rocket above the ruler.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/ten-to-zero-16x9.mp4",
+          "poster": "media/showcases/ten-to-zero-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/ten-to-zero-9x16.mp4",
+          "poster": "media/showcases/ten-to-zero-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "signal-decoder",
@@ -5255,7 +5335,27 @@ export default [
     "motion": "Extend a route from its root to a highlighted outcome while keeping alternatives visible.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Decisions and policy"
+    "use": "Decisions and policy",
+    "research": {
+      "title": "IBM · Decision trees",
+      "url": "https://www.ibm.com/think/topics/decision-trees"
+    },
+    "preview": {
+      "title": "How Far Home",
+      "description": "A distance question splits into two routes. A second choice lights the cycle lane, and a tiny bicycle rolls into place.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/how-far-home-16x9.mp4",
+          "poster": "media/showcases/how-far-home-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/how-far-home-9x16.mp4",
+          "poster": "media/showcases/how-far-home-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "comparison-split",
