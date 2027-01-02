@@ -1642,5 +1642,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "split-shutter-type",
+    "title": "Split shutter type",
+    "research": {
+      "title": "Adobe · After Effects matte reference",
+      "url": "https://helpx.adobe.com/content/dam/help/en/pdf/after_effects_reference.pdf#page=500"
+    },
+    "preview": {
+      "title": "High Tide",
+      "description": "The two halves of HIGH snap together. Water climbs to the next seam and the lower shutters lock TIDE into place.",
+      "stem": "high-tide",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "outline-wipe-type",
+    "title": "Outline wipe type",
+    "research": {
+      "title": "Adobe · Character fill and stroke",
+      "url": "https://helpx.adobe.com/no/after-effects/desktop/add-text/formatting-characters-and-paragraphs/formatting-characters-character-panel.html"
+    },
+    "preview": {
+      "title": "Full Charge",
+      "description": "An empty VOLT sign picks up a live edge. The advancing current fills each letter and fires a bolt above the word.",
+      "stem": "full-charge",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "film-leader",
+    "title": "Film leader",
+    "research": {
+      "title": "Library of Congress · Countdown leaders and projection marks",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/77/52/2019667752/2019667752.pdf#page=262"
+    },
+    "preview": {
+      "title": "One More Reel",
+      "description": "A scratched countdown sweeps through five registration marks. At zero, the leader gives way to a first frame of a lighthouse at night.",
+      "stem": "one-more-reel",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "pixel-sprite-walk",
+    "title": "Pixel sprite walk",
+    "research": {
+      "title": "PixelJoint · Walk cycle",
+      "url": "https://pixeljoint.com/pixelart/29169.htm"
+    },
+    "preview": {
+      "title": "Last Drop",
+      "description": "A copper garden robot carries the last drop across a scrolling ridge. The water hits a dry stem and a gold flower springs open.",
+      "stem": "last-drop",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "mosaic-reveal",
+    "title": "Mosaic reveal",
+    "research": {
+      "title": "Adobe · Block Dissolve",
+      "url": "https://helpx.adobe.com/th_en/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/transition-effects.html"
+    },
+    "preview": {
+      "title": "Hidden in the Leaves",
+      "description": "A sliver of scarlet appears in the grid. Shuffled tiles uncover a toucan in the canopy, and the bird opens one bright eye.",
+      "stem": "hidden-in-the-leaves",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

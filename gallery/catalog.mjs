@@ -3333,7 +3333,27 @@ export default [
     "motion": "Bring the cropped top and bottom halves of the same headline together.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Section openers"
+    "use": "Section openers",
+    "research": {
+      "title": "Adobe · After Effects matte reference",
+      "url": "https://helpx.adobe.com/content/dam/help/en/pdf/after_effects_reference.pdf#page=500"
+    },
+    "preview": {
+      "title": "High Tide",
+      "description": "The two halves of HIGH snap together. Water climbs to the next seam and the lower shutters lock TIDE into place.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/high-tide-16x9.mp4",
+          "poster": "media/showcases/high-tide-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/high-tide-9x16.mp4",
+          "poster": "media/showcases/high-tide-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "perspective-crawl",
@@ -3363,7 +3383,27 @@ export default [
     "motion": "Hold the outline while a left-to-right mask fills the letters.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Logo and chapter reveals"
+    "use": "Logo and chapter reveals",
+    "research": {
+      "title": "Adobe · Character fill and stroke",
+      "url": "https://helpx.adobe.com/no/after-effects/desktop/add-text/formatting-characters-and-paragraphs/formatting-characters-character-panel.html"
+    },
+    "preview": {
+      "title": "Full Charge",
+      "description": "An empty VOLT sign picks up a live edge. The advancing current fills each letter and fires a bolt above the word.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/full-charge-16x9.mp4",
+          "poster": "media/showcases/full-charge-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/full-charge-9x16.mp4",
+          "poster": "media/showcases/full-charge-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "caption-highlight",
@@ -5077,7 +5117,27 @@ export default [
     "motion": "Unlock grid cells in deterministic shuffled order.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Introducing a new scene"
+    "use": "Introducing a new scene",
+    "research": {
+      "title": "Adobe · Block Dissolve",
+      "url": "https://helpx.adobe.com/th_en/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/transition-effects.html"
+    },
+    "preview": {
+      "title": "Hidden in the Leaves",
+      "description": "A sliver of scarlet appears in the grid. Shuffled tiles uncover a toucan in the canopy, and the bird opens one bright eye.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/hidden-in-the-leaves-16x9.mp4",
+          "poster": "media/showcases/hidden-in-the-leaves-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/hidden-in-the-leaves-9x16.mp4",
+          "poster": "media/showcases/hidden-in-the-leaves-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "clock-wipe",
@@ -5291,7 +5351,27 @@ export default [
     "motion": "Count down against a rotating reel sector and fixed registration lines.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Editorial transitions"
+    "use": "Editorial transitions",
+    "research": {
+      "title": "Library of Congress · Countdown leaders and projection marks",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/66/77/52/2019667752/2019667752.pdf#page=262"
+    },
+    "preview": {
+      "title": "One More Reel",
+      "description": "A scratched countdown sweeps through five registration marks. At zero, the leader gives way to a first frame of a lighthouse at night.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/one-more-reel-16x9.mp4",
+          "poster": "media/showcases/one-more-reel-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/one-more-reel-9x16.mp4",
+          "poster": "media/showcases/one-more-reel-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "pixel-sprite-walk",
@@ -5301,7 +5381,27 @@ export default [
     "motion": "Animate an original geometric sprite across a scrolling tiled horizon.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Games and nostalgia"
+    "use": "Games and nostalgia",
+    "research": {
+      "title": "PixelJoint · Walk cycle",
+      "url": "https://pixeljoint.com/pixelart/29169.htm"
+    },
+    "preview": {
+      "title": "Last Drop",
+      "description": "A copper garden robot carries the last drop across a scrolling ridge. The water hits a dry stem and a gold flower springs open.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/last-drop-16x9.mp4",
+          "poster": "media/showcases/last-drop-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/last-drop-9x16.mp4",
+          "poster": "media/showcases/last-drop-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "vector-grid-racer",
