@@ -139,7 +139,27 @@ export default [
     "dimension": "2D",
     "motion": "Expose matte pigment in successive plaster patches, with cracks and worn edges tracked to the wall.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Smarthistory · Brancacci Chapel fresco technique",
+      "url": "https://smarthistory.org/masaccio-expulsion-of-adam-and-eve-from-eden/"
+    },
+    "preview": {
+      "title": "The Pomegranate Wall",
+      "description": "A cracked courtyard wall regains its painted border, a bowl of pomegranates and a final split fruit full of seeds.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-pomegranate-wall-16x9.mp4",
+          "poster": "media/showcases/the-pomegranate-wall-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-pomegranate-wall-9x16.mp4",
+          "poster": "media/showcases/the-pomegranate-wall-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "sgraffito-reveal",
@@ -235,7 +255,27 @@ export default [
     "dimension": "2D",
     "motion": "Layer wax marks over coarse paper grain, leaving broken coverage and overlapping colors.",
     "edition": "Full collection",
-    "reference": "Crayon Drawing"
+    "reference": "Crayon Drawing",
+    "research": {
+      "title": "Crayola · Crayon layering",
+      "url": "https://www.crayola.com/products/crayons/ultraclean-washable-crayons-24-count-520138"
+    },
+    "preview": {
+      "title": "After the Shower",
+      "description": "Fat wax arcs cross a rainy sky. The last violet stroke connects two banks and brings the sun out.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/after-the-shower-16x9.mp4",
+          "poster": "media/showcases/after-the-shower-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/after-the-shower-9x16.mp4",
+          "poster": "media/showcases/after-the-shower-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "chalkboard-drawing",
@@ -334,7 +374,27 @@ export default [
     "dimension": "2D",
     "motion": "Fill adjacent translucent marker passes with visible dark overlaps and directional streaks.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Copic · Marker layering FAQ",
+      "url": "https://copic.jp/en/support/marker/"
+    },
+    "preview": {
+      "title": "Sprint Study",
+      "description": "A running shoe emerges from a design sketch. Broad coral passes darken where they overlap, then a navy heel and yellow laces finish the prototype.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/sprint-study-16x9.mp4",
+          "poster": "media/showcases/sprint-study-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/sprint-study-9x16.mp4",
+          "poster": "media/showcases/sprint-study-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "continuous-line-drawing",
@@ -624,7 +684,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Fold scored paper faces around creases and lock tabs into a freestanding shape.",
     "edition": "Full collection",
-    "reference": "Papercraft"
+    "reference": "Papercraft",
+    "research": {
+      "title": "Carnegie Mellon · Paper model scoring",
+      "url": "https://users.ece.cmu.edu/~koopman/airplanes/PennyPlanes_vol_1.pdf#page=4"
+    },
+    "preview": {
+      "title": "Parcel for Two",
+      "description": "A printed paper net folds around a square base. The lid turns over and a heart tab seals the parcel.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/parcel-for-two-16x9.mp4",
+          "poster": "media/showcases/parcel-for-two-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/parcel-for-two-9x16.mp4",
+          "poster": "media/showcases/parcel-for-two-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "paper-cut-out-puppets",
@@ -796,7 +876,27 @@ export default [
     "dimension": "Hybrid",
     "motion": "Push weighted grain fields across a lit surface to erase one silhouette and form another.",
     "edition": "Full collection",
-    "reference": "Sand Animation"
+    "reference": "Sand Animation",
+    "research": {
+      "title": "National Film Board of Canada · Siena",
+      "url": "https://www.nfb.ca/film/siena/"
+    },
+    "preview": {
+      "title": "From Fin to Sail",
+      "description": "A school of grains forms a fish. A passing wave sweeps it into a heap, then lifts a small sailboat from the sand.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/from-fin-to-sail-16x9.mp4",
+          "poster": "media/showcases/from-fin-to-sail-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/from-fin-to-sail-9x16.mp4",
+          "poster": "media/showcases/from-fin-to-sail-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "wind-up-tin-toy",

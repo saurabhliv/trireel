@@ -1492,5 +1492,80 @@
       "duration": 12,
       "audio": false
     }
+  },
+  {
+    "id": "fresco-mural",
+    "title": "Fresco mural",
+    "research": {
+      "title": "Smarthistory · Brancacci Chapel fresco technique",
+      "url": "https://smarthistory.org/masaccio-expulsion-of-adam-and-eve-from-eden/"
+    },
+    "preview": {
+      "title": "The Pomegranate Wall",
+      "description": "A cracked courtyard wall regains its painted border, a bowl of pomegranates and a final split fruit full of seeds.",
+      "stem": "the-pomegranate-wall",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "crayon-drawing",
+    "title": "Crayon drawing",
+    "research": {
+      "title": "Crayola · Crayon layering",
+      "url": "https://www.crayola.com/products/crayons/ultraclean-washable-crayons-24-count-520138"
+    },
+    "preview": {
+      "title": "After the Shower",
+      "description": "Fat wax arcs cross a rainy sky. The last violet stroke connects two banks and brings the sun out.",
+      "stem": "after-the-shower",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "marker-rendering",
+    "title": "Marker rendering",
+    "research": {
+      "title": "Copic · Marker layering FAQ",
+      "url": "https://copic.jp/en/support/marker/"
+    },
+    "preview": {
+      "title": "Sprint Study",
+      "description": "A running shoe emerges from a design sketch. Broad coral passes darken where they overlap, then a navy heel and yellow laces finish the prototype.",
+      "stem": "sprint-study",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "folded-papercraft",
+    "title": "Folded papercraft",
+    "research": {
+      "title": "Carnegie Mellon · Paper model scoring",
+      "url": "https://users.ece.cmu.edu/~koopman/airplanes/PennyPlanes_vol_1.pdf#page=4"
+    },
+    "preview": {
+      "title": "Parcel for Two",
+      "description": "A printed paper net folds around a square base. The lid turns over and a heart tab seals the parcel.",
+      "stem": "parcel-for-two",
+      "duration": 12,
+      "audio": false
+    }
+  },
+  {
+    "id": "sand-animation",
+    "title": "Sand animation",
+    "research": {
+      "title": "National Film Board of Canada · Siena",
+      "url": "https://www.nfb.ca/film/siena/"
+    },
+    "preview": {
+      "title": "From Fin to Sail",
+      "description": "A school of grains forms a fish. A passing wave sweeps it into a heap, then lifts a small sailboat from the sand.",
+      "stem": "from-fin-to-sail",
+      "duration": 12,
+      "audio": false
+    }
   }
 ]

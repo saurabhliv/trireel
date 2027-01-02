@@ -16,8 +16,8 @@ Ship **50 editable free styles and at least 500 additional public style films**.
 | Editable starter target | 50 distinct published styles |
 | Additional preview target | 500 or more distinct published styles |
 | Editable starter packages in source | 50 |
-| Public paid previews | 99 |
-| Matching private packages | 99 |
+| Public paid previews | 104 |
+| Matching private packages | 104 |
 
 The initial catalog contains 307 style records. Expand the catalog as technique research supports additional distinct styles. Every block of 25 public previews gets an overlap audit for mechanics, framing and provenance. The public gallery inventory is the release tally.
 
@@ -527,3 +527,30 @@ References were consulted on 1 January. The first column separates observations 
 | [Ten to Zero](https://saurabhliv.github.io/trireel/?showcase=timeline-ruler#library) · [Adobe · Navigate sequences in Premiere](https://helpx.adobe.com/premiere/desktop/edit-projects/change-clip-sequence/navigate-sequences-in-the-timeline.html) A playhead locates the current time against the ruler. Calendar cadence marks repeated days. | A launch has three irreversible cues that can be read against seconds. A picnic checklist needs no numeric timing. | The countdown crosses each gold dot. Arms withdraw, flame appears and the nose rises clear of the gantry. Small but high contrast numerals. 2 2 1 2 2 2 = 11. |
 | [The Night Post](https://saurabhliv.github.io/trireel/?showcase=message-relay#library) · [Old Dominion University · Store and forward](https://www.cs.odu.edu/~mweigle/courses/cs562/video-transcripts/Module02-03-notes.pdf#page=5) A relay receives before forwarding. Transit map follows a line between stations. | The envelope leaves an acknowledgment at each home. A shared rocket would have no reason to stop. | The white packet pauses at each bend and nodes light in its wake. Grid is repetitive before the letter opens on a large check. 2 2 2 2 1 2 = 11. |
 | [How Far Home](https://saurabhliv.github.io/trireel/?showcase=branch-decision#library) · [IBM · Decision trees](https://www.ibm.com/think/topics/decision-trees) An internal question leads to alternate leaves. Message relay has a single path. | An illustrated travel choice leaves the alternatives visible. The rigid route of the launch clock would make a poor decision tree. | Short trip and hurry choices light the path to the bike. The opening now fits portrait. Quiet question and compact labels, strong ride into the hold. 1 2 1 2 2 2 = 10. |
+
+## 2 January 2027 | Review method
+
+The full research HTML remains unavailable in both repositories and the local project. For this round the preserved 21 December observations on Kyoto depth, crosswalk reveals, the walking filmmaker, marble staging and Watercolor Story informed checks on layering, causality, continuity, competing subjects and silhouette. Creator descriptions and the inventory are distinct from observed frames. Technique references consulted on 2 January are linked below.
+
+Each first column records reference observations and a gallery comparison. The second records the production premise. The last records review of decoded 320 × 180 and 180 × 320 frames, with the lower mark across cuts in order of hook, art direction, hierarchy, motion, edit and payoff. Original silent examples run 12 seconds.
+
+### Paid styles 76 through 100 | Overlap audit
+
+All 25 package records credit original programmatic artwork. The paired cuts use a single ID per film. Review of mechanics and composition found no pair to merge.
+
+- The Extra Mile compares bars with goals, Four Saturdays fills calendar cells and Two Roasts maps tasting points. Number Seven assembles a car on a moving belt. Ten to Zero follows a ruler across timed events.
+- Just One Kernel grows a comic page across frames. Frame Five selects a still from a sheet. Pick a Star spreads a hand around a pivot and Pocket Picnic moves panels through a device mask.
+- Eyes in the Canopy sweeps a pool of light. Triple Strike separates channels on rebounds. The Far Side clears a polygon tunnel. The Relay Pass uses sampled heights to hide a station.
+- Blood Orange uses raking light on ridges, The Blue King overlays dry highlights, Margin Flight hatches a folded surface and The Attic Window lifts light from smudged masses. Go To Press leaves an impression. The Pomegranate Wall reveals fixed painted plaster in sections.
+- Observatory Nine turns overlapping blades. A Drop of Green grows subordinate leaves, Two Tuning Forks combines perpendicular oscillations and Echo Crown lights successive impacts around a ring.
+- The Night Post follows one grid path between owners. How Far Home keeps alternate branches visible while choosing a destination.
+
+### 2 January 2027 | Group A
+
+| Film and reference observation | Subject choice and assumptions | Decoded phone review and score |
+|---|---|---|
+| [The Pomegranate Wall](https://saurabhliv.github.io/trireel/?showcase=fresco-mural#library) · [Smarthistory · Brancacci Chapel fresco technique](https://smarthistory.org/masaccio-expulsion-of-adam-and-eve-from-eden/) Giornate divide the wall into plaster applications. Sgraffito scores through a top layer. | The fruit theme shared with Blood Orange shows how a fixed wall differs from a pan over raised pigment. A bowl suits partial restoration. | The first red fruit anchors the broken patch. Cracks hold their positions as the bowl returns and the seeded half finishes the border. Small chips are subtle at phone scale. 2 1 2 2 2 2 = 11. |
+| [After the Shower](https://saurabhliv.github.io/trireel/?showcase=crayon-drawing#library) · [Crayola · Crayon layering](https://www.crayola.com/products/crayons/ultraclean-washable-crayons-24-count-520138) Wax layers cover each other. Gouache illustration uses opaque fields. | Rain clearing gives each successive arc a reason to bridge two hills. A shared wing would conceal the separate colors. | The red arc sweeps first. Grain remains visible through six colors. The sun now waits behind a cloud and lifts as rain stops. Spare opening and repeated sweeps. 1 2 2 2 1 2 = 10. |
+| [Sprint Study](https://saurabhliv.github.io/trireel/?showcase=marker-rendering#library) · [Copic · Marker layering FAQ](https://copic.jp/en/support/marker/) Equal colors deepen on overlap. Pencil sketch builds shadows with hatching. | Use a shoe upper to separate the heel pass from the main fill. A shared paper plane has too little broad surface. | The sole holds a continuous dark rim. Coral bands turn navy at the heel, then gold threads connect the eyelets. Even rhythm through the first passes. 2 2 2 2 1 2 = 11. |
+| [Parcel for Two](https://saurabhliv.github.io/trireel/?showcase=folded-papercraft#library) · [Carnegie Mellon · Paper model scoring](https://users.ece.cmu.edu/~koopman/airplanes/PennyPlanes_vol_1.pdf#page=4) Scoring defines folds before assembly. Page turn rotates a sheet across a binding. | A parcel needs several connected hinges. A folded plane could hide the tabs. | The net starts compact. Paired walls meet and the lid swings over. The heart settles on the front face in both views. 1 2 2 2 2 2 = 11. |
+| [From Fin to Sail](https://saurabhliv.github.io/trireel/?showcase=sand-animation#library) · [National Film Board of Canada · Siena](https://www.nfb.ca/film/siena/) The NFB description follows one sand image into another. Magnetic gathering collects separate pieces. | Choose fish and boat for the shared waterline. A second fruit could resolve without the heap changing shape. | Tail disappears into the dune first. A wave separates from the base before two sails rise. Grain briefly obscures the bow. 2 2 1 2 2 2 = 11. |
