@@ -2064,7 +2064,27 @@ export default [
     "dimension": "3D",
     "motion": "Grow modular building masses on controlled footprints and reveal usable volumes in steps.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Autodesk · Massing studies",
+      "url": "https://help.autodesk.com/view/RVT/2026/ENU/?guid=GUID-72B5E327-3254-4603-97E1-938413EA6D76"
+    },
+    "preview": {
+      "title": "The Reading Court",
+      "description": "Three library wings rise around a sunken garden. A gold bridge spans the last gap, leaving a quiet open court below.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-reading-court-16x9.mp4",
+          "poster": "media/showcases/the-reading-court-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-reading-court-9x16.mp4",
+          "poster": "media/showcases/the-reading-court-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "floorplan-to-building",
@@ -2082,7 +2102,27 @@ export default [
     "dimension": "3D",
     "motion": "Move a cutting plane through an occupied building and hold on individual interior levels.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Autodesk · Section box",
+      "url": "https://help.autodesk.com/view/RVT/2024/ENU/?caas=caas%2FCloudHelp%2Fcloudhelp%2F2024%2FENU%2FRevit-DocumentPresent%2Ffiles%2FGUID-C9EA51CB-3214-4BD8-AD55-3BEB1CCD15B6-htm.html"
+    },
+    "preview": {
+      "title": "Three Floors Up",
+      "description": "A section plane cuts through a bakery. A cake rises from the kitchen to the rooftop party and its candles glow.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/three-floors-up-16x9.mp4",
+          "poster": "media/showcases/three-floors-up-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/three-floors-up-9x16.mp4",
+          "poster": "media/showcases/three-floors-up-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "facade-pattern-installation",
@@ -2091,7 +2131,27 @@ export default [
     "dimension": "3D",
     "motion": "Fit repetitive panels to changing facade orientations, maintaining a common datum line.",
     "edition": "Full collection",
-    "reference": null
+    "reference": null,
+    "research": {
+      "title": "Autodesk · Curtain elements",
+      "url": "https://help.autodesk.com/view/RVT/2027/ENU//?guid=GUID-F20928C1-83F8-4CD0-870E-6F8F123A67C9"
+    },
+    "preview": {
+      "title": "Amber Corner",
+      "description": "Fins click into a corner frame from opposite sides. A rising amber chevron meets at the seam and the building lights up.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/amber-corner-16x9.mp4",
+          "poster": "media/showcases/amber-corner-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/amber-corner-9x16.mp4",
+          "poster": "media/showcases/amber-corner-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "modular-shelter-assembly",
@@ -4347,7 +4407,27 @@ export default [
     "motion": "Move bright fronts through orthogonal tracks in an isometric board palette.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Chips and technical pathways"
+    "use": "Chips and technical pathways",
+    "research": {
+      "title": "KiCad · Getting Started",
+      "url": "https://docs.kicad.org/master/bar/getting_started_in_kicad/getting_started_in_kicad.pdf#page=6"
+    },
+    "preview": {
+      "title": "Light the Array",
+      "description": "Three copper paths carry pulses across a tilted board. Each arrival powers one row of a nine-lamp array.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/light-the-array-16x9.mp4",
+          "poster": "media/showcases/light-the-array-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/light-the-array-9x16.mp4",
+          "poster": "media/showcases/light-the-array-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "transit-map",
@@ -4595,7 +4675,27 @@ export default [
     "motion": "Highlight edges and corresponding dimension guides in sequence.",
     "edition": "Full collection",
     "reference": null,
-    "use": "Product specifications"
+    "use": "Product specifications",
+    "research": {
+      "title": "Autodesk · Linear dimensions",
+      "url": "https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-Core/files/GUID-DEB94C8F-064F-4E44-AB7A-D157DA166581.htm"
+    },
+    "preview": {
+      "title": "The Corner Gauge",
+      "description": "Three dimension lines measure a brass angle plate. The last measurement locates a locking pin that seats in the top hole.",
+      "duration": 12,
+      "audio": false,
+      "formats": {
+        "16:9": {
+          "src": "media/showcases/the-corner-gauge-16x9.mp4",
+          "poster": "media/showcases/the-corner-gauge-16x9.jpg"
+        },
+        "9:16": {
+          "src": "media/showcases/the-corner-gauge-9x16.mp4",
+          "poster": "media/showcases/the-corner-gauge-9x16.jpg"
+        }
+      }
+    }
   },
   {
     "id": "paper-panels",
